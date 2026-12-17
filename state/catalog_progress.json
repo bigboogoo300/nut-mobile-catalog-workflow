@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17 colorfix batch 1",
  "scope": "Models launched 2025-2026 and currently sold in Thailand (user scope update: exclude 2024 and older)",
  "drive_root": {
   "name": "รูปลงเว็บ",
@@ -1357,11 +1357,14 @@
      "drive_folder_id": "1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
      "drive_folder": "https://drive.google.com/drive/folders/1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
      "local": "/workspace/nut-mobile/redmi/redmi-note-15-pro-plus-5g",
-     "file_count": 4,
+     "file_count": 6,
      "colors": [
-      "Black"
+      "Black",
+      "Glacier Blue",
+      "Mocha Brown"
      ],
-     "price_note": "Only Black 12+512 in stock (mi.com 14,990 = launch 16-Jan-2026); 12+256 12,990 all OOS; Glacier Blue/Mocha Brown OOS (BaNANA Mocha OutOfStock). Built Black only."
+     "price_note": "Only Black 12+512 in stock (mi.com 14,990 = launch 16-Jan-2026); 12+256 12,990 all OOS; Glacier Blue/Mocha Brown OOS (BaNANA Mocha OutOfStock). Built Black only.",
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "REDMI 17 5G",
@@ -1407,12 +1410,14 @@
      "drive_folder_id": "19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
      "drive_folder": "https://drive.google.com/drive/folders/19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
      "local": "/workspace/nut-mobile/redmi/redmi-15-5g",
-     "file_count": 5,
+     "file_count": 6,
      "colors": [
-      "Midnight Black",
-      "Titan Gray"
+      "Ripple Green",
+      "Titan Gray",
+      "Midnight Black"
      ],
-     "price_note": "mi.com now 8+256 7,999 (launch Oct-2025 5,999); Ripple Green OOS (BaNANA OutOfStock)"
+     "price_note": "mi.com now 8+256 7,999 (launch Oct-2025 5,999); Ripple Green OOS (BaNANA OutOfStock)",
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "REDMI 15C 5G",
@@ -1546,7 +1551,13 @@
      "drive_folder_id": "15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
      "drive_folder": "https://drive.google.com/drive/folders/15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
      "local": "/workspace/nut-mobile/poco/poco-m8-pro-5g",
-     "file_count": 4
+     "file_count": 6,
+     "colors": [
+      "Black",
+      "Green",
+      "Silver"
+     ],
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "POCO M8 5G",
@@ -1882,7 +1893,9 @@
       "256GB": 43900
      },
      "colors": [
-      "Deep Blue (น้ำเงินเข้ม)"
+      "Cosmic Orange (ส้มคอสมิก)",
+      "Deep Blue (น้ำเงินเข้ม)",
+      "Silver (เงิน)"
      ],
      "on_sale_check": "Re-verified iStudio by UFicon 14-Dec-2026 02:32: only Deep Blue 256GB InStock @39,980 (SRP 43,900); others OOS. Built Deep Blue 256GB only.",
      "verify_stock": true,
@@ -1894,7 +1907,8 @@
      "drive_folder_id": "1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
      "drive_folder": "https://drive.google.com/drive/folders/1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
      "doc_id": "1JSW7-HaAOWXPbh1nfFbkpJt8-XKJIm5fklMTXp-_vk0",
-     "file_count": 4
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     }
    ],
    "excluded": [
@@ -2217,6 +2231,7 @@
      "on_sale_check": "14-Dec-2026: Jaymart 8/128 both colors stock 0 (listed 5,999); BaNANA Swan Black InStock 6,887 (only in-stock color); realme.com/th list 5,999. Launch 26-Nov-2025 5,999 (realmeTH X / Siamphone). Specs from realme.com/th/realme-c85/specs (Snapdragon 685, 7000mAh, realme UI 6.0/Android 15). Built Swan Black only.",
      "verify_stock": false,
      "colors": [
+      "Parrot Purple (ม่วง)",
       "Swan Black (ดำ)"
      ],
      "launch_prices_thb": {
@@ -2229,7 +2244,8 @@
      "drive_folder_id": "18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
      "drive_folder": "https://drive.google.com/drive/folders/18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
      "doc_id": "1mPN2bw2-qDm6Vuce4eBXIDb_SQVVxeASv8ATFC93LWI",
-     "file_count": 4
+     "file_count": 5,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "realme C01",
@@ -2342,7 +2358,9 @@
      "on_sale_check": "14-Dec-2026: Jaymart 12/512 Storm Titanium stock 1 @12,999 (promo 9,699); Mecha Silver 0; 12/256 both 0; BaNANA OutOfStock. Launch 27-Mar-2025, sale 4-Apr-2025 11,999/13,999 (iPhone-Droid). VERY LOW STOCK (1 unit). Built Storm Titanium only.",
      "verify_stock": false,
      "colors": [
-      "Storm Titanium (ไทเทเนียม)"
+      "Mecha Silver (เงิน)",
+      "Storm Titanium (ไทเทเนียม)",
+      "Warrior Pink (ชมพู)"
      ],
      "launch_prices_thb": {
       "12/256": 11999,
@@ -2355,7 +2373,8 @@
      "drive_folder_id": "1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
      "drive_folder": "https://drive.google.com/drive/folders/1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
      "doc_id": "15UOv-N0tn-SwqXTqy_J7X3Q73ZCa6YuTz_N3wTpjKgY",
-     "file_count": 4
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "realme P4 Power 5G",
@@ -2993,7 +3012,9 @@
      "status": "done",
      "verify_stock": false,
      "colors": [
-      "Shadow Black (ดำ)"
+      "Shadow Black (ดำ)",
+      "Stellar Blue (น้ำเงิน)",
+      "Silk Green (เขียว)"
      ],
      "launch_prices_thb": {
       "from_8/128": 7499
@@ -3006,7 +3027,8 @@
      "drive_folder_id": "1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
      "drive_folder": "https://drive.google.com/drive/folders/1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
      "doc_id": "1FrEAdS62yDbc6h_i3smi5AlPvk1R5uwVVIJj0OotRlQ",
-     "file_count": 4
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "Infinix HOT 70 Pro 5G+",
@@ -3015,8 +3037,11 @@
      "status": "done",
      "verify_stock": false,
      "colors": [
-      "Thermo Orange (ส้ม)",
-      "Night Pulse (ดำ)"
+      "Night Pulse (ดำ)",
+      "Dive Blue (น้ำเงิน)",
+      "Mirage Green (เขียว)",
+      "Silk Glow Purple (ม่วง)",
+      "Thermo Orange (ส้ม)"
      ],
      "launch_prices_thb": {
       "from": 9999
@@ -3030,7 +3055,8 @@
      "drive_folder_id": "1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
      "drive_folder": "https://drive.google.com/drive/folders/1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
      "doc_id": "1zES-QHGFkaFpbetWH8df6LNroDB4fg3_PUI5mUwijQQ",
-     "file_count": 5
+     "file_count": 8,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "Infinix HOT 70",
@@ -3226,8 +3252,9 @@
      "batch": 31,
      "status": "done",
      "colors": [
-      "Graphite Black (ดำ)",
-      "Arc White (ขาว)"
+      "Graphite Black",
+      "Arc White",
+      "Tundra Green"
      ],
      "colors_not_on_sale": [
       "Tundra Green"
@@ -3246,16 +3273,18 @@
      "drive_folder_id": "157eFmtXTWO_iTSOJIo0v8cRbfhrUQ5j6",
      "drive_folder": "https://drive.google.com/drive/folders/157eFmtXTWO_iTSOJIo0v8cRbfhrUQ5j6",
      "doc_id": "1itsdKhfRILwT_o9eSiAjTwkLlo9ulPx728iwu7rvwrk",
-     "file_count": 5
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO POVA 8 5G",
      "batch": 31,
      "status": "done",
      "colors": [
-      "Helios Orange (ส้ม)",
-      "Graphite Black (ดำ)",
-      "Arc White (ขาว)"
+      "Helios Orange",
+      "Graphite Black",
+      "Arc White",
+      "Echo Green"
      ],
      "colors_not_on_sale": [
       "Eco Green"
@@ -3274,7 +3303,8 @@
      "drive_folder_id": "15mE7j6Qy_NkLA9mHiNDaAxVGF1LWULwn",
      "drive_folder": "https://drive.google.com/drive/folders/15mE7j6Qy_NkLA9mHiNDaAxVGF1LWULwn",
      "doc_id": "1hufHUghHrFfCXCoalFRIPzt7DmlErdrkfZXZVjT0PjU",
-     "file_count": 6
+     "file_count": 7,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO CAMON Slim 5G",
@@ -3361,8 +3391,9 @@
      "batch": 31,
      "status": "done",
      "colors": [
-      "Sky Blue (ฟ้า)",
-      "Slim White (ขาว)"
+      "Sky Blue",
+      "Slim White",
+      "Cool Black"
      ],
      "colors_not_on_sale": [
       "Cool Black"
@@ -3378,7 +3409,8 @@
      "drive_folder_id": "1gckZxXAoogCNQj69wQOveEE2cwFd7B4I",
      "drive_folder": "https://drive.google.com/drive/folders/1gckZxXAoogCNQj69wQOveEE2cwFd7B4I",
      "doc_id": "1Jtvux_cNX-trV574VzU9bE9noS6xJN_J6JMFPEzjjZY",
-     "file_count": 5
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO SPARK Go 3",
@@ -3412,7 +3444,8 @@
      "note": "Jaymart Magic Silver 1 @7,999; BaNANA Oasis Green 7,999",
      "colors": [
       "Magic Silver",
-      "Oasis Green"
+      "Oasis Green",
+      "Geek Black"
      ],
      "prices_thb": {
       "8/256": 7999
@@ -3423,7 +3456,8 @@
      "drive_folder_id": "1TA7OGAjTdRoT73pWohXvH3F6CX5fwZmx",
      "drive_folder": "https://drive.google.com/drive/folders/1TA7OGAjTdRoT73pWohXvH3F6CX5fwZmx",
      "doc_id": "1uWwfzPy9ucQFVRrAIQlCkZRaMOh9TC2RcG71aZN_xMU",
-     "file_count": 5
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO SPARK 40 Pro",
@@ -3452,7 +3486,10 @@
      "verify_stock": true,
      "note": "BaNANA Burgundy Red 5,887",
      "colors": [
-      "Burgundy Red"
+      "Burgundy Red",
+      "Forge Orange",
+      "Basalt Titanium",
+      "Eclipse Black"
      ],
      "prices_thb": {
       "4/128_banana": 5887
@@ -3463,7 +3500,8 @@
      "drive_folder_id": "1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
      "drive_folder": "https://drive.google.com/drive/folders/1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
      "doc_id": "1-DWwGwyB9VnTXRwe6E1_M7660wRHT9QqQ8kZluzu5qY",
-     "file_count": 4
+     "file_count": 7,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO POP 20C",
@@ -3472,7 +3510,10 @@
      "verify_stock": true,
      "note": "BaNANA Sunset Orange 4,187",
      "colors": [
-      "Sunset Orange"
+      "Sunset Orange",
+      "Breeze Blue",
+      "Lunar Titanium",
+      "Midnight Black"
      ],
      "prices_thb": {
       "4/64_banana": 4187
@@ -3483,7 +3524,8 @@
      "drive_folder_id": "1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
      "drive_folder": "https://drive.google.com/drive/folders/1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
      "doc_id": "1KjmnQAwBwfb8NJccR5ZpkaNeA4Jpx-Hah4osJTb5bMU",
-     "file_count": 4
+     "file_count": 7,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "TECNO SPARK 40",
@@ -3758,7 +3800,8 @@
      "status": "done",
      "launch_year": 2026,
      "colors": [
-      "Glacier Blue"
+      "Glacier Blue",
+      "Cosmic Black"
      ],
      "prices_thb": {
       "12/256_banana": 17788
@@ -3769,7 +3812,8 @@
      "drive_folder_id": "1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
      "drive_folder": "https://drive.google.com/drive/folders/1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
      "doc_id": "1BSfQuX7LKRXzrDokBP3_SQdIpNTO30CXyHik8ra07_U",
-     "file_count": 4
+     "file_count": 5,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "iQOO Z11x",
@@ -3854,7 +3898,13 @@
      "drive_folder": "https://drive.google.com/drive/folders/12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
      "drive_folder_id": "12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
      "doc_id": "1wvsqqLNLip5PrblAQNE5dKNq7bxImKtXVDembp21VHo",
-     "local": "/workspace/nut-mobile/nothing/nothing-phone-3"
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3",
+     "colors": [
+      "White",
+      "Black"
+     ],
+     "file_count": 5,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "Nothing Phone (3a)",
@@ -3864,7 +3914,14 @@
      "drive_folder": "https://drive.google.com/drive/folders/1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
      "drive_folder_id": "1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
      "doc_id": "1p7qsvyLiJmMYC3Wx_i_zHtipOxazy81DTGjISOLML8Y",
-     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a"
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a",
+     "colors": [
+      "Black",
+      "White",
+      "Blue"
+     ],
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "Nothing Phone (3a) Pro",
@@ -3874,7 +3931,13 @@
      "drive_folder": "https://drive.google.com/drive/folders/15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
      "drive_folder_id": "15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
      "doc_id": "127z3YIl-qtWHoLhiASw6CO_w5W1CGscNaeW_IfJOyms",
-     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a-pro"
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a-pro",
+     "colors": [
+      "Grey",
+      "Black"
+     ],
+     "file_count": 5,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u)"
     },
     {
      "name": "Nothing Phone (4a)",
@@ -3953,7 +4016,14 @@
      "drive_folder": "https://drive.google.com/drive/folders/1nhe1uWzXBbLPPx-iN7poml2ehvwDFNLh",
      "drive_folder_id": "1nhe1uWzXBbLPPx-iN7poml2ehvwDFNLh",
      "doc_id": "1mV4-fqvr9nTfG-y2buCDf-CppSJcsKDJc_C8dBE9zHw",
-     "local": "/workspace/nut-mobile/nubia/nubia-v80-design"
+     "local": "/workspace/nut-mobile/nubia/nubia-v80-design",
+     "colors": [
+      "Peach Fuzz",
+      "Pale Amber",
+      "Midnight Black"
+     ],
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "nubia V80 Max",
@@ -3973,7 +4043,14 @@
      "drive_folder": "https://drive.google.com/drive/folders/1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
      "drive_folder_id": "1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
      "doc_id": "1ZHVqCFKYSFzFRiJZIaojNDjL2fXd4UAL111vkygxots",
-     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-gt"
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-gt",
+     "colors": [
+      "Interstellar Gray",
+      "Electro Yellow",
+      "Hailstone White"
+     ],
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "nubia Neo 3 5G",
@@ -3983,7 +4060,14 @@
      "drive_folder": "https://drive.google.com/drive/folders/15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
      "drive_folder_id": "15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
      "doc_id": "1Y-lo7pU6BKr0BGrp68Ld4IBqCzRrqCGjfTtJz1791Gk",
-     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-5g"
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-5g",
+     "colors": [
+      "Shadow Black",
+      "Titanium Gold",
+      "Cyber Silver"
+     ],
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "nubia Focus 2",
@@ -4003,7 +4087,14 @@
      "drive_folder": "https://drive.google.com/drive/folders/19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
      "drive_folder_id": "19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
      "doc_id": "1dxwBJQusWBmH_vrfAX-Ut2oS2ZaqPUeNkP-EIC29i8I",
-     "local": "/workspace/nut-mobile/nubia/nubia-a37e"
+     "local": "/workspace/nut-mobile/nubia/nubia-a37e",
+     "colors": [
+      "Cosmic Orange",
+      "Silver Gray",
+      "Ice Blue"
+     ],
+     "file_count": 6,
+     "colorfix_17dec": "All official colors added 17-Dec-2026 (rule t16u); stock notes kept in Doc"
     },
     {
      "name": "nubia V70",

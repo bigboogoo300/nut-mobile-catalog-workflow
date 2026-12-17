@@ -9,15 +9,18 @@
    "drive_folder_id": "1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
    "doc_id": "1KjmnQAwBwfb8NJccR5ZpkaNeA4Jpx-Hah4osJTb5bMU",
    "current_colors": [
-    "Sunset Orange"
-   ],
-   "missing_official_colors": [
+    "Sunset Orange",
     "Breeze Blue",
     "Lunar Titanium",
     "Midnight Black"
    ],
+   "missing_official_colors": [],
    "reason": "Official: Sunset Orange, Breeze Blue, Lunar Titanium, Midnight Black (PinoyTechnoGuide/MobileDokan/GizGuide)",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Sunset Orange"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -26,13 +29,18 @@
    "drive_folder_id": "1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
    "doc_id": "1-DWwGwyB9VnTXRwe6E1_M7660wRHT9QqQ8kZluzu5qY",
    "current_colors": [
+    "Burgundy Red",
+    "Forge Orange",
+    "Basalt Titanium",
+    "Eclipse Black"
+   ],
+   "missing_official_colors": [],
+   "reason": "Built Burgundy Red only (stock)",
+   "status": "done",
+   "old_colors": [
     "Burgundy Red"
    ],
-   "missing_official_colors": [
-    "TBD (verify)"
-   ],
-   "reason": "Built Burgundy Red only (stock)",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -44,9 +52,11 @@
     "Lake Blue"
    ],
    "missing_official_colors": [
-    "TBD (verify)"
+    "Ink Black",
+    "Moon Titanium",
+    "Bamboo Green"
    ],
-   "reason": "Built Lake Blue only (stock)",
+   "reason": "Built Lake Blue only (stock) | Official TH colors (tecno.com/th specs): Ink Black/Moon Titanium/Lake Blue/Bamboo Green. Clean per-color renders not found yet (global page has only lifestyle shots; not on Jaymart; BaNANA Lake Blue only).",
    "status": "pending"
   },
   {
@@ -57,13 +67,17 @@
    "doc_id": "1uWwfzPy9ucQFVRrAIQlCkZRaMOh9TC2RcG71aZN_xMU",
    "current_colors": [
     "Magic Silver",
-    "Oasis Green"
-   ],
-   "missing_official_colors": [
+    "Oasis Green",
     "Geek Black"
    ],
+   "missing_official_colors": [],
    "reason": "Geek Black skipped (OOS)",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Magic Silver",
+    "Oasis Green"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -74,13 +88,18 @@
    "current_colors": [
     "Helios Orange",
     "Graphite Black",
+    "Arc White",
+    "Echo Green"
+   ],
+   "missing_official_colors": [],
+   "reason": "Green skipped (OOS)",
+   "status": "done",
+   "old_colors": [
+    "Helios Orange",
+    "Graphite Black",
     "Arc White"
    ],
-   "missing_official_colors": [
-    "Echo Green (เขียวเอคโค่)"
-   ],
-   "reason": "Green skipped (OOS)",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -90,13 +109,17 @@
    "doc_id": "1itsdKhfRILwT_o9eSiAjTwkLlo9ulPx728iwu7rvwrk",
    "current_colors": [
     "Graphite Black",
+    "Arc White",
+    "Tundra Green"
+   ],
+   "missing_official_colors": [],
+   "reason": "Green skipped (OOS)",
+   "status": "done",
+   "old_colors": [
+    "Graphite Black",
     "Arc White"
    ],
-   "missing_official_colors": [
-    "Tundra Green (เขียวทุนดรา)"
-   ],
-   "reason": "Green skipped (OOS)",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -106,13 +129,17 @@
    "doc_id": "1Jtvux_cNX-trV574VzU9bE9noS6xJN_J6JMFPEzjjZY",
    "current_colors": [
     "Sky Blue",
+    "Slim White",
+    "Cool Black"
+   ],
+   "missing_official_colors": [],
+   "reason": "Black skipped (OOS)",
+   "status": "done",
+   "old_colors": [
+    "Sky Blue",
     "Slim White"
    ],
-   "missing_official_colors": [
-    "Black (verify official name)"
-   ],
-   "reason": "Black skipped (OOS)",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Tecno",
@@ -125,9 +152,12 @@
     "Burgundy Red"
    ],
    "missing_official_colors": [
-    "TBD (verify)"
+    "Gossamer White",
+    "Rebel Pink",
+    "Van Gogh Blue",
+    "Neo Mondrian"
    ],
-   "reason": "Doc says only stock-confirmed colors",
+   "reason": "Doc says only stock-confirmed colors | Official TH colors (tecno.com/th specs): Neo Mondrian/Gossamer White/Matisse Black/Rebel Pink/Van Gogh Blue/Burgundy Red. Jaymart has renders for Gossamer White + \"Matisse Black Pink\" (verify mapping); still need Van Gogh Blue/Neo Mondrian/Rebel Pink renders.",
    "status": "pending"
   },
   {
@@ -137,13 +167,16 @@
    "drive_folder_id": "12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
    "doc_id": "1wvsqqLNLip5PrblAQNE5dKNq7bxImKtXVDembp21VHo",
    "current_colors": [
+    "White",
     "Black"
    ],
-   "missing_official_colors": [
-    "White"
-   ],
+   "missing_official_colors": [],
    "reason": "Built Black only",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Black"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nothing",
@@ -152,14 +185,17 @@
    "drive_folder_id": "1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
    "doc_id": "1p7qsvyLiJmMYC3Wx_i_zHtipOxazy81DTGjISOLML8Y",
    "current_colors": [
-    "Black"
-   ],
-   "missing_official_colors": [
+    "Black",
     "White",
     "Blue"
    ],
+   "missing_official_colors": [],
    "reason": "Built Black only",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Black"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nothing",
@@ -168,13 +204,16 @@
    "drive_folder_id": "15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
    "doc_id": "127z3YIl-qtWHoLhiASw6CO_w5W1CGscNaeW_IfJOyms",
    "current_colors": [
-    "Grey"
-   ],
-   "missing_official_colors": [
+    "Grey",
     "Black"
    ],
+   "missing_official_colors": [],
    "reason": "Built Grey only",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Grey"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nothing",
@@ -186,9 +225,11 @@
     "White"
    ],
    "missing_official_colors": [
-    "TBD (verify)"
+    "Black",
+    "Pink",
+    "Blue"
    ],
-   "reason": "Built White only",
+   "reason": "Built White only | TH colors per DroidSans/TechMX: White/Black/Pink/Blue. nothing.tech has official back-only renders (Phone-4a-<Color>.png 2048px); need front+back combos (BaNANA has White only).",
    "status": "pending"
   },
   {
@@ -201,9 +242,10 @@
     "Blue"
    ],
    "missing_official_colors": [
-    "TBD (verify)"
+    "White",
+    "Black"
    ],
-   "reason": "Built Blue only",
+   "reason": "Built Blue only | Colors per GSMArena/Lowyat: White/Black/Blue (+India-only RCB LE excluded). Need clean renders for White/Black (BaNANA Blue only; nothing.tech page has no per-color renders).",
    "status": "pending"
   },
   {
@@ -213,14 +255,17 @@
    "drive_folder_id": "19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
    "doc_id": "1dxwBJQusWBmH_vrfAX-Ut2oS2ZaqPUeNkP-EIC29i8I",
    "current_colors": [
-    "Cosmic Orange"
-   ],
-   "missing_official_colors": [
+    "Cosmic Orange",
     "Silver Gray",
     "Ice Blue"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Cosmic Orange"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nubia",
@@ -236,7 +281,9 @@
     "Obsidian Black"
    ],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "blocked",
+   "blocked_reason": "No clean official/authorized per-color renders found for Cerulean Blue / Obsidian Black (checked ztedevices/nubia official assets: only group/lifestyle shots; mobiledokan, BaNANA: white only; not on Jaymart). Needs official renders before rebuild.",
+   "checked_date": "2026-12-17"
   },
   {
    "brand": "Nubia",
@@ -245,14 +292,17 @@
    "drive_folder_id": "15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
    "doc_id": "1Y-lo7pU6BKr0BGrp68Ld4IBqCzRrqCGjfTtJz1791Gk",
    "current_colors": [
-    "Titanium Gold"
-   ],
-   "missing_official_colors": [
     "Shadow Black",
+    "Titanium Gold",
     "Cyber Silver"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Titanium Gold"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nubia",
@@ -261,14 +311,17 @@
    "drive_folder_id": "1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
    "doc_id": "1ZHVqCFKYSFzFRiJZIaojNDjL2fXd4UAL111vkygxots",
    "current_colors": [
-    "Interstellar Gray"
-   ],
-   "missing_official_colors": [
+    "Interstellar Gray",
     "Electro Yellow",
     "Hailstone White"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Interstellar Gray"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Nubia",
@@ -278,13 +331,17 @@
    "doc_id": "1mV4-fqvr9nTfG-y2buCDf-CppSJcsKDJc_C8dBE9zHw",
    "current_colors": [
     "Peach Fuzz",
-    "Pale Amber"
-   ],
-   "missing_official_colors": [
+    "Pale Amber",
     "Midnight Black"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Peach Fuzz",
+    "Pale Amber"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Honor",
@@ -449,13 +506,16 @@
    "drive_folder_id": "1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
    "doc_id": "1BSfQuX7LKRXzrDokBP3_SQdIpNTO30CXyHik8ra07_U",
    "current_colors": [
-    "Glacier Blue"
-   ],
-   "missing_official_colors": [
+    "Glacier Blue",
     "Cosmic Black"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Glacier Blue"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Infinix",
@@ -464,13 +524,17 @@
    "drive_folder_id": "1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
    "doc_id": "1FrEAdS62yDbc6h_i3smi5AlPvk1R5uwVVIJj0OotRlQ",
    "current_colors": [
+    "Shadow Black",
+    "Stellar Blue",
+    "Silk Green"
+   ],
+   "missing_official_colors": [],
+   "reason": "Built Shadow Black only",
+   "status": "done",
+   "old_colors": [
     "Shadow Black"
    ],
-   "missing_official_colors": [
-    "Stellar Blue (+verify)"
-   ],
-   "reason": "Built Shadow Black only",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Infinix",
@@ -479,15 +543,20 @@
    "drive_folder_id": "1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
    "doc_id": "1zES-QHGFkaFpbetWH8df6LNroDB4fg3_PUI5mUwijQQ",
    "current_colors": [
+    "Night Pulse",
+    "Dive Blue",
+    "Mirage Green",
+    "Silk Glow Purple",
+    "Thermo Orange"
+   ],
+   "missing_official_colors": [],
+   "reason": "Built 2 stock-confirmed colors",
+   "status": "done",
+   "old_colors": [
     "Thermo Orange",
     "Night Pulse"
    ],
-   "missing_official_colors": [
-    "Silk Glow Purple",
-    "Mirage Green (verify)"
-   ],
-   "reason": "Built 2 stock-confirmed colors",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Realme",
@@ -496,13 +565,17 @@
    "drive_folder_id": "1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
    "doc_id": "15UOv-N0tn-SwqXTqy_J7X3Q73ZCa6YuTz_N3wTpjKgY",
    "current_colors": [
+    "Mecha Silver",
+    "Storm Titanium",
+    "Warrior Pink"
+   ],
+   "missing_official_colors": [],
+   "reason": "Built Storm Titanium only",
+   "status": "done",
+   "old_colors": [
     "Storm Titanium"
    ],
-   "missing_official_colors": [
-    "Mecha Silver (+verify)"
-   ],
-   "reason": "Built Storm Titanium only",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Realme",
@@ -511,13 +584,16 @@
    "drive_folder_id": "18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
    "doc_id": "1mPN2bw2-qDm6Vuce4eBXIDb_SQVVxeASv8ATFC93LWI",
    "current_colors": [
+    "Parrot Purple",
     "Swan Black"
    ],
-   "missing_official_colors": [
-    "TBD 2nd color (verify)"
-   ],
+   "missing_official_colors": [],
    "reason": "Built Swan Black only",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Swan Black"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Redmi",
@@ -526,14 +602,17 @@
    "drive_folder_id": "1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
    "doc_id": null,
    "current_colors": [
-    "Black"
-   ],
-   "missing_official_colors": [
+    "Black",
     "Glacier Blue",
     "Mocha Brown"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Black"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Redmi",
@@ -542,14 +621,18 @@
    "drive_folder_id": "19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
    "doc_id": null,
    "current_colors": [
+    "Ripple Green",
+    "Titan Gray",
+    "Midnight Black"
+   ],
+   "missing_official_colors": [],
+   "reason": "OOS skipped",
+   "status": "done",
+   "old_colors": [
     "Midnight Black",
     "Titan Gray"
    ],
-   "missing_official_colors": [
-    "Ripple Green"
-   ],
-   "reason": "OOS skipped",
-   "status": "pending"
+   "done_date": "2026-12-17"
   },
   {
    "brand": "POCO",
@@ -558,14 +641,17 @@
    "drive_folder_id": "15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
    "doc_id": null,
    "current_colors": [
-    "Green"
-   ],
-   "missing_official_colors": [
     "Black",
+    "Green",
     "Silver"
    ],
+   "missing_official_colors": [],
    "reason": "OOS skipped",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Green"
+   ],
+   "done_date": "2026-12-17"
   },
   {
    "brand": "Apple",
@@ -574,15 +660,63 @@
    "drive_folder_id": "1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
    "doc_id": "1JSW7-HaAOWXPbh1nfFbkpJt8-XKJIm5fklMTXp-_vk0",
    "current_colors": [
-    "Deep Blue"
-   ],
-   "missing_official_colors": [
     "Cosmic Orange",
+    "Deep Blue",
     "Silver"
    ],
+   "missing_official_colors": [],
    "reason": "Built Deep Blue only",
-   "status": "pending"
+   "status": "done",
+   "old_colors": [
+    "Deep Blue"
+   ],
+   "done_date": "2026-12-17"
   }
  ],
- "checked_ok_note": "All other models' color lists match their Doc's official color list (no stock-based color skipping recorded). Single-color by design: Leica Leitzphone (Black), POVA 8 Pro Lamborghini LE, HONOR 600 Pro MOLLY LE."
+ "checked_ok_note": "All other models' color lists match their Doc's official color list (no stock-based color skipping recorded). Single-color by design: Leica Leitzphone (Black), POVA 8 Pro Lamborghini LE, HONOR 600 Pro MOLLY LE.",
+ "batch_log": [
+  {
+   "batch": 1,
+   "date": "2026-12-17",
+   "done": [
+    "tecno-pop-20c",
+    "tecno-spark-50c",
+    "tecno-pova-7-5g",
+    "tecno-pova-8-5g",
+    "tecno-pova-8-pro-5g",
+    "tecno-pova-slim-5g",
+    "nothing-phone-3",
+    "nothing-phone-3a",
+    "nothing-phone-3a-pro",
+    "iqoo-z11"
+   ]
+  },
+  {
+   "batch": 2,
+   "date": "2026-12-17",
+   "done": [
+    "iphone-17-pro",
+    "poco-m8-pro-5g",
+    "redmi-note-15-pro-plus-5g",
+    "redmi-15-5g",
+    "realme-14-5g",
+    "realme-c85",
+    "infinix-note-edge",
+    "infinix-hot-70-pro-5g-plus",
+    "nubia-a37e",
+    "nubia-neo-3-5g",
+    "nubia-neo-3-gt",
+    "nubia-v80-design"
+   ],
+   "blocked": [
+    "nubia-focus-2"
+   ]
+  }
+ ],
+ "summary": {
+  "total": 37,
+  "done": 22,
+  "pending": 14,
+  "blocked": 1
+ }
 }
