@@ -1,0 +1,588 @@
+{
+ "created": "2026-12-17",
+ "rule": "Include ALL official colors of each on-sale model regardless of per-color stock (user t16u, 17-Dec-2026). vivo V80 excluded (never rebuild).",
+ "models": [
+  {
+   "brand": "Tecno",
+   "slug": "tecno-pop-20c",
+   "name": "TECNO POP 20C",
+   "drive_folder_id": "1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
+   "doc_id": "1KjmnQAwBwfb8NJccR5ZpkaNeA4Jpx-Hah4osJTb5bMU",
+   "current_colors": [
+    "Sunset Orange"
+   ],
+   "missing_official_colors": [
+    "Breeze Blue",
+    "Lunar Titanium",
+    "Midnight Black"
+   ],
+   "reason": "Official: Sunset Orange, Breeze Blue, Lunar Titanium, Midnight Black (PinoyTechnoGuide/MobileDokan/GizGuide)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-spark-50c",
+   "name": "TECNO SPARK 50C",
+   "drive_folder_id": "1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
+   "doc_id": "1-DWwGwyB9VnTXRwe6E1_M7660wRHT9QqQ8kZluzu5qY",
+   "current_colors": [
+    "Burgundy Red"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Built Burgundy Red only (stock)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-spark-40-pro",
+   "name": "TECNO SPARK 40 Pro",
+   "drive_folder_id": "1v-_4rYlMnLRuCbqqYAE2wJN7mbnad0Fa",
+   "doc_id": "1BQv3O12bvaVKp00MRgz3Ulq-VvoW_FpLEdkenZ_ClIc",
+   "current_colors": [
+    "Lake Blue"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Built Lake Blue only (stock)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-pova-7-5g",
+   "name": "TECNO POVA 7 5G",
+   "drive_folder_id": "1TA7OGAjTdRoT73pWohXvH3F6CX5fwZmx",
+   "doc_id": "1uWwfzPy9ucQFVRrAIQlCkZRaMOh9TC2RcG71aZN_xMU",
+   "current_colors": [
+    "Magic Silver",
+    "Oasis Green"
+   ],
+   "missing_official_colors": [
+    "Geek Black"
+   ],
+   "reason": "Geek Black skipped (OOS)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-pova-8-5g",
+   "name": "TECNO POVA 8 5G",
+   "drive_folder_id": "15mE7j6Qy_NkLA9mHiNDaAxVGF1LWULwn",
+   "doc_id": "1hufHUghHrFfCXCoalFRIPzt7DmlErdrkfZXZVjT0PjU",
+   "current_colors": [
+    "Helios Orange",
+    "Graphite Black",
+    "Arc White"
+   ],
+   "missing_official_colors": [
+    "Echo Green (เขียวเอคโค่)"
+   ],
+   "reason": "Green skipped (OOS)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-pova-8-pro-5g",
+   "name": "TECNO POVA 8 Pro 5G",
+   "drive_folder_id": "157eFmtXTWO_iTSOJIo0v8cRbfhrUQ5j6",
+   "doc_id": "1itsdKhfRILwT_o9eSiAjTwkLlo9ulPx728iwu7rvwrk",
+   "current_colors": [
+    "Graphite Black",
+    "Arc White"
+   ],
+   "missing_official_colors": [
+    "Tundra Green (เขียวทุนดรา)"
+   ],
+   "reason": "Green skipped (OOS)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-pova-slim-5g",
+   "name": "TECNO POVA Slim 5G",
+   "drive_folder_id": "1gckZxXAoogCNQj69wQOveEE2cwFd7B4I",
+   "doc_id": "1Jtvux_cNX-trV574VzU9bE9noS6xJN_J6JMFPEzjjZY",
+   "current_colors": [
+    "Sky Blue",
+    "Slim White"
+   ],
+   "missing_official_colors": [
+    "Black (verify official name)"
+   ],
+   "reason": "Black skipped (OOS)",
+   "status": "pending"
+  },
+  {
+   "brand": "Tecno",
+   "slug": "tecno-camon-slim-5g",
+   "name": "TECNO CAMON Slim 5G",
+   "drive_folder_id": "1KAwu1yBL-rAbcyzr1pjJG9NKG9qV-UW6",
+   "doc_id": "1xwUbEqQPRFOUpC2pr4IIAAOEKJO0EvFX9eLgEqaC6VE",
+   "current_colors": [
+    "Matisse Black",
+    "Burgundy Red"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Doc says only stock-confirmed colors",
+   "status": "pending"
+  },
+  {
+   "brand": "Nothing",
+   "slug": "nothing-phone-3",
+   "name": "Nothing Phone (3)",
+   "drive_folder_id": "12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
+   "doc_id": "1wvsqqLNLip5PrblAQNE5dKNq7bxImKtXVDembp21VHo",
+   "current_colors": [
+    "Black"
+   ],
+   "missing_official_colors": [
+    "White"
+   ],
+   "reason": "Built Black only",
+   "status": "pending"
+  },
+  {
+   "brand": "Nothing",
+   "slug": "nothing-phone-3a",
+   "name": "Nothing Phone (3a)",
+   "drive_folder_id": "1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
+   "doc_id": "1p7qsvyLiJmMYC3Wx_i_zHtipOxazy81DTGjISOLML8Y",
+   "current_colors": [
+    "Black"
+   ],
+   "missing_official_colors": [
+    "White",
+    "Blue"
+   ],
+   "reason": "Built Black only",
+   "status": "pending"
+  },
+  {
+   "brand": "Nothing",
+   "slug": "nothing-phone-3a-pro",
+   "name": "Nothing Phone (3a) Pro",
+   "drive_folder_id": "15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
+   "doc_id": "127z3YIl-qtWHoLhiASw6CO_w5W1CGscNaeW_IfJOyms",
+   "current_colors": [
+    "Grey"
+   ],
+   "missing_official_colors": [
+    "Black"
+   ],
+   "reason": "Built Grey only",
+   "status": "pending"
+  },
+  {
+   "brand": "Nothing",
+   "slug": "nothing-phone-4a",
+   "name": "Nothing Phone (4a)",
+   "drive_folder_id": "1JCV2_PQwuY2ali8P-csswO4nZI0Obi1G",
+   "doc_id": "1KLb0yXKdrwnTJSiA1lOdA3ipwFpY0zxYEN1xiZaCb4c",
+   "current_colors": [
+    "White"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Built White only",
+   "status": "pending"
+  },
+  {
+   "brand": "Nothing",
+   "slug": "nothing-phone-4b",
+   "name": "Nothing Phone (4b)",
+   "drive_folder_id": "1XY51j0E1jlylnhnlBsHFh_EoPDU4KYYO",
+   "doc_id": "1ikV3WtgzJ9L_roXBzNy3JKkCeiGpA_PtHgQkVVZbEYw",
+   "current_colors": [
+    "Blue"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Built Blue only",
+   "status": "pending"
+  },
+  {
+   "brand": "Nubia",
+   "slug": "nubia-a37e",
+   "name": "nubia A37e",
+   "drive_folder_id": "19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
+   "doc_id": "1dxwBJQusWBmH_vrfAX-Ut2oS2ZaqPUeNkP-EIC29i8I",
+   "current_colors": [
+    "Cosmic Orange"
+   ],
+   "missing_official_colors": [
+    "Silver Gray",
+    "Ice Blue"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Nubia",
+   "slug": "nubia-focus-2",
+   "name": "nubia Focus 2",
+   "drive_folder_id": "1MhA3U5URzKOCAC63PYOUQYpppXNDdTR2",
+   "doc_id": "1_Tqco4WEOt70gaTvzE2U_qGn0vW0PN-P0NUuCATZRIc",
+   "current_colors": [
+    "Aurora White"
+   ],
+   "missing_official_colors": [
+    "Cerulean Blue",
+    "Obsidian Black"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Nubia",
+   "slug": "nubia-neo-3-5g",
+   "name": "nubia Neo 3 5G",
+   "drive_folder_id": "15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
+   "doc_id": "1Y-lo7pU6BKr0BGrp68Ld4IBqCzRrqCGjfTtJz1791Gk",
+   "current_colors": [
+    "Titanium Gold"
+   ],
+   "missing_official_colors": [
+    "Shadow Black",
+    "Cyber Silver"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Nubia",
+   "slug": "nubia-neo-3-gt",
+   "name": "nubia Neo 3 GT",
+   "drive_folder_id": "1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
+   "doc_id": "1ZHVqCFKYSFzFRiJZIaojNDjL2fXd4UAL111vkygxots",
+   "current_colors": [
+    "Interstellar Gray"
+   ],
+   "missing_official_colors": [
+    "Electro Yellow",
+    "Hailstone White"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Nubia",
+   "slug": "nubia-v80-design",
+   "name": "nubia V80 Design",
+   "drive_folder_id": "1nhe1uWzXBbLPPx-iN7poml2ehvwDFNLh",
+   "doc_id": "1mV4-fqvr9nTfG-y2buCDf-CppSJcsKDJc_C8dBE9zHw",
+   "current_colors": [
+    "Peach Fuzz",
+    "Pale Amber"
+   ],
+   "missing_official_colors": [
+    "Midnight Black"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-400",
+   "name": "HONOR 400 5G",
+   "drive_folder_id": "15QsnMEbziW3-YvWsAM7vgpiQtK_c-Tq-",
+   "doc_id": "1tNV4tz9cBvc-dT7pOHZavOFVUEkTcLHslhcGvHiAmf4",
+   "current_colors": [
+    "Desert Gold"
+   ],
+   "missing_official_colors": [
+    "Midnight Black (+verify others)"
+   ],
+   "reason": "Built Desert Gold only",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-400-lite",
+   "name": "HONOR 400 Lite 5G",
+   "drive_folder_id": "1zuqKYqbgyORF_Bkw2rGPlslIMK-C-l_9",
+   "doc_id": "1UrT_Jz4Z-hAbCKosQr2BDp0zk2aMR1MFts0Oy78Cr5M",
+   "current_colors": [
+    "Velvet Grey"
+   ],
+   "missing_official_colors": [
+    "Marrs Green (+verify others)"
+   ],
+   "reason": "Built Velvet Grey only",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-x5c-plus",
+   "name": "HONOR X5c Plus",
+   "drive_folder_id": "1meFHFdJ5P-lbZPZvjwVTBkhQ0CuBikja",
+   "doc_id": "1pIDK-oDYerz21iXu2C5HmTTTyt4ce7czLaesDarm__w",
+   "current_colors": [
+    "Ocean Cyan"
+   ],
+   "missing_official_colors": [
+    "Meteor Silver (+verify)"
+   ],
+   "reason": "Built Ocean Cyan only",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-x9d",
+   "name": "HONOR X9d 5G",
+   "drive_folder_id": "10Eud5xCpqxqKD2aCTailUJ-1wJ8Xaz65",
+   "doc_id": "12kZtPhRcE8hfOBa2RcAoC2_4P0n4VOC2zucGoFKnqAs",
+   "current_colors": [
+    "Reddish Brown",
+    "Midnight Black"
+   ],
+   "missing_official_colors": [
+    "Gold (verify official name)"
+   ],
+   "reason": "Gold skipped (OOS)",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-magic-v5",
+   "name": "HONOR Magic V5",
+   "drive_folder_id": "1NfPHtI4zgV_KKNcaQcbuJS4V0Y8Hj-X5",
+   "doc_id": "1dunwyoGrOWHkxSvD0iGw1JUw9nUzNjJSUpJj51eo4ZQ",
+   "current_colors": [
+    "Reddish Brown"
+   ],
+   "missing_official_colors": [
+    "Dawn Gold",
+    "Ivory White"
+   ],
+   "reason": "Built Reddish Brown only",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-magic-v6",
+   "name": "HONOR Magic V6",
+   "drive_folder_id": "1vF7Oy1kvkArBYTfcgl5WIK0ZAk5TffUU",
+   "doc_id": "1Vb7fvK9PiHwjk8qR4fasd9sh7keGhbUfHBVh7Ui9hXE",
+   "current_colors": [
+    "Red",
+    "White"
+   ],
+   "missing_official_colors": [
+    "Gold"
+   ],
+   "reason": "Gold skipped (no stock)",
+   "status": "pending"
+  },
+  {
+   "brand": "Honor",
+   "slug": "honor-600-lite",
+   "name": "HONOR 600 Lite 5G",
+   "drive_folder_id": "1cxXlpvXuQ1LxziK7kohPPPPK9yjQghAL",
+   "doc_id": "1K6eMF6kLHdC5wDyvkN-KJIZaXA0ruNfoTd-0mpiIaeQ",
+   "current_colors": [
+    "Sprout Green",
+    "Desert Gold",
+    "Velvet Black"
+   ],
+   "missing_official_colors": [
+    "Velvet Grey (verify TH official)"
+   ],
+   "reason": "Honor site lists Velvet Grey; not found in TH",
+   "status": "pending"
+  },
+  {
+   "brand": "Huawei",
+   "slug": "huawei-nova-y74",
+   "name": "HUAWEI nova Y74",
+   "drive_folder_id": "1Exh-j5hpN30VO84Cyb09_4ZyZkWdFVl-",
+   "doc_id": "1yZVXtUnD17ge0QB4IaW1v6DOW3Snk0YU3fRUsc6xjDM",
+   "current_colors": [
+    "Black"
+   ],
+   "missing_official_colors": [
+    "Blue"
+   ],
+   "reason": "Blue OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Huawei",
+   "slug": "huawei-pura-90s-pro",
+   "name": "HUAWEI Pura 90s Pro",
+   "drive_folder_id": "1TNlZBdjpv1fO_MCyAFe_BBHgb_HOEclQ",
+   "doc_id": "1TQ0QpW9emf3C7FCBo0a3j9vbkm5Rcje4CmPU8vpRv6M",
+   "current_colors": [
+    "Guava Soda"
+   ],
+   "missing_official_colors": [
+    "Mulberry Black (+verify)"
+   ],
+   "reason": "Built Guava Soda only",
+   "status": "pending"
+  },
+  {
+   "brand": "Huawei",
+   "slug": "huawei-pura-90s-pro-max",
+   "name": "HUAWEI Pura 90s Pro Max",
+   "drive_folder_id": "1z1PHLt_sS7B6AsR1Ded7yEc9q75IQkTp",
+   "doc_id": "1K8ph9F80qwDM2AOfES04dgz0Gs9gZi29skAZPVDNgSA",
+   "current_colors": [
+    "Orange Ocean",
+    "Graphite Black"
+   ],
+   "missing_official_colors": [
+    "TBD (verify)"
+   ],
+   "reason": "Doc lists only stock-confirmed colors",
+   "status": "pending"
+  },
+  {
+   "brand": "iQOO",
+   "slug": "iqoo-z11",
+   "name": "iQOO Z11",
+   "drive_folder_id": "1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
+   "doc_id": "1BSfQuX7LKRXzrDokBP3_SQdIpNTO30CXyHik8ra07_U",
+   "current_colors": [
+    "Glacier Blue"
+   ],
+   "missing_official_colors": [
+    "Cosmic Black"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Infinix",
+   "slug": "infinix-note-edge",
+   "name": "Infinix NOTE Edge",
+   "drive_folder_id": "1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
+   "doc_id": "1FrEAdS62yDbc6h_i3smi5AlPvk1R5uwVVIJj0OotRlQ",
+   "current_colors": [
+    "Shadow Black"
+   ],
+   "missing_official_colors": [
+    "Stellar Blue (+verify)"
+   ],
+   "reason": "Built Shadow Black only",
+   "status": "pending"
+  },
+  {
+   "brand": "Infinix",
+   "slug": "infinix-hot-70-pro-5g-plus",
+   "name": "Infinix HOT 70 Pro 5G+",
+   "drive_folder_id": "1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
+   "doc_id": "1zES-QHGFkaFpbetWH8df6LNroDB4fg3_PUI5mUwijQQ",
+   "current_colors": [
+    "Thermo Orange",
+    "Night Pulse"
+   ],
+   "missing_official_colors": [
+    "Silk Glow Purple",
+    "Mirage Green (verify)"
+   ],
+   "reason": "Built 2 stock-confirmed colors",
+   "status": "pending"
+  },
+  {
+   "brand": "Realme",
+   "slug": "realme-14-5g",
+   "name": "realme 14 5G",
+   "drive_folder_id": "1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
+   "doc_id": "15UOv-N0tn-SwqXTqy_J7X3Q73ZCa6YuTz_N3wTpjKgY",
+   "current_colors": [
+    "Storm Titanium"
+   ],
+   "missing_official_colors": [
+    "Mecha Silver (+verify)"
+   ],
+   "reason": "Built Storm Titanium only",
+   "status": "pending"
+  },
+  {
+   "brand": "Realme",
+   "slug": "realme-c85",
+   "name": "realme C85 (4G)",
+   "drive_folder_id": "18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
+   "doc_id": "1mPN2bw2-qDm6Vuce4eBXIDb_SQVVxeASv8ATFC93LWI",
+   "current_colors": [
+    "Swan Black"
+   ],
+   "missing_official_colors": [
+    "TBD 2nd color (verify)"
+   ],
+   "reason": "Built Swan Black only",
+   "status": "pending"
+  },
+  {
+   "brand": "Redmi",
+   "slug": "redmi-note-15-pro-plus-5g",
+   "name": "REDMI Note 15 Pro+ 5G",
+   "drive_folder_id": "1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
+   "doc_id": null,
+   "current_colors": [
+    "Black"
+   ],
+   "missing_official_colors": [
+    "Glacier Blue",
+    "Mocha Brown"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Redmi",
+   "slug": "redmi-15-5g",
+   "name": "REDMI 15 5G",
+   "drive_folder_id": "19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
+   "doc_id": null,
+   "current_colors": [
+    "Midnight Black",
+    "Titan Gray"
+   ],
+   "missing_official_colors": [
+    "Ripple Green"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "POCO",
+   "slug": "poco-m8-pro-5g",
+   "name": "POCO M8 Pro 5G",
+   "drive_folder_id": "15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
+   "doc_id": null,
+   "current_colors": [
+    "Green"
+   ],
+   "missing_official_colors": [
+    "Black",
+    "Silver"
+   ],
+   "reason": "OOS skipped",
+   "status": "pending"
+  },
+  {
+   "brand": "Apple",
+   "slug": "iphone-17-pro",
+   "name": "iPhone 17 Pro",
+   "drive_folder_id": "1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
+   "doc_id": "1JSW7-HaAOWXPbh1nfFbkpJt8-XKJIm5fklMTXp-_vk0",
+   "current_colors": [
+    "Deep Blue"
+   ],
+   "missing_official_colors": [
+    "Cosmic Orange",
+    "Silver"
+   ],
+   "reason": "Built Deep Blue only",
+   "status": "pending"
+  }
+ ],
+ "checked_ok_note": "All other models' color lists match their Doc's official color list (no stock-based color skipping recorded). Single-color by design: Leica Leitzphone (Black), POVA 8 Pro Lamborghini LE, HONOR 600 Pro MOLLY LE."
+}

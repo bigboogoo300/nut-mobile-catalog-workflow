@@ -1,0 +1,80 @@
+{
+ "title": "iPhone 16",
+ "out": "/workspace/nut-mobile/apple/iphone-16",
+ "items": [
+  [
+   "chip",
+   "A18",
+   ""
+  ],
+  [
+   "display",
+   "6.1\"",
+   ""
+  ],
+  [
+   "ram",
+   "8 GB",
+   ""
+  ],
+  [
+   "battery",
+   "3561 mAh",
+   ""
+  ],
+  [
+   "sd",
+   "128 GB<br>256 GB",
+   "s"
+  ],
+  [
+   "camera",
+   "Back 48MP<br>Front 12MP",
+   "s"
+  ],
+  [
+   "os",
+   "iOS 27",
+   ""
+  ]
+ ],
+ "colors": [
+  {
+   "slug": "black",
+   "en": "Black",
+   "th": "ดำ",
+   "back": "/workspace/nut-mobile/raw/iphone16/i16_black.png",
+   "combo": "/workspace/nut-mobile/raw/iphone16/i16_black.png"
+  },
+  {
+   "slug": "white",
+   "en": "White",
+   "th": "ขาว",
+   "back": "/workspace/nut-mobile/raw/iphone16/i16_white.png",
+   "combo": "/workspace/nut-mobile/raw/iphone16/i16_white.png"
+  },
+  {
+   "slug": "pink",
+   "en": "Pink",
+   "th": "ชมพู",
+   "back": "/workspace/nut-mobile/raw/iphone16/i16_pink.png",
+   "combo": "/workspace/nut-mobile/raw/iphone16/i16_pink.png"
+  },
+  {
+   "slug": "teal",
+   "en": "Teal",
+   "th": "เขียวอมฟ้า",
+   "back": "/workspace/nut-mobile/raw/iphone16/i16_teal.png",
+   "combo": "/workspace/nut-mobile/raw/iphone16/i16_teal.png"
+  },
+  {
+   "slug": "ultramarine",
+   "en": "Ultramarine",
+   "th": "น้ำเงินอัลตร้ามารีน",
+   "back": "/workspace/nut-mobile/raw/iphone16/i16_ultramarine.png",
+   "combo": "/workspace/nut-mobile/raw/iphone16/i16_ultramarine.png"
+  }
+ ],
+ "allcolors_mode": "grid",
+ "overview_img": "/workspace/nut-mobile/raw/iphone16/i16_ultramarine.png"
+}

@@ -1,0 +1,4050 @@
+{
+ "updated": "2026-12-14",
+ "scope": "Models launched 2025-2026 and currently sold in Thailand (user scope update: exclude 2024 and older)",
+ "drive_root": {
+  "name": "รูปลงเว็บ",
+  "id": "1sjRyka203ccC6XsEMhsdUcpsXcoP68NK"
+ },
+ "generator": "/workspace/nut-mobile/build_set.py",
+ "notes": {
+  "images": "Samsung TH searchapi finder JSON (raw/finder.json): per-color back = galleryImage[0] thumb with $ORIGIN_PNG$ (330px native, Flip uses galleryImage[3]); per-color combo = modelList.largeUrl with $ORIGIN_PNG$ (1920x1280). Upload connection id is 'user-Google-drive'.",
+  "prices": "Launch SRP; Galaxy A-series had Sep-2026 price increase (kapook view303621) – verify A prices per model.",
+  "excluded_pre2025": "Samsung.com still lists S24/S24+/S24 Ultra/S24 FE, Z Fold6/Flip6, A35/A25/A16/A06 5G, XCover7/7 Pro – excluded (2024 or older)",
+  "uncertain": "Galaxy A07 Special Edition (SM-A075F 4+64, Black/Light Violet) = SKU variant of 2025 Galaxy A07, same hardware; covered as a note in the A07 Doc — NOT a separate model. Batch 5 = A56/A36/A26 5G.",
+  "batch2": "Gallery back-view index per family: Fold8 Ultra/Fold8/Fold7=1, Flip7/Flip8=3, S-series=0. Fold7/Flip7/S25U/S25FE docs show launch SRP + SpecPhone Oct-2026 street price.",
+  "batch3": "A-series images: per-color back/front = galleryImage (alt 'Back' / 'Front-2') with ?wid=1600&hei=1600&fmt=png-alpha (upscaled from small master, slightly soft); combo = largeUrl $ORIGIN_PNG$. Prices: current = post-7-Sep-2026 Samsung TH SRP (DroidSans/Kapook), launch SRP listed in Doc. A57/A37 8+128 variants priced from Advice regular price. Galaxy A56/A36/A26 5G (2025) are still listed on Samsung TH but missing from model list - consider adding.",
+  "batch4": "A17(LTE)/A08/A07 5G/A07/A07s done. Images: galleryImage Back/Front2 ?wid=1600&hei=1600&fmt=png-alpha, combo=largeUrl $ORIGIN_PNG$ (raw/batch4_info.json). Prices: DroidSans 7-Sep-2026 hike (A17 LTE 7,599/9,999; A07 5G 7,999/8,999; A07 LTE 5,499/6,999); A08 5,999/7,499 & A07s 5,499 launched 21-Sep-2026 post-hike (TechOffside). A07 5G corrected to 2026 (TH launch Jan 2026). A07s OS listed as One UI 9/Android 17 (same-day launch as A08; PDP shows Android 17 manual).",
+  "batch5": "A56/A36/A26 5G done. Source: card API https://searchapi.samsung.com/v6/front/b2c/product/card/detail/newhybris?siteCode=th&modelList=<codes>&commonCodeYN=N&saleSkuYN=N&onlyRequestSkuYN=N&keySummaryYN=Y&shopSiteCode=th (works with explicit model codes; finder list omits these). Images gallery[0]=front, [3]=back (?wid=1600&hei=1600&fmt=png-alpha), combo=largeUrl $ORIGIN_PNG$. Prices from samsung.com/th PDP JSON-LD (all show outOfStock online): A56 128/256 = 11,999/14,999 (Olive/Pink 256 = 13,999), A36 10,999, A26 Mint 8,999 / Black 9,999. Launch (newsroom 4 Mar 2025): A56 13,999/15,999, A36 11,999, A26 10,999. Not in 7-Sep-2026 hike. Colors on TH site: A56 Graphite/Olive/Pink (Light Gray gone), A36 Lavender/Black/Lime (White gone), A26 Mint/Black. OS shown One UI 8.5/Android 16.",
+  "batch6": "Oppo Find X10 Pro Max/X10/X9 Ultra/X9s/X9 Pro/X9 done (all confirmed on oppo.com/th specs pages; none skipped). Images: official OPPO store SKU renders (front+back combo, 800x800 RGBA) from opsg-imgcdn heytapimg 'imageList' in product page JSON: TH store for X10 Pro Max (P1101257), X10 (P1101256), X9s (P1100782); X9 Ultra/X9/X9 Pro no longer on TH store -> JP store (X9 Ultra P1101013), SG store (X9 P1100376), VN store (X9 Pro P1100451, has Velvet Red). Combo used as both back & combo in config. Raw in raw/oppo/. Prices: X10PM 59,999; X10 43,999/49,999 (TH sale 27-Oct-2026); X9U 54,999/69,999 & X9s 29,999/34,999 (launch 23-Apr-2026; X9s 12+256 now 31,999 regular at Advice); X9 Pro 42,999, X9 29,999/34,999 (launch 29-Oct-2025). IP rating only stated for X10 (FAQ IP66/68/69); spec pages fetched truncated so IP omitted elsewhere. httpFetch has 100-call/run cap - use curl in shell for bulk.",
+  "batch7": "Find N6/N5/Reno16 Pro/Reno16/Reno16 F done. Specs from oppo.com/th specs pages. Images: Reno16 series = TH store data-page imageLibrary skuImages[0] (back+front combo 1280px); Find N5 = SG store P1100252 skuImages[0]; Find N6 = MY store P1100738 skuImages[2] (RGBA back+unfolded). Raw in raw/oppo/b7/img. Prices: N6 79,999 (TH launch Mar-2026); N5 69,999 launch Apr-2025 (Advice now 47,810); R16 Pro 29,999; R16 19,999/24,999 + 12+512 26,999 (added Aug-2026, White/Violet only); R16F 15,999 / 8+256 17,999 (OPPO Store TH regular; BaNANA lists 18,999). Reno IP66/68/69 (+IP69K per press). TechOffside says R16 Pro 7000mAh but official spec 6700 -> used 6700. Store page JSON: script#data-device (skus) + script#data-page (imageLibrary).",
+  "batch8": "Reno15 Pro Max/Reno15 Pro/Reno15/Reno15 F/Reno14 Pro done (all on oppo.com/th specs pages; none skipped). Images: TH store data-page imageLibrary skuImages[1] (front+back combo 1280px) for Reno15 (P1100556), Reno15 F (P1100555, urlKey oppo-reno15-f-5g), Reno15 Pro (P1100557, urlKey oppo-reno15-pro-5g); TH store product page is resolved by urlKey (code ignored). Reno15 Pro Max = SG store P1100591 skuImages[0] (961px RGBA); Reno14 Pro = PH store P1100408 skuImages[0]. Raw in raw/oppo/b8/img. Prices = TH launch SRP Jan-2026 (R15PM 24,999; R15P 20,999; R15 16,999/18,999; R15F 11,999/12,999) - BaNANA Dec-2026 lists higher (26,999/22,999/R15 256 18,999/R15F 12+256 15,999), noted in Docs. Reno14 Pro 24,999 (TH launch Jul-2025, BaNANA still 24,999). Reno14 Pro OS ColorOS 15 per TH spec page.",
+  "batch9": "Reno14/Reno14 F/Reno13 Pro/Reno13/Reno13 F done (all on oppo.com/th specs + TH store; none skipped). Images: TH store data-page imageLibrary front+back combos: Reno14 (urlKey oppo-reno-14-5g, P1100215) skuImages[1] incl. Mint Green (store-only, 12+256); Reno14 F (oppo-reno14-f-5g) [1] (Opal Blue [0]); Reno13 Pro (urlKey oppo-reno13-pro) [0] Plume Purple + SG store P1100273 [0] Graphite Grey; Reno13 (oppo-reno13) [0]; Reno13 F (oppo-reno13f-5g) [0] + Luminous Blue from MY store P1100014 [1] (1080x960 jpg). TH store [1] for Reno13 family = promo banner, avoid. Prices: Reno14 16,999/18,999 (launch Jul-2025); Reno14 F 8+256 11,999 (online), 12+256 11,999/12+512 13,999 after 10-Oct-2025 cut (launch 12,999/14,999); Reno13 Pro 22,999 after 25-Apr-2025 (launch 24,999); Reno13 256 16,999 new / 512 19,999 (launch 17,999/19,999); Reno13 F 256 11,999 after 25-Apr-2025 / 512 14,999. Raw in raw/oppo/b9.",
+  "batch10": "A7 Pro Max 5G/A7 Pro 5G/A6 Pro 5G/A6s 5G/A6 5G done (all on oppo.com/th specs; none skipped). Images: TH store data-page imageLibrary per-SKU skuImages[0] (front+back combo) for A7 Pro Max (urlKey oppo-a7-pro-max-5g, 800px RGBA), A7 Pro (oppo-a7-pro-5g), A6s (oppo-a6s-5g, incl. Crystal Violet). A6 Pro 5G = TH store urlKey 'oppo-a6-pro' (named 'OPPO A6 Pro', CPH2781): Stellar Blue [1], Coral Pink [2] ([0] = mp4/promo). A6 5G not on TH store -> SG store oppo-a6-5g skuImages[0] ([1] = Grab promo, avoid). Raw in raw/oppo/b10. Prices: A7PM 19,999; A7P 13,999/15,999 (launch 24-25 Sep 2026, BaNANA same); A6 Pro 5G 7,999/9,999/10,999 (launch 22 Sep 2025 TechMX); A6s 9,999/10,999 launch ~Mar 2026, now 8+128 11,999 (Advice regular; Crystal Violet 8+128 11,999 launched Dec 2026 per Siamphone); A6 5G 6,999 launch 4 Dec 2025 (Thairath), BaNANA now 8,499. A6s year corrected to 2026.",
+  "batch11": "A6x 5G/A6/A6x/A6t Pro/A6t/A6c done (all on oppo.com/th specs; none skipped). Images: TH store data-page imageLibrary skuImages[2] (angled front+back combo 1280px): urlKey oppo-a6 (A6 4G SKUs + A6 5G), oppo-a6x (A6x 5G named SKUs + unnamed SKUs 5011101115-120 = A6x 4G Ice Blue/Violet/Plum), oppo-a6t, oppo-a6c. A6t Pro delisted from TH store (P1100692 404) -> PH store oppo-a6t-pro skuImages[1] (Crystal White/Violet). Raw in raw/oppo/b11. Prices: TH launch 4-Dec-2025 (Thairath/TechOffside): A6 5,999 (6+128), A6x 5G 4,999 (4+128), A6x 3,499 (4+64); A6x 5G 6+128 added 10-Nov-2026 at 9,999 (Siamphone/Archyde; Advice 9,699). A6t 3,499 / A6t Pro 6,499 launched 3-Feb-2026 online (TechOffside). A6c 4,999 (4+64) / 5,999 (4+128) Apr-2026 (TechMX). Current (Kapook 14-Dec-2026): A6 8+128 7,999; A6x 4+128 5,299; A6x 5G 4+128 6,699; A6t 4,799/5,799; A6t Pro 8,699; A6c 128 5,699. A6c OS not on TH page -> ColorOS 15 (Android 15) per GSMArena. Siamphone spec-DB pages for these models are unreliable (wrong chips) - do not use.",
+  "batch12": "A5 Pro 5G/A5 Pro/A5 5G/A5/A5i Pro/A5i/A5x done (all on oppo.com/th specs pages, all 2025 TH launches; none skipped). Oppo 39/39 COMPLETE. Images: OPPO Store TH data-page imageLibrary skuImages (flat front+back combo 1280px): A5 Pro 5G [0] (urlKey oppo-a5-pro-5g), A5 Pro 4G [1] jpg (oppo-a5-pro; [2]=both colors,[3]=promo), A5/A5 5G [0] (urlKey oppo-a5 holds both 4G+5G SKUs), A5i [1] ([0]=promo), A5x [0]. A5i Pro not on TH store -> PH store oppo-a5i-pro skuImages[0] (Midnight Purple only) + Mist White from oppo.com listpage asset /content/dam/oppo/common/mkt/v2-2/a5-series-en/v4/listpage/448-600-white.png (448x600, slightly soft). Raw in raw/oppo/b12. Sources: AppDisqus, MarketPlus/Thaimobilecenter, DroidSans/Kapook/TechMX, MGR/Sanook/TechOffside (A5x+A5i Pro 23-May-2025), BaNANA. A5i OS ColorOS 14 per TH spec page; IP54 per BaNANA (not on TH page).",
+  "batch13": "X500 Pro Max/X500 Pro/X500/X300 Ultra/X300 FE done (all on sale: vivo shop InStock except X300 FE OOS on vivo shop but InStock at Advice 27,439). Images: shop.vivo.com/th product pages (X500 2342, X500 Pro 2343, X500 Pro Max 2344, X300 Ultra 2292, X300 FE 2295) window.__NUXT__ sku imageUrls (evaluate with node raw/vivo/b13/nuxt.js), prefix https://asia-exshopstatic-vivofs.vivo.com/; per color [0]=front+back combo, [1]=front, [2]=back, 800px RGBA clean. Prices: shop salePrice = launch SRP (X500 19-Nov-2026 MGR; X300U/FE 28-May-2026 TechOffside). X500 black = \"Dusk Black\" (vivo shop + product page; spec page says \"Dust Black\").",
+  "batch14": "X300 Pro/V80 FE/V80 Lite 5G/V70 FE/Y32 5G done (all on sale; none skipped). Images: shop.vivo.com/th NUXT sku imageUrls for X300 Pro 2277, V80 Lite 2310, V70 FE 2290 ([0]=combo,[1]=front,[2]=back). V80 FE & Y32 5G not on vivo shop -> vivo.com/th/products/picture/<slug> Picture_library pc1 (stacked trio: back, back, front; bg #F2FAFD whitened by floodfill) and pc4 (side+front); 01/02 built from group shot via raw/vivo/b14/group_<slug>. Advice product images carry watermark - avoid. Specs from vivo.com/th/products/param/<slug>.",
+  "batch15": "vivo Y32 (4G)/Y11d/Y05 done (all on sale per Advice/BaNANA; vivo shop OOS for Y11d/Y05). Images: Y32 = vivo.com/th param-page swatch renders (back+front combo, used as back+combo); Y11d/Y05 = shop.vivo.com/th products 2296/2288 sku imageUrls. Specs from vivo.com/th/products/param/<slug>. Xiaomi lineup compiled from mi.com/th, Advice, BaNANA, Siamphone.",
+  "batch16": "Xiaomi 18 Pro Max/18 Pro/17 Ultra/17/17T Pro done (none skipped; 18 Pro confirmed on sale via mi.com/th store API all 3 colors in stock + TechOffside official channels mi.com/Shopee/Lazada). KEY SOURCE: mi.com store JSON API https://go.buy.mi.com/th/v2/item/productdetail?from=pc&tag=<slug> -> data.item_detail.spu_list[0].item_list[] (item_name, price=current SRP, market_price=inflated strike price, is_out_of_stock, resource_list[] official 1600px PNG renders). Per color resource_list[0]=back+front combo; straight back idx: 18PM/18Pro=3, 17U Black/White=1 & Starlit Green=7, 17 Black=2, Ice Blue/Alpine Pink=4, Venture Green=7, 17T Pro=2. Raw in raw/xiaomi/b16 (img/, *_api.json, *_specs.txt). Specs from mi.com/th/product/<slug>/specs/. Also fixed vivo Y32 5G Pearl Gold source (raw/vivo/b14/wh/y32-5g_gold_combo.png, orig kept as .orig.png): flood-filled dark/grey sliver of neighbouring black phone at left corners to white; rebuilt 01/02/03 and replaced in Drive (old 3 trashed). Folder count stays 5.",
+  "batch17": "Xiaomi 17T + Redmi Note 17 Pro Max 5G/Pro 5G/5G/Note 17 done (all in stock on mi.com store API; none skipped). Images: mi.com store API resource_list per color (1600px PNG): [0]=back+front combo, straight back idx 17T=2, Note 17 family=3. Raw in raw/xiaomi/b17 (img/, *_api.json, *_specs.txt). Redmi local dir /workspace/nut-mobile/redmi/. Prices: Note 17 series launch 27-Aug-2026 (DroidSans); Pro Max now +600 vs launch. 17T launch 19,999/22,999 (TNN), mi.com now 21,999/23,999. POCO lineup probed via same API (raw/poco).",
+  "batch19": "POCO X8 Pro Max/X8 Pro/X8/F8 Pro/M8 Pro 5G done. Raw raw/poco/b19 (img/, *_api.json, *_specs.txt, sheet_*.jpg). mi.com store API: M8 Pro 5G has 2 spu_list entries - always iterate ALL spu_list. Images resource_list [0]=combo; straight back idx: X8PM Black=5, Blue/White=6; X8 Pro Black/White/Green=5, Yellow/Gold(Iron Man)=6; X8=3; F8 Pro=1; M8 Pro=2. Current mi.com prices are well above launch SRPs (2026 price rises) - docs list both. Advice/BaNANA search return 403 to curl/http.",
+  "batch20": "POCO M8 5G/C85/C81 Pro/M7/C71 done (raw/poco/b20). Back render idx: M8 5G=2, C85=3, C81 Pro=3, M7=2, C71=1; combo=0. Always use mi.com/th/product-list/phone/<brand>/ to enumerate lineup. Apple: apple.com/th/shop/buy-iphone/<slug> PRODUCT_SELECTION_BOOTSTRAP (raw/apple/apple_bootstrap.json): displayValues.prices[fullPrice].amountBeforeTradeIn; retailer stock via uficon.com product page ld+json. Extra 5 POCO (M8s 5G, C95 Pro, F9 Pro, F9 Ultra, X8s) built in same batch 20. Back idx: M8s/F9 Pro/F9 Ultra/X8s=3, C95 Pro Black/Green=3 Blue=6. POCO complete: 15 models.",
+  "batch23": "realme 16 5G / GT 7T / 15T 5G done (5 files each). GT 7 & 15 Pro 5G skipped_not_on_sale. Images: realme.com/th specs page __NUXT_DATA__ colors[].pc (5120x1600 banner; front+back combo at left) -> bbox crop + bg normalise (raw/realme/b23/nuxt.py, img/*_crop.png). Specs: same pages (text). Jaymart stock: search page jaymartstore.com/search?q=realme window.__NUXT__ (node raw/realme/b23/jnuxt.js <html> zzz dump -> python3 jstock.py <html>.json lists title|sku color:price/promo:stock). BaNANA: JSON-LD availability on product pages via curl. realme official Lazada pages give JSON-LD availability via curl; Shopee API returns 403. Undecided models resolved -> batch 25 + skipped list."
+ },
+ "brands_done": [
+  "Samsung",
+  "Oppo",
+  "Vivo",
+  "Xiaomi",
+  "Redmi",
+  "POCO",
+  "Apple",
+  "Realme",
+  "Honor",
+  "Infinix",
+  "Tecno",
+  "Huawei",
+  "iQOO",
+  "Nothing",
+  "Nubia"
+ ],
+ "brand_order_note": "Samsung done (24/24). Oppo done (39/39). Vivo done (14 built, 14 skipped). Xiaomi done (7 incl. Leica Leitzphone). Redmi done (10 built; REDMI A7 non-Pro borderline: BaNANA InStock, mi.com OOS). POCO: Batch 19 = X8 Pro Max, X8 Pro, X8, F8 Pro, M8 Pro 5G; Batch 20 = M8 5G, C85, C81 Pro, M7, C71. Apple: Batch 21 done (18 Pro Max, 18 Pro, Duo, Air, 17); Batch 22 = 17e + re-check iStudio stock for 17 Pro Max/17 Pro. Realme lineup compiled (preliminary, 15 models in batches 23-25 + borderline list); Realme Drive folder not yet created. | Batch 22 done: iPhone 17e, 17 Pro Max (256GB 3 colors, iStudio stock), 17 Pro (Deep Blue 256GB only) -> Apple complete (8 models). Realme folder existed (1vgWIBRBa41a25gC4ct9kzKZYVGTU1hD8); realme 16 Pro+ 5G & 16 Pro 5G done. Jaymart stock decodable via node eval of window.__NUXT__ (skus[].stock). NOTE earlier Jaymart color notes were misaligned (16 Pro+ colors are Master Gold/Grey). | Batch 24 done: realme Note 80, C100 5G, C100i, C85 5G, C01 (5 files each). Next: Realme Batch 25. | Honor lineup compiled (Honor Drive folder 1cgAZtRt8xnNb-cuWY9pJRn3JPLAyXhnq, 16 buildable/conditional models in 3 batches, 6 skipped_not_on_sale). | Batch 25 done: realme C85 (4G), C100x, P4x, P4 Lite, 14 5G built; P4 Power 5G skipped. REALME COMPLETE. Next: Honor Batch 26 (600 Pro 5G, 600 5G, 600 Lite 5G, Magic8 Pro, Magic V6, Magic V5; folder 1cgAZtRt8xnNb-cuWY9pJRn3JPLAyXhnq). | Batch 26 done: HONOR 600 Pro 5G, 600 5G, 600 Lite 5G, Magic8 Pro, Magic V6 (Red/White), Magic V5 (Reddish Brown). Next: Honor Batch 27 (X7e, X7d 4G, Play20A, 400 5G cond., 400 Lite 5G cond., X9d 5G cond.). | Batch 27 done: HONOR X7e, X7d (4G), Play20A, 400 5G (Desert Gold), 400 Lite 5G (Velvet Grey), X9d 5G. Next: Honor Batch 28 (X5c Plus cond., X6e cond., 600 Pro MOLLY LE optional, 600S 5G cond.). | Batch 28 done: HONOR X5c Plus, 600 Pro MOLLY LE built; X6e, 600S skipped. HONOR COMPLETE. Next: Infinix. | Infinix started: Batch 29 (6 models) done. Next: Infinix Batch 30 verification (HOT 60i 5G, NOTE 50S 5G, others likely skip) then next brand. | Batch 30 done: Infinix NOTE 50S 5G built, 9 skipped; HOT 70 overview fixed. INFINIX COMPLETE. | Tecno started (folder reused): Batch 31 done (POVA 8 Pro, POVA 8, CAMON Slim, POVA 7 Ultra, SPARK 50 5G, POVA Slim). Next: Tecno Batch 32 verification (SPARK Go 3, POVA 7 5G, SPARK 40 Pro/Pro+, SPARK 50C, POP 20C, SPARK 40, POVA 8 Pro Lamborghini LE, CAMON 40 Pro). | Batch 32 done: Tecno SPARK Go 3, POVA 7 5G, SPARK 40 Pro, SPARK 50C, POP 20C, POVA 8 Pro Tonino Lamborghini LE built; SPARK 40/40 Pro+/CAMON 40 Pro/40C/Go 2 skipped. TECNO COMPLETE. | Huawei started (folder reused): Batch 33 = Pura 90s Pro Max, Pura 90s Pro. Next: Huawei Batch 34 verification (nova Y74, Pura X Max after 17 Dec, Mate X7, Mate 80 Pro, Pura 80 series, nova 14/14 Pro). | Batch 34: HUAWEI nova Y74 (Black) built; Pura X Max revisit after 17 Dec; Mate/Pura 80/nova 14 skipped. HUAWEI COMPLETE. | OnePlus: no official TH retail channel -> skipped (folder empty). | Batch 35: iQOO 15R, Z11, Z11x built; iQOO 15/Neo 10/Z10 skipped. IQOO COMPLETE. Next brand: (see root folders) Motorola / Nothing / Nubia / Sony / ASUS / Google / Nokia - not yet researched. | B36 (2026-12-14): Google/Sony/Nokia/ASUS/Motorola skipped; Nothing done (5); Nubia 5 built, B37 pending. | B37 (2026-12-14): Nubia done (+4 built: Neo 3 GT, Neo 3 5G, Focus 2, A37e; V70 skipped = 2024 launch).",
+ "brands": {
+  "Samsung": {
+   "folder_id": "1mn6sriByG7aZ8MCYYE-5tI9J4j1HQ2Mk",
+   "models": [
+    {
+     "name": "Galaxy Z Fold8 Ultra",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1lI-iHKrdTt5h5gerKuxmcRNZvA3fCQxW",
+     "local": "/workspace/nut-mobile/samsung/galaxy-z-fold8-ultra",
+     "drive_folder_id": "1lI-iHKrdTt5h5gerKuxmcRNZvA3fCQxW"
+    },
+    {
+     "name": "Galaxy Z Fold8",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1J5c0Se9pT2UePQ1bi40iUBFku7uRnofQ",
+     "local": "/workspace/nut-mobile/samsung/galaxy-z-fold8",
+     "drive_folder_id": "1J5c0Se9pT2UePQ1bi40iUBFku7uRnofQ"
+    },
+    {
+     "name": "Galaxy Z Flip8",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/14K77qamAHKvo0LKP9M5pXvo63ja34Oam",
+     "local": "/workspace/nut-mobile/samsung/galaxy-z-flip8",
+     "drive_folder_id": "14K77qamAHKvo0LKP9M5pXvo63ja34Oam"
+    },
+    {
+     "name": "Galaxy Z Fold7",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1LbJw0taarwnIH5BfJM3v_QPv4E-j0kbN",
+     "local": "/workspace/nut-mobile/samsung/galaxy-z-fold7",
+     "drive_folder_id": "1LbJw0taarwnIH5BfJM3v_QPv4E-j0kbN"
+    },
+    {
+     "name": "Galaxy Z Flip7",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1Lf9WRml75AzQ5xuqwD9CCzNewl5AHd6D",
+     "local": "/workspace/nut-mobile/samsung/galaxy-z-flip7",
+     "drive_folder_id": "1Lf9WRml75AzQ5xuqwD9CCzNewl5AHd6D"
+    },
+    {
+     "name": "Galaxy S26 Ultra",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1da8LNKprioLqSCPcpDyPAAXX9yGMMY4W",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s26-ultra",
+     "drive_folder_id": "1da8LNKprioLqSCPcpDyPAAXX9yGMMY4W"
+    },
+    {
+     "name": "Galaxy S26+",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1X4vL8yYT2QXktENj1LGRcI27KUP5HfTp",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s26-plus",
+     "drive_folder_id": "1X4vL8yYT2QXktENj1LGRcI27KUP5HfTp"
+    },
+    {
+     "name": "Galaxy S26",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1ViNS-ZzXFbiuDMytxKJUjgfJrlEwdF0u",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s26",
+     "drive_folder_id": "1ViNS-ZzXFbiuDMytxKJUjgfJrlEwdF0u"
+    },
+    {
+     "name": "Galaxy S26 FE",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/12RhErptvvAujmra5FfAFXKKhkCIUvTx8",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s26-fe",
+     "drive_folder_id": "12RhErptvvAujmra5FfAFXKKhkCIUvTx8"
+    },
+    {
+     "name": "Galaxy S25 Ultra",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1pQUkdcrwFwn08ufKlQKfCtm_yOpzbEXx",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s25-ultra",
+     "drive_folder_id": "1pQUkdcrwFwn08ufKlQKfCtm_yOpzbEXx"
+    },
+    {
+     "name": "Galaxy S25 FE",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1ApIDLzS6Dv0Vcym0d51UXLOdrnVNbSp2",
+     "local": "/workspace/nut-mobile/samsung/galaxy-s25-fe",
+     "drive_folder_id": "1ApIDLzS6Dv0Vcym0d51UXLOdrnVNbSp2"
+    },
+    {
+     "name": "Galaxy A57 5G",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/121GpTtrj9yoqHussB3RThH6npbvsN1hz",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a57-5g",
+     "drive_folder_id": "121GpTtrj9yoqHussB3RThH6npbvsN1hz"
+    },
+    {
+     "name": "Galaxy A37 5G",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1BBjNbPn8laO1Mcy-lNrR8nhoJpAJLpMH",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a37-5g",
+     "drive_folder_id": "1BBjNbPn8laO1Mcy-lNrR8nhoJpAJLpMH"
+    },
+    {
+     "name": "Galaxy A27 5G",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1pKo5D5O4eVXCvd6BeV6fjWEL6vg7WOhF",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a27-5g",
+     "drive_folder_id": "1pKo5D5O4eVXCvd6BeV6fjWEL6vg7WOhF"
+    },
+    {
+     "name": "Galaxy A18",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1Y8J69NQge7N--zSk2U-r_Zqu38g12kTh",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a18",
+     "drive_folder_id": "1Y8J69NQge7N--zSk2U-r_Zqu38g12kTh"
+    },
+    {
+     "name": "Galaxy A17 5G",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/15-5EwtlmHxN4IzhThSd1f3Yir-u1fsM-",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a17-5g",
+     "drive_folder_id": "15-5EwtlmHxN4IzhThSd1f3Yir-u1fsM-"
+    },
+    {
+     "name": "Galaxy A17",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1Fw192AoKIQgPyfN9olYXOpqekr--RF3S",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a17",
+     "drive_folder_id": "1Fw192AoKIQgPyfN9olYXOpqekr--RF3S",
+     "doc": "https://docs.google.com/document/d/1mvHzIk4fOUHnzOzV_RGb3C7DsJNeo_IWNmy4sU-BLFA/edit?usp=drivesdk"
+    },
+    {
+     "name": "Galaxy A08",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1W-P_ujxIgphQajHG7lo5c-K158ZuW7mL",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a08",
+     "drive_folder_id": "1W-P_ujxIgphQajHG7lo5c-K158ZuW7mL",
+     "doc": "https://docs.google.com/document/d/1ezG1PLlVc4WbJM5AD2S4_Z0n6cyonyUMncfkFoh7zzo/edit?usp=drivesdk"
+    },
+    {
+     "name": "Galaxy A07 5G",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1kDKE7HdsultwE_P09LibyY4PQpvo9peM",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a07-5g",
+     "drive_folder_id": "1kDKE7HdsultwE_P09LibyY4PQpvo9peM",
+     "doc": "https://docs.google.com/document/d/1x7yUGpPkEmNNuQJ2hU5_6b6t4OyRCJD-Wv3f7TGQmJI/edit?usp=drivesdk"
+    },
+    {
+     "name": "Galaxy A07",
+     "year": "2025",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1UWcTskzsWnAqtsGjaGsYHyOwH4PP46A2",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a07",
+     "drive_folder_id": "1UWcTskzsWnAqtsGjaGsYHyOwH4PP46A2",
+     "doc": "https://docs.google.com/document/d/1kciBnkOCWg9jvEq8d0YTXFTsWpoSFl_zoFc-5EySmk4/edit?usp=drivesdk"
+    },
+    {
+     "name": "Galaxy A07s",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/1Znp1tag-neti1kGkCcpwo0g_x4miSgtQ",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a07s",
+     "drive_folder_id": "1Znp1tag-neti1kGkCcpwo0g_x4miSgtQ",
+     "doc": "https://docs.google.com/document/d/10Cgj82KoM6k-V25m6zY5xVxFIVcTNnfVkv358GIWX-M/edit?usp=drivesdk"
+    },
+    {
+     "name": "Galaxy A56 5G",
+     "year": "2025",
+     "status": "done",
+     "batch": 5,
+     "drive_folder": "https://drive.google.com/drive/folders/1k0DqN4AeCki50TiRiTjZc3IyhonSVHEW",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a56-5g",
+     "drive_folder_id": "1k0DqN4AeCki50TiRiTjZc3IyhonSVHEW",
+     "doc_id": "1XVYCXslCejbkY-cGMtk05tuCMa45QIt0Ih-ZWpGq1SM",
+     "files": 5
+    },
+    {
+     "name": "Galaxy A36 5G",
+     "year": "2025",
+     "status": "done",
+     "batch": 5,
+     "drive_folder": "https://drive.google.com/drive/folders/1tBceA7xzfseQBzs-C_Hlfgu2g9Rakkyt",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a36-5g",
+     "drive_folder_id": "1tBceA7xzfseQBzs-C_Hlfgu2g9Rakkyt",
+     "doc_id": "1uTeQrO3PjKae8vEq_juvKtTWJOAUUJU55xEAlgGtHm4",
+     "files": 5
+    },
+    {
+     "name": "Galaxy A26 5G",
+     "year": "2025",
+     "status": "done",
+     "batch": 5,
+     "drive_folder": "https://drive.google.com/drive/folders/13mud6aFQ-wA6vmrF1qlVqbjtB59DDdsM",
+     "local": "/workspace/nut-mobile/samsung/galaxy-a26-5g",
+     "drive_folder_id": "13mud6aFQ-wA6vmrF1qlVqbjtB59DDdsM",
+     "doc_id": "1sr2OMrAs1NbQeVxwc2WGMzaEI6GxhG6_qo0wS58QG-0",
+     "files": 4
+    }
+   ],
+   "complete": true,
+   "summary": "24/24 models done"
+  },
+  "Vivo": {
+   "models": [
+    {
+     "name": "vivo V80",
+     "year": "2026",
+     "status": "done",
+     "drive_folder": "https://drive.google.com/drive/folders/14geaj7PRcgtwXnaHIN1T-JhW-cCE8qar",
+     "drive_folder_id": "14geaj7PRcgtwXnaHIN1T-JhW-cCE8qar",
+     "series": "V",
+     "batch": null
+    },
+    {
+     "name": "vivo X500 Pro Max",
+     "year": "2026",
+     "series": "X",
+     "status": "done",
+     "batch": 13,
+     "drive_folder": "https://drive.google.com/drive/folders/1_OdGP9k9xozua1Ax5yNU1V1el9-6tL0V",
+     "drive_folder_id": "1_OdGP9k9xozua1Ax5yNU1V1el9-6tL0V",
+     "doc_id": "1MoGOzhMqgo2A2lce78oCjAdXydo1Ei1SBmE8OfX1wkw",
+     "local": "/workspace/nut-mobile/vivo/x500-pro-max",
+     "files": 6
+    },
+    {
+     "name": "vivo X500 Pro",
+     "year": "2026",
+     "series": "X",
+     "status": "done",
+     "batch": 13,
+     "drive_folder": "https://drive.google.com/drive/folders/1-UNB0tjWjhcQ-NiG-B0SX-YtTYylcN8u",
+     "drive_folder_id": "1-UNB0tjWjhcQ-NiG-B0SX-YtTYylcN8u",
+     "doc_id": "167ZWRmRhMuvylcvuoGJPOagC1i7w5RATq4GEnbt50b0",
+     "local": "/workspace/nut-mobile/vivo/x500-pro",
+     "files": 5
+    },
+    {
+     "name": "vivo X500",
+     "year": "2026",
+     "series": "X",
+     "status": "done",
+     "batch": 13,
+     "drive_folder": "https://drive.google.com/drive/folders/12n1uzcUjVAboMCYVq7QfA7JUXk5A38cc",
+     "drive_folder_id": "12n1uzcUjVAboMCYVq7QfA7JUXk5A38cc",
+     "doc_id": "1DIA4XKUnAFkyepv74qMPZKevvh8trXunWfpmNxwRocI",
+     "local": "/workspace/nut-mobile/vivo/x500",
+     "files": 6
+    },
+    {
+     "name": "vivo X300 Ultra",
+     "year": "2026",
+     "series": "X",
+     "status": "done",
+     "batch": 13,
+     "drive_folder": "https://drive.google.com/drive/folders/1X_W29bWCNs0qpvkpbhOj6evmVJgQiEBq",
+     "drive_folder_id": "1X_W29bWCNs0qpvkpbhOj6evmVJgQiEBq",
+     "doc_id": "1LmHdhgl5wJi--9Rrg7Dq-6CLwuKBqDiML5ErW7Q74QY",
+     "local": "/workspace/nut-mobile/vivo/x300-ultra",
+     "files": 5
+    },
+    {
+     "name": "vivo X300 FE",
+     "year": "2026",
+     "series": "X",
+     "status": "done",
+     "batch": 13,
+     "drive_folder": "https://drive.google.com/drive/folders/15pb5MFHpGYheAVZiYxouuhD0l7RMyhQK",
+     "drive_folder_id": "15pb5MFHpGYheAVZiYxouuhD0l7RMyhQK",
+     "doc_id": "17CmrHfz6lY546LbCUh0ZPwjPDq-myfP8z9cTI_UqYb0",
+     "local": "/workspace/nut-mobile/vivo/x300-fe",
+     "files": 6
+    },
+    {
+     "name": "vivo X300 Pro",
+     "year": "2025",
+     "series": "X",
+     "status": "done",
+     "batch": 14,
+     "on_sale_check": "vivo shop InStock 39,999 + Advice list",
+     "drive_folder": "https://drive.google.com/drive/folders/1kwN4nN6Kj7pcjBiW5Z82D_27sUcesCCd",
+     "drive_folder_id": "1kwN4nN6Kj7pcjBiW5Z82D_27sUcesCCd",
+     "doc_id": "1gPEBkUbZe5Ggop6fPUDtVAMbxEu3-bey6HucQoTLO-g",
+     "local": "/workspace/nut-mobile/vivo/x300-pro",
+     "files": 6,
+     "stock_note": "vivo shop 16+512 39,999 (12+256 SKU also shown at 39,999 - unconfirmed); 12+256 Dune Brown/Phantom Black InStock"
+    },
+    {
+     "name": "vivo X300",
+     "year": "2025",
+     "series": "X",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock + BaNANA OutOfStock + not on Advice list (14-Dec-2026)"
+    },
+    {
+     "name": "vivo X Fold5",
+     "year": "2025",
+     "series": "X",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "no vivo shop listing, BaNANA OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo X200 FE",
+     "year": "2025",
+     "series": "X",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo V80 FE",
+     "year": "2026",
+     "series": "V",
+     "status": "done",
+     "batch": 14,
+     "on_sale_check": "Advice list",
+     "drive_folder": "https://drive.google.com/drive/folders/1AQEzru1FowWdQyxVtumv1p-tFmwE02ea",
+     "drive_folder_id": "1AQEzru1FowWdQyxVtumv1p-tFmwE02ea",
+     "doc_id": "1GE4lQWUAMfTt4QIqE2391f8fyRc-XTB3CsKhwghTP4Q",
+     "local": "/workspace/nut-mobile/vivo/v80-fe",
+     "files": 5,
+     "stock_note": "6+256 19,999 launch 4-Dec-2026 (TechOffside), Advice 19,999; images = vivo.com/th Picture_library (group shot + gold back/front; green = side+front only, no clean standalone back)"
+    },
+    {
+     "name": "vivo V80 Lite 5G",
+     "year": "2026",
+     "series": "V",
+     "status": "done",
+     "batch": 14,
+     "on_sale_check": "vivo shop InStock 13,999 + Advice",
+     "drive_folder": "https://drive.google.com/drive/folders/12uAdDU2n9msOTYpnAShWO3tGksHqZFm1",
+     "drive_folder_id": "12uAdDU2n9msOTYpnAShWO3tGksHqZFm1",
+     "doc_id": "1j40Qp0knfukehYPZg8W8FWaojo3sXayAuahhVjTtcZ4",
+     "local": "/workspace/nut-mobile/vivo/v80-lite-5g",
+     "files": 6,
+     "stock_note": "6+128 13,999 / 6+256 15,999 vivo shop InStock + Advice"
+    },
+    {
+     "name": "vivo V70",
+     "year": "2026",
+     "series": "V",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo V70 FE",
+     "year": "2026",
+     "series": "V",
+     "status": "done",
+     "batch": 14,
+     "on_sale_check": "vivo shop InStock 16,999 + Advice",
+     "drive_folder": "https://drive.google.com/drive/folders/1zgQ6hHVTi2uAkbSD-elRVnQdovj66XKy",
+     "drive_folder_id": "1zgQ6hHVTi2uAkbSD-elRVnQdovj66XKy",
+     "doc_id": "1mP4ZP8CvESY8F1VzyGD8vWA2DIDOgFsI35JlVwQqnus",
+     "local": "/workspace/nut-mobile/vivo/v70-fe",
+     "files": 6,
+     "stock_note": "8+256 14,499 (OOS) / 12+256 16,999 vivo shop InStock (Purple/Blue), Advice Urban Silver 16,999"
+    },
+    {
+     "name": "vivo V60",
+     "year": "2025",
+     "series": "V",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo V60 Lite",
+     "year": "2025",
+     "series": "V",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo V50",
+     "year": "2025",
+     "series": "V",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo V50 Lite 5G",
+     "year": "2025",
+     "series": "V",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo Y32 5G",
+     "year": "2026",
+     "series": "Y",
+     "status": "done",
+     "batch": 14,
+     "on_sale_check": "Advice list",
+     "drive_folder": "https://drive.google.com/drive/folders/1MXnz5dTIPC8CAcZzN8nSnhjCItXSVNmX",
+     "drive_folder_id": "1MXnz5dTIPC8CAcZzN8nSnhjCItXSVNmX",
+     "doc_id": "1rkkYE5HISyOZ5YGAP7_Zz_ffr7agUJjVGG4MDam2vRk",
+     "local": "/workspace/nut-mobile/vivo/y32-5g",
+     "files": 5,
+     "stock_note": "6+128 12,999 regular (Advice), promo 11,999 1-Dec-2026..3-Jan-2027 (Telecomlover); images = vivo.com/th Picture_library (black = side+front only)"
+    },
+    {
+     "name": "vivo Y32",
+     "year": "2026",
+     "series": "Y",
+     "status": "done",
+     "batch": 15,
+     "on_sale_check": "Advice list + vivo.com/th",
+     "drive_folder": "https://drive.google.com/drive/folders/12rRvxRA9WS0VFq_SXH6Frmn5k69EgBZR",
+     "drive_folder_id": "12rRvxRA9WS0VFq_SXH6Frmn5k69EgBZR",
+     "doc_id": "1Sss5l0ru8rzlwF-tkH6UCpxxRffmVhjeT788AT1VZ5g",
+     "local": "/workspace/nut-mobile/vivo/y32",
+     "files": 5,
+     "stock_note": "Y32 (4G) 4+128 launched TH 1-Dec-2026: regular 9,999 (Advice), launch promo 9,499 until 3-Jan-2027 (Telecomlover/TechOffside); Advice lists Gold + Red(Burgundy Night). Images = vivo.com/th param-page colour swatch renders (640px RGBA, back+front combo; slightly soft when upscaled). Colors: Pearl Gold, Burgundy Night (Jet Black is 5G only)."
+    },
+    {
+     "name": "vivo Y31d",
+     "year": "2026",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo Y21 5G",
+     "year": "2026",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "no vivo shop listing, not on Advice list"
+    },
+    {
+     "name": "vivo Y11d",
+     "year": "2026",
+     "series": "Y",
+     "status": "done",
+     "batch": 15,
+     "on_sale_check": "BaNANA InStock + Advice list (vivo shop OOS)",
+     "drive_folder": "https://drive.google.com/drive/folders/1hR11yCZJIghkuhwc1arP260GmEe05KMX",
+     "drive_folder_id": "1hR11yCZJIghkuhwc1arP260GmEe05KMX",
+     "doc_id": "1XZBVxx8gOQadjsoyBsoyg5mtEuS3GqGA4L58NCDo4Ww",
+     "local": "/workspace/nut-mobile/vivo/y11d",
+     "files": 5,
+     "stock_note": "4+128 7,499 (vivo shop/Advice/BaNANA); vivo shop OOS but BaNANA InStock (Voyage Black 7,387 after voucher) + Advice price list. Images = shop.vivo.com/th product 2296 sku images ([0]=combo,[1]=front,[2]=back 800px RGBA). Siamphone y11d page is the 2020 model - ignore."
+    },
+    {
+     "name": "vivo Y05",
+     "year": "2026",
+     "series": "Y",
+     "status": "done",
+     "batch": 15,
+     "on_sale_check": "BaNANA InStock + Advice list (vivo shop OOS)",
+     "drive_folder": "https://drive.google.com/drive/folders/1wKWeRHNcXLgREMlft_4qDJ9-YNVcLXWt",
+     "drive_folder_id": "1wKWeRHNcXLgREMlft_4qDJ9-YNVcLXWt",
+     "doc_id": "1rUNGi3VqBxMVxoDRjIcPcZCa2lsb6v0n_dPg2EhoBKY",
+     "local": "/workspace/nut-mobile/vivo/y05",
+     "files": 6,
+     "stock_note": "4+64 5,499 / 4+128 5,799 (vivo shop + Advice; Advice online 5,680); TH release 18-Feb-2026 (Siamphone). vivo shop OOS but BaNANA InStock + Advice list (Platinum/Black/Blue). Images = shop.vivo.com/th product 2288 sku images (3 colors, clean 800px RGBA)."
+    },
+    {
+     "name": "vivo Y31 5G",
+     "year": "2025",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo Y39 5G",
+     "year": "2025",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo Y21d",
+     "year": "2025",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    },
+    {
+     "name": "vivo Y04",
+     "year": "2025",
+     "series": "Y",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "vivo shop OutOfStock, not on Advice list"
+    }
+   ],
+   "folder_id": "140jh2xhoJZyGQLdUgm16wgb_POg-wRAv",
+   "status": "done",
+   "size_note": "Brand #3: 28 models 2025-2026 on vivo.com/th product pages (probed 14-Dec-2026; 27 to build + V80 done). iQOO models (iQOO 15/15R/Z10/Z11 etc.) go to iQOO folder. verify_stock=true: launch year or current stock not yet confirmed (Y04 global Jan-2025, Y11d, Y31d, Y05; V50 Feb-2025 & X200 FE Jul-2025 may be sold out).",
+   "sources": [
+    "https://www.vivo.com/th/products/<slug>",
+    "https://tech.kapook.com/view/297943",
+    "https://www.advice.co.th/nescen-n004/product/pricelist?cate=smartphone-tablet&sub=012525"
+   ],
+   "excluded": "X200/X200 Pro (TH Nov-2024), Y19s (2024), Y21 (2021), Y31 4G (2021), Y50 (2020); vivo.com/th has no pages for V60 Lite 5G, V70 Lite, Y29/Y29 5G, Y19s Pro, Y400, X Fold6 (Kapook mentions V60 Lite 5G - verify); China-only S50/S50 Pro mini/S2 FE excluded.",
+   "scope_rule": "Dec-2026 user rule: only models currently on sale in TH (vivo shop InStock, or listed at Advice/BaNANA/Jaymart). Others = skipped_not_on_sale.",
+   "final_count": "14 built (V80 + B13 x5 + B14 x5 + B15 x3); 14 skipped_not_on_sale; none pending"
+  },
+  "Oppo": {
+   "folder_id": "10MYy7xHBRYndbVOVTcFllbCx7Nx8dX4j",
+   "status": "done",
+   "size_note": "Brand #2: 39 models 2025-2026 on oppo.com/th (official TH page, 13 Dec 2026). Vivo ~25-30, Xiaomi ~10, Redmi ~10, POCO ~14 (separate Drive folders), Apple ~8-10. Models flagged verify_stock=true appear on official TH page but may be legacy/discontinued - confirm on oppo.com/th/Advice/BaNANA before building; drop if not sold.",
+   "sources": [
+    "https://www.oppo.com/th/smartphones/",
+    "https://tech.kapook.com/view/302183",
+    "https://www.advice.co.th/nescen-n004/product/pricelist?cate=smartphone-tablet&sub=026219",
+    "https://www.siamphone.com/spec/oppo/index.htm"
+   ],
+   "excluded": "Find X8/X8 Pro (Nov 2024), Reno12/12F/12 Pro (2024), A38/A18 (2023-24), Find N3/N3 Flip (2023); Find X10 E / F35 / K15 not confirmed on TH site; \"Find X10 Pro Mex\" on Advice list = unclear (typo for Max?) - verify; OPPO A6 Pro 4G on Siamphone not on official TH page",
+   "models": [
+    {
+     "name": "Find X10 Pro Max",
+     "year": "2026",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/1vOI5oZh6ei-fDVnLhs-6US-ggws8K6lG",
+     "drive_folder_id": "1vOI5oZh6ei-fDVnLhs-6US-ggws8K6lG",
+     "doc_id": "1baED5n-SJN2gJ0jYpcqaUBd9B-tr8pZiCcRxH8NfzbE",
+     "local": "/workspace/nut-mobile/oppo/find-x10-pro-max",
+     "files": 5
+    },
+    {
+     "name": "Find X10",
+     "year": "2026",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/1D0ib4CCCHlrWpqCA06fmA23sY_4vfXyI",
+     "drive_folder_id": "1D0ib4CCCHlrWpqCA06fmA23sY_4vfXyI",
+     "doc_id": "1ACJAuTPdcMxjEYowBmE8yb_TAfuPZw9vc3Q2vjBnCv0",
+     "local": "/workspace/nut-mobile/oppo/find-x10",
+     "files": 6
+    },
+    {
+     "name": "Find X9 Ultra",
+     "year": "2026",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/1jSOih97Uu52Pt9SR78H1fRA3pYa7DyTR",
+     "drive_folder_id": "1jSOih97Uu52Pt9SR78H1fRA3pYa7DyTR",
+     "doc_id": "1ysfG1EuuHvKsJMJ5cer2LVOBayWwFPqxTVUrO5R7r2U",
+     "local": "/workspace/nut-mobile/oppo/find-x9-ultra",
+     "files": 5
+    },
+    {
+     "name": "Find X9s",
+     "year": "2026",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/1XW6vHE--hIJP4mcFITlpYBBjlKiQKu_t",
+     "drive_folder_id": "1XW6vHE--hIJP4mcFITlpYBBjlKiQKu_t",
+     "doc_id": "1T3MeDQblEAzyPmmWah5Y2-e04NK0TxqbDANUW4n-xr0",
+     "local": "/workspace/nut-mobile/oppo/find-x9s",
+     "files": 6
+    },
+    {
+     "name": "Find X9 Pro",
+     "year": "2025",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/15AIGjGlYcpxHpfl75PXnrwMvfaCzEAby",
+     "drive_folder_id": "15AIGjGlYcpxHpfl75PXnrwMvfaCzEAby",
+     "doc_id": "1khCAnHdBdugmOaCgdw2icN1MtXK5urtMyAmjTFVXMZ8",
+     "local": "/workspace/nut-mobile/oppo/find-x9-pro",
+     "files": 6
+    },
+    {
+     "name": "Find X9",
+     "year": "2025",
+     "series": "Find X",
+     "status": "done",
+     "batch": 6,
+     "drive_folder": "https://drive.google.com/drive/folders/1H5K4Ai70rVxb5zyWQDUW7AZJzb8g6hTr",
+     "drive_folder_id": "1H5K4Ai70rVxb5zyWQDUW7AZJzb8g6hTr",
+     "doc_id": "1iijX5ema5VeIeTc7CBwb31TYvJk0Tev4d7qhOll2tck",
+     "local": "/workspace/nut-mobile/oppo/find-x9",
+     "files": 6
+    },
+    {
+     "name": "Find N6",
+     "year": "2026",
+     "series": "Find N",
+     "status": "done",
+     "batch": 7,
+     "drive_folder": "https://drive.google.com/drive/folders/1CQlVTW4iBGRFguSnxB1OQvanguRh8Rsj",
+     "drive_folder_id": "1CQlVTW4iBGRFguSnxB1OQvanguRh8Rsj",
+     "doc_id": "1-y-HyJdwDaRM92rr1K3kiVafn_vAHRKt7yyH8wyrsMw",
+     "local": "/workspace/nut-mobile/oppo/find-n6",
+     "files": 5
+    },
+    {
+     "name": "Find N5",
+     "year": "2025",
+     "series": "Find N",
+     "status": "done",
+     "batch": 7,
+     "drive_folder": "https://drive.google.com/drive/folders/1zE9T4Ok72GQD43Jk8JuIW-6Gc4bAAeQF",
+     "drive_folder_id": "1zE9T4Ok72GQD43Jk8JuIW-6Gc4bAAeQF",
+     "doc_id": "1zKOrrzn5c0805Wv-miboBoEqDxbeeH43oCRHHIXN9os",
+     "local": "/workspace/nut-mobile/oppo/find-n5",
+     "files": 5
+    },
+    {
+     "name": "Reno16 Pro 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 7,
+     "drive_folder": "https://drive.google.com/drive/folders/1WwvS_piqk8FS4EeR_47IlrXswpdxApRl",
+     "drive_folder_id": "1WwvS_piqk8FS4EeR_47IlrXswpdxApRl",
+     "doc_id": "1V4KbmjUVjiYoo_ojTqr0_qRyPm53lYSQF2kjk2kGiAg",
+     "local": "/workspace/nut-mobile/oppo/reno16-pro-5g",
+     "files": 5
+    },
+    {
+     "name": "Reno16 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 7,
+     "drive_folder": "https://drive.google.com/drive/folders/1pXWBeaqC19cC3panKztj4bc1EEwOLsW1",
+     "drive_folder_id": "1pXWBeaqC19cC3panKztj4bc1EEwOLsW1",
+     "doc_id": "1T--n8pNJyce9UjErcphHwp3b-zqEam8mZG2W6aSS9Xc",
+     "local": "/workspace/nut-mobile/oppo/reno16-5g",
+     "files": 6
+    },
+    {
+     "name": "Reno16 F 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 7,
+     "drive_folder": "https://drive.google.com/drive/folders/1VTfgTBgTuHZ5ddY3dD238NFGYflNNCaB",
+     "drive_folder_id": "1VTfgTBgTuHZ5ddY3dD238NFGYflNNCaB",
+     "doc_id": "1eWCd3UE_DqNTCI_ba6dD3RBHvjs4VIwDKXYlbAjF2Hk",
+     "local": "/workspace/nut-mobile/oppo/reno16-f-5g",
+     "files": 6
+    },
+    {
+     "name": "Reno15 Pro Max 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 8,
+     "drive_folder": "https://drive.google.com/drive/folders/15EGt4qKUWRWb7k9-ZrlTVnW-Z6wsn7CV",
+     "drive_folder_id": "15EGt4qKUWRWb7k9-ZrlTVnW-Z6wsn7CV",
+     "doc_id": "1LwgYXcd2tdH0gCZb3Ng-8d4NmjogcwwTKfNNA5Vd6UA",
+     "local": "/workspace/nut-mobile/oppo/reno15-pro-max-5g",
+     "files": 5
+    },
+    {
+     "name": "Reno15 Pro 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 8,
+     "drive_folder": "https://drive.google.com/drive/folders/13ShtACigxVaooA6dV5V7bmYHyqukUF-W",
+     "drive_folder_id": "13ShtACigxVaooA6dV5V7bmYHyqukUF-W",
+     "doc_id": "1Tva-RFimorZa-pqJ3W9A1IgQiY3QFzy_3U_pldRtqxI",
+     "local": "/workspace/nut-mobile/oppo/reno15-pro-5g",
+     "files": 5
+    },
+    {
+     "name": "Reno15 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 8,
+     "drive_folder": "https://drive.google.com/drive/folders/1wo-OUbtlIrUtfWAQt99gyAR28d_8wuR8",
+     "drive_folder_id": "1wo-OUbtlIrUtfWAQt99gyAR28d_8wuR8",
+     "doc_id": "1RPNn2qKFI-Cv0IKTci8McfMK6WWeFcdOZ9Xx3f5nQ5w",
+     "local": "/workspace/nut-mobile/oppo/reno15-5g",
+     "files": 6
+    },
+    {
+     "name": "Reno15 F 5G",
+     "year": "2026",
+     "series": "Reno",
+     "status": "done",
+     "batch": 8,
+     "drive_folder": "https://drive.google.com/drive/folders/1bP6ma-lUnngiaye_6svwui0bond8_4o0",
+     "drive_folder_id": "1bP6ma-lUnngiaye_6svwui0bond8_4o0",
+     "doc_id": "1ogthg6sx1FZdhqz3XPQrSk4kUSAVq78wK-0zVkj2mWE",
+     "local": "/workspace/nut-mobile/oppo/reno15-f-5g",
+     "files": 6
+    },
+    {
+     "name": "Reno14 Pro 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 8,
+     "drive_folder": "https://drive.google.com/drive/folders/1jYsXSyEchzVYO4aydzdLrxfS1-SknMbp",
+     "drive_folder_id": "1jYsXSyEchzVYO4aydzdLrxfS1-SknMbp",
+     "doc_id": "1Z__J4jFBJsWtNEZ6N_ddR92rb4LZiwNlfDadVyNgmS8",
+     "local": "/workspace/nut-mobile/oppo/reno14-pro-5g",
+     "files": 5
+    },
+    {
+     "name": "Reno14 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 9,
+     "drive_folder": "https://drive.google.com/drive/folders/1sERhE_Tk-bN12BGdtyzjY9ehxl_iKgvH",
+     "drive_folder_id": "1sERhE_Tk-bN12BGdtyzjY9ehxl_iKgvH",
+     "doc_id": "1b4sEibCq3u99Sqy4IDwDvrtKMi_QvSOy4-ZkSb9mG9o",
+     "local": "/workspace/nut-mobile/oppo/reno14-5g",
+     "files": 6,
+     "stock_note": "still on OPPO Store TH"
+    },
+    {
+     "name": "Reno14 F 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 9,
+     "drive_folder": "https://drive.google.com/drive/folders/1ucPbn24KE4qyT1ZVE72AnM9YrKG94s-4",
+     "drive_folder_id": "1ucPbn24KE4qyT1ZVE72AnM9YrKG94s-4",
+     "doc_id": "17mZnKXpB9XZPxBgWWYUopJBDjLazp0_59hQoXg5xMeg",
+     "local": "/workspace/nut-mobile/oppo/reno14-f-5g",
+     "files": 6,
+     "stock_note": "still on OPPO Store TH"
+    },
+    {
+     "name": "Reno13 Pro 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 9,
+     "drive_folder": "https://drive.google.com/drive/folders/1-2-hVoE3_sL7nW6LB0FDvwDbR3OsY9pT",
+     "drive_folder_id": "1-2-hVoE3_sL7nW6LB0FDvwDbR3OsY9pT",
+     "doc_id": "1P4WxXCbUIRMxuH1w1lXirJLNMKJbpY3INPPazJVmH4Y",
+     "local": "/workspace/nut-mobile/oppo/reno13-pro-5g",
+     "files": 5,
+     "stock_note": "low stock: TH store only Plume Purple"
+    },
+    {
+     "name": "Reno13 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 9,
+     "drive_folder": "https://drive.google.com/drive/folders/150VAuR46HNgZs0xLstLAoGhr2z4F_hgo",
+     "drive_folder_id": "150VAuR46HNgZs0xLstLAoGhr2z4F_hgo",
+     "doc_id": "1NNR7SkiA28hsULzoKoa5qpqgtvo28RzvfEZ-0KamFq8",
+     "local": "/workspace/nut-mobile/oppo/reno13-5g",
+     "files": 5,
+     "stock_note": "low stock: BaNANA out of stock online"
+    },
+    {
+     "name": "Reno13 F 5G",
+     "year": "2025",
+     "series": "Reno",
+     "status": "done",
+     "batch": 9,
+     "drive_folder": "https://drive.google.com/drive/folders/1ND5fz0OyohjwzZpClA2pn5a242R9-0BZ",
+     "drive_folder_id": "1ND5fz0OyohjwzZpClA2pn5a242R9-0BZ",
+     "doc_id": "1M9M2BO-DzphspzR-F3wAI1ps3z__i6XvRIUsakIOboU",
+     "local": "/workspace/nut-mobile/oppo/reno13-f-5g",
+     "files": 6,
+     "stock_note": "still on OPPO Store TH"
+    },
+    {
+     "name": "A7 Pro Max 5G",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 10,
+     "drive_folder": "https://drive.google.com/drive/folders/1rDaSrLyd0jc6VCrP0448WStbzATOOFF3",
+     "drive_folder_id": "1rDaSrLyd0jc6VCrP0448WStbzATOOFF3",
+     "doc_id": "1_BE4Jzcg0g_p3Np23vHgk-7JRWz-0EilWM0J0zRBCtk",
+     "local": "/workspace/nut-mobile/oppo/a7-pro-max-5g",
+     "files": 5
+    },
+    {
+     "name": "A7 Pro 5G",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 10,
+     "drive_folder": "https://drive.google.com/drive/folders/152D_sC9VZXpiD8ZkFgZh7ta_ZdgNf_KZ",
+     "drive_folder_id": "152D_sC9VZXpiD8ZkFgZh7ta_ZdgNf_KZ",
+     "doc_id": "1wWjqtdsg_jkRaZfuR01MVFXHR-gL-cRfanKeUA4_auQ",
+     "local": "/workspace/nut-mobile/oppo/a7-pro-5g",
+     "files": 6
+    },
+    {
+     "name": "A6 Pro 5G",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 10,
+     "drive_folder": "https://drive.google.com/drive/folders/1zjRkX32WAqCKBNi97_ReJPbjmN3dCCU2",
+     "drive_folder_id": "1zjRkX32WAqCKBNi97_ReJPbjmN3dCCU2",
+     "doc_id": "1yE1dBH9DtNY7jSogRBfmLAvVt6-kuBCIFZ9pqjMT2KY",
+     "local": "/workspace/nut-mobile/oppo/a6-pro-5g",
+     "files": 5
+    },
+    {
+     "name": "A6s 5G",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 10,
+     "drive_folder": "https://drive.google.com/drive/folders/1YHGmJLZ-r1K603JhBqZwc9zZlsgA6-Bl",
+     "drive_folder_id": "1YHGmJLZ-r1K603JhBqZwc9zZlsgA6-Bl",
+     "doc_id": "1XnV0ltEPwy_vQAar6nZYKHxXQP7Ay2xXFJaFNqJ7gu8",
+     "local": "/workspace/nut-mobile/oppo/a6s-5g",
+     "files": 6
+    },
+    {
+     "name": "A6 5G",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 10,
+     "drive_folder": "https://drive.google.com/drive/folders/1P64bs_BIQ8BpxuTZuOlWyHLt01Kdp-U_",
+     "drive_folder_id": "1P64bs_BIQ8BpxuTZuOlWyHLt01Kdp-U_",
+     "doc_id": "1HjZ_PcIfhKXWRXyfSKgBimXdC7YalkOBlAU2ILyEnbU",
+     "local": "/workspace/nut-mobile/oppo/a6-5g",
+     "files": 5,
+     "stock_note": "not on OPPO Store TH; BaNANA 8,499"
+    },
+    {
+     "name": "A6x 5G",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/1Yu2dzcMU-IFCp_3qa0f39I8UHUo2H9Qn",
+     "drive_folder_id": "1Yu2dzcMU-IFCp_3qa0f39I8UHUo2H9Qn",
+     "doc_id": "1dqA18HvyDqv4AlSBUQc8U76wyWykDP1PmVxjwrd9QCQ",
+     "local": "/workspace/nut-mobile/oppo/a6x-5g",
+     "files": 5
+    },
+    {
+     "name": "A6",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/1o2pXf4PiIXQdyoMmJtBPqvxm5vYxjEu9",
+     "drive_folder_id": "1o2pXf4PiIXQdyoMmJtBPqvxm5vYxjEu9",
+     "doc_id": "1A9dE0dve152p5D7cWhPoIbyKA__YKLaZYjRiTPsAc6I",
+     "local": "/workspace/nut-mobile/oppo/a6",
+     "files": 5
+    },
+    {
+     "name": "A6x",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/1jiXW1hkJPsROjHUXtKsTDageybZwp08T",
+     "drive_folder_id": "1jiXW1hkJPsROjHUXtKsTDageybZwp08T",
+     "doc_id": "1WJSC8quNdEaINYL9A6enjIwHA_6sUYtbGRVGmtT5yxY",
+     "local": "/workspace/nut-mobile/oppo/a6x",
+     "files": 6
+    },
+    {
+     "name": "A6t Pro",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/19Jw-vdJ01e23jhqoSqxLcn9SrpWtsRUE",
+     "drive_folder_id": "19Jw-vdJ01e23jhqoSqxLcn9SrpWtsRUE",
+     "doc_id": "1dskPhIME8CvKohh-ZBJ8GeAc7tIDme6T1qLFEAw0_Fk",
+     "local": "/workspace/nut-mobile/oppo/a6t-pro",
+     "files": 5
+    },
+    {
+     "name": "A6t",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/17tbzk9bzmEjs26Swwqp17tNotEd-hEt1",
+     "drive_folder_id": "17tbzk9bzmEjs26Swwqp17tNotEd-hEt1",
+     "doc_id": "1EPAR4JgOrsalrslbg5gBZOehOYA2Rf8qG6APIWQZkEU",
+     "local": "/workspace/nut-mobile/oppo/a6t",
+     "files": 5
+    },
+    {
+     "name": "A6c",
+     "year": "2026",
+     "series": "A",
+     "status": "done",
+     "batch": 11,
+     "drive_folder": "https://drive.google.com/drive/folders/1bnN83nRu9-ZMo87McT5iJiFx_NgT8fe0",
+     "drive_folder_id": "1bnN83nRu9-ZMo87McT5iJiFx_NgT8fe0",
+     "doc_id": "1v1aRGDlET81VQHP6-yVEcb5GqJTphf-KiuiDHPYKdkI",
+     "local": "/workspace/nut-mobile/oppo/a6c",
+     "files": 6
+    },
+    {
+     "name": "A5 Pro 5G",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/15IBbf4ynndot59-KUunFYExXx312aUC4",
+     "drive_folder_id": "15IBbf4ynndot59-KUunFYExXx312aUC4",
+     "doc_id": "1fHv2568b0iu-xNUrNIHj30Or003se-wp-UEndZDHi1E",
+     "local": "/workspace/nut-mobile/oppo/a5-pro-5g",
+     "files": 5,
+     "stock_note": "launch 14-Mar-2025 7,999/9,999; BaNANA 6+128 now 7,499"
+    },
+    {
+     "name": "A5 Pro",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/1Fw-Twa4eJQp_4CFp5Aw81L8KeK9L0ifB",
+     "drive_folder_id": "1Fw-Twa4eJQp_4CFp5Aw81L8KeK9L0ifB",
+     "doc_id": "11Ep5UWdGg6tEtvwmNqLSztnZ0C1QLaDwA72USi1bYf0",
+     "local": "/workspace/nut-mobile/oppo/a5-pro",
+     "files": 5,
+     "stock_note": "launch 28-Mar-2025 5,999/6,999; BaNANA 8+128 now 5,199"
+    },
+    {
+     "name": "A5 5G",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/1jP15WMA4Q23UqhGu3zJ-K1_le-NPQaAP",
+     "drive_folder_id": "1jP15WMA4Q23UqhGu3zJ-K1_le-NPQaAP",
+     "doc_id": "1WLoH5sBmdZuF6pWsStnAFEOoYMetMwNH1OIOP-xrn6c",
+     "local": "/workspace/nut-mobile/oppo/a5-5g",
+     "files": 5,
+     "stock_note": "4+128 5,999 (May-2025); 6+128 6,499 (16-Jul-2025) -> 5,999 from 22-Aug-2025; store also 4+64 SKU (no price)"
+    },
+    {
+     "name": "A5",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/1X8BW9cZiAZROHX5Ua2asMwUeVDbziGG-",
+     "drive_folder_id": "1X8BW9cZiAZROHX5Ua2asMwUeVDbziGG-",
+     "doc_id": "1d6Iod1IG3j5OqNBY-vIsnO_J3vAv6dryV2yAZ1IrbVw",
+     "local": "/workspace/nut-mobile/oppo/a5",
+     "files": 5,
+     "stock_note": "6+128 4,999 (BaNANA)"
+    },
+    {
+     "name": "A5i Pro",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/13zniBm7Ma_gvxFmGJxs4Ng-uEbKG8Xus",
+     "drive_folder_id": "13zniBm7Ma_gvxFmGJxs4Ng-uEbKG8Xus",
+     "doc_id": "11FQ6_jbU07aaPTDhngsrs8YN5bfa_zcrrKsYSd7unsY",
+     "local": "/workspace/nut-mobile/oppo/a5i-pro",
+     "files": 5,
+     "stock_note": "8+128 5,499 launch 23-May-2025, online-only (Shopee/Lazada/TikTok); not on OPPO Store TH"
+    },
+    {
+     "name": "A5i",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/14kHNEfS-uRvOU6LVl7PGl6KzlD-KXFrT",
+     "drive_folder_id": "14kHNEfS-uRvOU6LVl7PGl6KzlD-KXFrT",
+     "doc_id": "1hiIUF073bQHn6jehYnuWiBh_DglvpPzSBY3xwZoRj30",
+     "local": "/workspace/nut-mobile/oppo/a5i",
+     "files": 5,
+     "stock_note": "4+64 2,999 (BaNANA); 4+128 on store, price unconfirmed"
+    },
+    {
+     "name": "A5x",
+     "year": "2025",
+     "series": "A",
+     "status": "done",
+     "batch": 12,
+     "drive_folder": "https://drive.google.com/drive/folders/11LEBnxeB44oJOJkpBw3rijt2Fxkly8Ch",
+     "drive_folder_id": "11LEBnxeB44oJOJkpBw3rijt2Fxkly8Ch",
+     "doc_id": "1DtmHhTPgJVm5XH6flzaU1dj48r1vP4Wil2cEnxvsEVY",
+     "local": "/workspace/nut-mobile/oppo/a5x",
+     "files": 5,
+     "stock_note": "4+128 3,999 launch 23-May-2025; 4+64 on store, price unconfirmed"
+    }
+   ]
+  },
+  "Xiaomi": {
+   "folder_id": "1td09aY87p4gZTuV7crhm7dk4R3v_8SxF",
+   "status": "done",
+   "drive_folder": "https://drive.google.com/drive/folders/1td09aY87p4gZTuV7crhm7dk4R3v_8SxF",
+   "folder_ids_sibling": {
+    "Redmi": "1Adckh9beGRdHZKU83FXAlGxG7L6GIe8z",
+    "POCO": "1EloopWfWqxQ1cdXUIHnUqxzIx9pRAI2h"
+   },
+   "scope_note": "Brand #4. Xiaomi-branded phones ONLY (Xiaomi 18/17/T series etc.). Redmi and POCO go to their own Drive folders. Tablets (Pad) excluded. Verified 14-Dec-2026 against mi.com/th, Advice, BaNANA (+ Siamphone/launch news). mi.com/th buy pages render price 0 via fetch (client-side) so stock = Advice/BaNANA availability.",
+   "sources": [
+    "https://www.mi.com/th/product/<slug>/specs/",
+    "https://www.mi.com/th/product/<slug>/buy/",
+    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/xiaomi-smartphone",
+    "https://www.advice.co.th/product/smartphone/smartphone-xiaomi",
+    "https://www.siamphone.com/spec/xiaomi/"
+   ],
+   "batch_plan": {
+    "16": [
+     "Xiaomi 18 Pro Max",
+     "Xiaomi 18 Pro",
+     "Xiaomi 17 Ultra",
+     "Xiaomi 17",
+     "Xiaomi 17T Pro"
+    ],
+    "17": [
+     "Xiaomi 17T"
+    ],
+    "18": [
+     "Leica Leitzphone powered by Xiaomi"
+    ]
+   },
+   "models": [
+    {
+     "name": "Xiaomi 18 Pro Max",
+     "year": "2026",
+     "series": "18",
+     "status": "done",
+     "batch": 16,
+     "th_launch": "19-20 Nov 2026",
+     "on_sale_check": "BaNANA InStock (Velvet Red 12+256 52,999; list 52,999-57,999); Advice 12+512 Black regular 57,999 / online 54,999; mi.com/th buy 12+256 52,999",
+     "colors_hint": "verify on mi.com specs (Velvet Red seen)",
+     "drive_folder_id": "1Y4lIby6A662f17K-Kk7pn-AIgCPAd-hn",
+     "drive_folder": "https://drive.google.com/drive/folders/1Y4lIby6A662f17K-Kk7pn-AIgCPAd-hn",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-18-pro-max",
+     "colors": [
+      "Black",
+      "White",
+      "Velvet Red"
+     ],
+     "price_note": "12+256 52,999 / 12+512 57,999 (mi.com = launch SRP; all SKUs in stock)"
+    },
+    {
+     "name": "Xiaomi 18 Pro",
+     "year": "2026",
+     "series": "18",
+     "status": "done",
+     "batch": 16,
+     "th_launch": "19-20 Nov 2026",
+     "on_sale_check": "mi.com/th buy 12+256 Velvet Red 44,999 (Early Bird promo up to 11,600 off); no BaNANA/Advice listing found - mi.com only",
+     "colors_hint": "White / Black / Velvet Red (mi.com specs)",
+     "stock_note": "retailer stock unconfirmed - re-check before building",
+     "drive_folder_id": "1SkkIMlv4UsmprjxRZG5sI7PWEc92q88V",
+     "drive_folder": "https://drive.google.com/drive/folders/1SkkIMlv4UsmprjxRZG5sI7PWEc92q88V",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-18-pro",
+     "colors": [
+      "Black",
+      "White",
+      "Velvet Red"
+     ],
+     "price_note": "12+256 44,999 (only SKU); mi.com in stock all colors; also official Shopee/Lazada per TechOffside; no BaNANA/Advice/Jaymart listing found"
+    },
+    {
+     "name": "Xiaomi 17 Ultra",
+     "year": "2026",
+     "series": "17",
+     "status": "done",
+     "batch": 16,
+     "th_launch": "Mar 2026 (SRP 44,990, 16+512)",
+     "on_sale_check": "Advice 16+512 White InStock 39,999 (SRP 44,990); BaNANA OutOfStock (list 44,178-48,990)",
+     "colors_hint": "Black / White / Starlit Green (BaNANA, Siamphone)",
+     "drive_folder_id": "1gg-2gid7kGRjyMLppUJCKQ0MI4nD9c6G",
+     "drive_folder": "https://drive.google.com/drive/folders/1gg-2gid7kGRjyMLppUJCKQ0MI4nD9c6G",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-17-ultra",
+     "colors": [
+      "Black",
+      "White",
+      "Starlit Green"
+     ],
+     "price_note": "16+512 44,990 / 16+1TB 48,990; Starlit Green OOS on mi.com; Advice 16+512 White 39,999"
+    },
+    {
+     "name": "Xiaomi 17",
+     "year": "2026",
+     "series": "17",
+     "status": "done",
+     "batch": 16,
+     "th_launch": "Mar 2026 (SRP 32,990, 12+512)",
+     "on_sale_check": "Advice 12+512 Ice Blue listed (regular 32,990 / online 28,940); BaNANA OutOfStock",
+     "colors_hint": "Black, Ice Blue, ... (verify on mi.com specs)",
+     "drive_folder_id": "1C9EeGRhtWznwgtcRW42Jgu3B_OS3qbEG",
+     "drive_folder": "https://drive.google.com/drive/folders/1C9EeGRhtWznwgtcRW42Jgu3B_OS3qbEG",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-17",
+     "colors": [
+      "Black",
+      "Ice Blue",
+      "Alpine Pink",
+      "Venture Green"
+     ],
+     "price_note": "12+256 29,990 / 12+512 32,990; Venture Green OOS on mi.com; Advice 12+512 28,940"
+    },
+    {
+     "name": "Xiaomi 17T Pro",
+     "year": "2026",
+     "series": "17T",
+     "status": "done",
+     "batch": 16,
+     "th_launch": "28 May 2026",
+     "on_sale_check": "BaNANA InStock (12+512 23,887-25,887); Advice InStock 12+256 Black (regular 27,999 / online 23,549); mi.com buy 12+256 27,999",
+     "colors_hint": "Black / Blue / Purple (Siamphone)",
+     "drive_folder_id": "1QbqXdi6vgLi5mrrupIjvB7UHBX6bH37T",
+     "drive_folder": "https://drive.google.com/drive/folders/1QbqXdi6vgLi5mrrupIjvB7UHBX6bH37T",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-17t-pro",
+     "colors": [
+      "Black",
+      "Deep Blue",
+      "Deep Violet"
+     ],
+     "price_note": "Launch 28-May-2026: 12+256 25,999 / 12+512 27,999 (Thaimobilecenter, Sanook). mi.com current 14-Dec-2026: 27,999 / 29,999 (512 only Deep Blue in stock). Advice 23,549; BaNANA 23,887-25,887. Doc fixed in place batch 18."
+    },
+    {
+     "name": "Xiaomi 17T",
+     "year": "2026",
+     "series": "17T",
+     "status": "done",
+     "batch": 17,
+     "th_launch": "28 May 2026 (from 19,999)",
+     "on_sale_check": "BaNANA InStock (12+512 19,887-21,887); Advice InStock 12+256 Black (regular 21,999 / online 18,999); mi.com API 14-Dec-2026: Opal White/Black/Violet, 12+256 21,999 / 12+512 23,999, in stock (Violet 512 OOS)",
+     "colors_hint": "Opal White / Black / Violet (mi.com store)",
+     "ready": true,
+     "drive_folder_id": "1mJvLvG0Ln85UucqSqfBY_hoDJp_HMvGa",
+     "drive_folder": "https://drive.google.com/drive/folders/1mJvLvG0Ln85UucqSqfBY_hoDJp_HMvGa",
+     "local": "/workspace/nut-mobile/xiaomi/xiaomi-17t",
+     "colors": [
+      "Black",
+      "Opal White",
+      "Violet"
+     ],
+     "price_note": "mi.com now 12+256 21,999 / 12+512 23,999 (Violet 512 OOS); launch 19,999/22,999 (TNN, preorder 30 May-5 Jun 2026); Advice 18,999; BaNANA 19,887-21,887",
+     "file_count": 6
+    },
+    {
+     "name": "Xiaomi 15T Pro",
+     "year": "2025",
+     "series": "15T",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "BaNANA OutOfStock (Black + Gray SKUs, 21,990), AIS sold out, Advice page is a blank/mislabelled shell; mi.com/th page still exists - re-check mi.com stock before Batch 17 | Re-checked 14-Dec-2026 Batch 17: mi.com store API all SKUs OOS -> skip confirmed"
+    },
+    {
+     "name": "Xiaomi 15T",
+     "year": "2025",
+     "series": "15T",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "BaNANA OutOfStock (list 14,990-17,990), Advice out/blank; mi.com/th page still exists - re-check | Re-checked 14-Dec-2026 Batch 17: mi.com store API all SKUs OOS -> skip confirmed"
+    },
+    {
+     "name": "Xiaomi 15 Ultra",
+     "year": "2025",
+     "series": "15",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "BaNANA OutOfStock, Advice product page blank (delisted), not on BaNANA Xiaomi list"
+    },
+    {
+     "name": "Xiaomi 15",
+     "year": "2025",
+     "series": "15",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "BaNANA OutOfStock, Advice pages blank (delisted), not on BaNANA Xiaomi list"
+    },
+    {
+     "name": "Xiaomi MIX Flip",
+     "year": "2024",
+     "series": "MIX",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "TH launch Sep 2024 (outside 2025-26 scope) and BaNANA OutOfStock (29,990); mi.com/th shows 39,990 listing in an Oct-2026 snapshot - ask owner if MIX Flip should be included"
+    },
+    {
+     "name": "Leica Leitzphone powered by Xiaomi",
+     "year": "2026",
+     "series": "Leica",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "Limited Leica-branded edition (59,990 on mi.com/th, preorder/final-restock wording); no BaNANA/Advice stock found; borderline brand (Leica) - confirm with owner + mi.com stock | Batch 17 re-check: mi.com store API shows Black 16+1TB 59,990 IN STOCK (only SKU). Kept skipped pending owner decision (Leica-branded limited edition)."
+    },
+    {
+     "name": "Xiaomi 14T / 14T Pro / 14 / 14 Ultra",
+     "year": "2024",
+     "series": "14",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "2024 launch (out of 2025-26 scope); mi.com/th pages exist but no retailer stock found"
+    },
+    {
+     "name": "Xiaomi MIX Flip 2 / 17 Pro / 17 Pro Max / Civi 5 Pro / 15S Pro",
+     "year": "2025-26",
+     "series": "-",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "Siamphone lists them without Thai price; no mi.com/th page (404) or Thai retailer listing - China-only"
+    },
+    {
+     "name": "Leica Leitzphone powered by Xiaomi",
+     "year": "2026",
+     "status": "done",
+     "batch": 18,
+     "th_launch": "Pre-order 28 Feb-6 Mar 2026 (59,990)",
+     "on_sale_check": "mi.com API 14-Dec-2026 Black 16+1TB 59,990 in stock",
+     "drive_folder_id": "1As8eSHQmjulWJ5-9QbsmdU-PhsHAPKEb",
+     "drive_folder": "https://drive.google.com/drive/folders/1As8eSHQmjulWJ5-9QbsmdU-PhsHAPKEb",
+     "local": "/workspace/nut-mobile/xiaomi/leica-leitzphone-powered-by-xiaomi",
+     "colors": [
+      "Black"
+     ],
+     "file_count": 4,
+     "price_note": "16+1TB 59,990 (launch = current)"
+    }
+   ]
+  },
+  "Redmi": {
+   "folder_id": "1Adckh9beGRdHZKU83FXAlGxG7L6GIe8z",
+   "drive_folder": "https://drive.google.com/drive/folders/1Adckh9beGRdHZKU83FXAlGxG7L6GIe8z",
+   "status": "done",
+   "scope_note": "Redmi phones only (Pad excluded). Verified 14-Dec-2026 via mi.com store API (go.buy.mi.com productdetail; is_out_of_stock per SKU) + BaNANA/Advice Xiaomi listing pages.",
+   "batch_plan": {
+    "17": [
+     "Redmi Note 17 Pro Max 5G",
+     "Redmi Note 17 Pro 5G",
+     "Redmi Note 17 5G",
+     "Redmi Note 17"
+    ],
+    "18": [
+     "REDMI Note 15 Pro+ 5G",
+     "REDMI 17 5G",
+     "REDMI 17",
+     "REDMI 15 5G",
+     "REDMI 15C 5G",
+     "REDMI A7 Pro"
+    ]
+   },
+   "models": [
+    {
+     "name": "REDMI Note 17 Pro Max 5G",
+     "tag": "redmi-note-17-pro-max-5g",
+     "batch": 17,
+     "status": "done",
+     "on_sale_check": "mi.com 4/4 SKUs in stock: Black/Cloud Blush 8+256 18,599, 8+512 20,599; BaNANA lists",
+     "drive_folder_id": "1PrZHHoYhf-2YuAJxIucI8wEnl5GC1_CK",
+     "drive_folder": "https://drive.google.com/drive/folders/1PrZHHoYhf-2YuAJxIucI8wEnl5GC1_CK",
+     "local": "/workspace/nut-mobile/redmi/redmi-note-17-pro-max-5g",
+     "file_count": 5
+    },
+    {
+     "name": "REDMI Note 17 Pro 5G",
+     "tag": "redmi-note-17-pro-5g",
+     "batch": 17,
+     "status": "done",
+     "on_sale_check": "mi.com 4/4 in stock: Black/Sky Blue 6+256 14,999, 8+256 15,999; BaNANA lists",
+     "drive_folder_id": "1RJzunWubg1it7riEUwuA2e0HLMTnYPJi",
+     "drive_folder": "https://drive.google.com/drive/folders/1RJzunWubg1it7riEUwuA2e0HLMTnYPJi",
+     "local": "/workspace/nut-mobile/redmi/redmi-note-17-pro-5g",
+     "file_count": 5
+    },
+    {
+     "name": "REDMI Note 17 5G",
+     "tag": "redmi-note-17-5g",
+     "batch": 17,
+     "status": "done",
+     "on_sale_check": "mi.com 4/4 in stock: Black/Celestial Purple 6+256 11,999, 8+256 12,999; BaNANA lists",
+     "drive_folder_id": "1HotU-Ssaob9jLFe59_Qs9wa1RtinB3U3",
+     "drive_folder": "https://drive.google.com/drive/folders/1HotU-Ssaob9jLFe59_Qs9wa1RtinB3U3",
+     "local": "/workspace/nut-mobile/redmi/redmi-note-17-5g",
+     "file_count": 5
+    },
+    {
+     "name": "REDMI Note 17",
+     "tag": "redmi-note-17",
+     "batch": 17,
+     "status": "done",
+     "on_sale_check": "mi.com 2/2 in stock: Black/Celestial Purple 6+128 8,499; BaNANA lists",
+     "drive_folder_id": "15Z70xUoeh_TWc_HsxPcK0S_c_-DAqUc1",
+     "drive_folder": "https://drive.google.com/drive/folders/15Z70xUoeh_TWc_HsxPcK0S_c_-DAqUc1",
+     "local": "/workspace/nut-mobile/redmi/redmi-note-17",
+     "file_count": 5
+    },
+    {
+     "name": "REDMI Note 15 Pro+ 5G",
+     "tag": "redmi-note-15-pro-plus-5g",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com only Black 12+512 in stock (12,990/14,990 list); BaNANA lists - re-verify colors in stock before building",
+     "drive_folder_id": "1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
+     "drive_folder": "https://drive.google.com/drive/folders/1OCyKoJUTHL-LdBmZY2xGCtADbDBuhiGS",
+     "local": "/workspace/nut-mobile/redmi/redmi-note-15-pro-plus-5g",
+     "file_count": 4,
+     "colors": [
+      "Black"
+     ],
+     "price_note": "Only Black 12+512 in stock (mi.com 14,990 = launch 16-Jan-2026); 12+256 12,990 all OOS; Glacier Blue/Mocha Brown OOS (BaNANA Mocha OutOfStock). Built Black only."
+    },
+    {
+     "name": "REDMI 17 5G",
+     "tag": "redmi-17-5g",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com 6/6 in stock: Black/Orange/Blue 4+128 7,999, 4+256 8,999; BaNANA lists",
+     "drive_folder_id": "1MMJ86fMCC6dwOBu8LnIl1CROlZjT20Ln",
+     "drive_folder": "https://drive.google.com/drive/folders/1MMJ86fMCC6dwOBu8LnIl1CROlZjT20Ln",
+     "local": "/workspace/nut-mobile/redmi/redmi-17-5g",
+     "file_count": 6,
+     "colors": [
+      "Black",
+      "Deep Blue",
+      "Vivid Orange"
+     ],
+     "price_note": "4+128 7,999 / 4+256 8,999 = launch 15-Aug-2026"
+    },
+    {
+     "name": "REDMI 17",
+     "tag": "redmi-17",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com 8/8 in stock: Black/Deep Blue/Oak Green/Lotus Purple 4+128 6,999, 4+256 7,999; Advice + BaNANA list",
+     "drive_folder_id": "1pad6Y-HUwgc60hwf8ax-J82_r0OrBSWF",
+     "drive_folder": "https://drive.google.com/drive/folders/1pad6Y-HUwgc60hwf8ax-J82_r0OrBSWF",
+     "local": "/workspace/nut-mobile/redmi/redmi-17",
+     "file_count": 7,
+     "colors": [
+      "Black",
+      "Deep Blue",
+      "Lotus Purple",
+      "Oak Green"
+     ],
+     "price_note": "4+128 6,999 / 4+256 7,999 = launch 15-Aug-2026"
+    },
+    {
+     "name": "REDMI 15 5G",
+     "tag": "redmi-15-5g",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com 2/2 in stock: Midnight Black/Titan Gray 8+256 7,999; BaNANA lists (Ripple Green too)",
+     "drive_folder_id": "19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
+     "drive_folder": "https://drive.google.com/drive/folders/19lDe41q0RXiEb9k18SPGxCwFk8c2Sa8s",
+     "local": "/workspace/nut-mobile/redmi/redmi-15-5g",
+     "file_count": 5,
+     "colors": [
+      "Midnight Black",
+      "Titan Gray"
+     ],
+     "price_note": "mi.com now 8+256 7,999 (launch Oct-2025 5,999); Ripple Green OOS (BaNANA OutOfStock)"
+    },
+    {
+     "name": "REDMI 15C 5G",
+     "tag": "redmi-15c-5g",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com 2/2 in stock: Midnight Black/Dusk Purple 4+128 5,999",
+     "drive_folder_id": "18LCyz3_2PwtI1_I9qt-FaMBfnWqhRkp6",
+     "drive_folder": "https://drive.google.com/drive/folders/18LCyz3_2PwtI1_I9qt-FaMBfnWqhRkp6",
+     "local": "/workspace/nut-mobile/redmi/redmi-15c-5g",
+     "file_count": 5,
+     "colors": [
+      "Midnight Black",
+      "Dusk Purple"
+     ],
+     "price_note": "mi.com now 4+128 5,999 (launch Sep-2025 3,999 via true/AIS)"
+    },
+    {
+     "name": "REDMI A7 Pro",
+     "tag": "redmi-a7-pro",
+     "batch": 18,
+     "status": "done",
+     "on_sale_check": "mi.com 6/6 in stock: Black/Mist Blue/Palm Green 4+64 4,999, 4+128 5,499; Advice lists (+Sunset Orange) & BaNANA",
+     "drive_folder_id": "1Sh3rwDd6WmOG8qlqld7Zh5e0fHNJt3t9",
+     "drive_folder": "https://drive.google.com/drive/folders/1Sh3rwDd6WmOG8qlqld7Zh5e0fHNJt3t9",
+     "local": "/workspace/nut-mobile/redmi/redmi-a7-pro",
+     "file_count": 6,
+     "colors": [
+      "Black",
+      "Mist Blue",
+      "Palm Green"
+     ],
+     "price_note": "mi.com now 4+64 4,999 / 4+128 5,499 (launch Apr-2026 3,299/3,699); BaNANA 4,387-4,887; Sunset Orange listed at Advice only (no official TH render) - not built"
+    },
+    {
+     "name": "REDMI Note 15 Pro 5G / Note 15 5G / Note 15 / REDMI 15 / REDMI 15C / REDMI A5 / REDMI A7",
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "skip_reason": "Re-checked 14-Dec-2026 Batch 18: mi.com API all SKUs OOS for Note 15 Pro 5G/Note 15 5G/Note 15/REDMI 15/15C/A5/A7; BaNANA OutOfStock for Note 15 5G, Note 15, Note 15 Pro, Redmi 15, 15C, A5. EXCEPTION: BaNANA shows REDMI A7 (3+64 Orchid Purple) InStock 4,387 - owner decision pending (borderline, mi.com OOS)."
+    },
+    {
+     "name": "REDMI Note 14 family / REDMI 14C / older",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "mi.com all OOS; 2024-early 2025 generation superseded"
+    }
+   ],
+   "price_notes": {
+    "Note 17 Pro Max 5G": "mi.com now 18,599/20,599 (launch 27-Aug-2026 17,999/19,999 DroidSans)",
+    "Note 17 Pro 5G": "14,999/15,999 (= launch)",
+    "Note 17 5G": "11,999/12,999 (= launch)",
+    "Note 17": "8,499 (= launch)"
+   }
+  },
+  "POCO": {
+   "folder_id": "1EloopWfWqxQ1cdXUIHnUqxzIx9pRAI2h",
+   "drive_folder": "https://drive.google.com/drive/folders/1EloopWfWqxQ1cdXUIHnUqxzIx9pRAI2h",
+   "status": "done",
+   "scope_note": "POCO phones currently on sale in TH. Verified 14-Dec-2026 via mi.com store API (go.buy.mi.com/th productdetail tag=poco-*; is_out_of_stock per SKU). Retailer (Advice/BaNANA/Shopee/Lazada) cross-check NOT yet done - re-check borderline ones at build time. | B20: full product list at https://www.mi.com/th/product-list/phone/poco/ revealed 5 extra on-sale models (batch 21).",
+   "batch_plan": {
+    "19": [
+     "POCO X8 Pro Max",
+     "POCO X8 Pro",
+     "POCO X8",
+     "POCO F8 Pro",
+     "POCO M8 Pro 5G"
+    ],
+    "20": [
+     "POCO M8 5G",
+     "POCO C85",
+     "POCO C81 Pro",
+     "POCO M7",
+     "POCO C71",
+     "POCO X8s",
+     "POCO F9 Pro",
+     "POCO F9 Ultra",
+     "POCO C95 Pro",
+     "POCO M8s 5G"
+    ]
+   },
+   "models": [
+    {
+     "name": "POCO X8 Pro Max",
+     "tag": "poco-x8-pro-max",
+     "batch": 19,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec recheck 4/6 in stock (Black 256, Blue 256/512, White 512); colors Black/Blue/White all buyable. Launch reg 19,199/20,399 (TechMX)",
+     "drive_folder_id": "1QivvXxvFHuxhGcRFNJg8KwEe6jWI0mk3",
+     "drive_folder": "https://drive.google.com/drive/folders/1QivvXxvFHuxhGcRFNJg8KwEe6jWI0mk3",
+     "local": "/workspace/nut-mobile/poco/poco-x8-pro-max",
+     "file_count": 6
+    },
+    {
+     "name": "POCO X8 Pro",
+     "tag": "poco-x8-pro",
+     "batch": 19,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec recheck 12/12 in stock: Black/White/Mint Green/Bold Yellow + Iron Man Edition (Gold 12+512 19,999). Launch reg 14,399/15,599/16,799, IME 17,999",
+     "drive_folder_id": "1JSgRpeENLp9edmvLe5phnV0zbQsAuFZr",
+     "drive_folder": "https://drive.google.com/drive/folders/1JSgRpeENLp9edmvLe5phnV0zbQsAuFZr",
+     "local": "/workspace/nut-mobile/poco/poco-x8-pro",
+     "file_count": 8
+    },
+    {
+     "name": "POCO X8",
+     "tag": "poco-x8",
+     "batch": 19,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec recheck 6/6 in stock 11,499/13,499. Launch reg 12,999/13,999 (promo 11,999/12,999)",
+     "drive_folder_id": "12jA75YOraKwnnqIa4-slGr_K8a3iWjzp",
+     "drive_folder": "https://drive.google.com/drive/folders/12jA75YOraKwnnqIa4-slGr_K8a3iWjzp",
+     "local": "/workspace/nut-mobile/poco/poco-x8",
+     "file_count": 6
+    },
+    {
+     "name": "POCO F8 Pro",
+     "tag": "poco-f8-pro",
+     "batch": 19,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec recheck 5/6 in stock (Silver 512 OOS) 23,490/25,490. Launch 17,990/19,990 (EB 16,990/18,990, 26-Nov-2025)",
+     "drive_folder_id": "1GP8nS18Jpn2ldQHKllocTa8s_kGgCO76",
+     "drive_folder": "https://drive.google.com/drive/folders/1GP8nS18Jpn2ldQHKllocTa8s_kGgCO76",
+     "local": "/workspace/nut-mobile/poco/poco-f8-pro",
+     "file_count": 6
+    },
+    {
+     "name": "POCO M8 Pro 5G",
+     "tag": "poco-m8-pro-5g",
+     "batch": 19,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec recheck: 2 SPUs/6 SKUs, only Green 8+256 9,999 in stock -> built Green only. Advice/BaNANA fetch 403 (Cloudflare); Shopee only 3rd-party listing. Launch 9,999/11,999",
+     "drive_folder_id": "15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
+     "drive_folder": "https://drive.google.com/drive/folders/15v61Kz74_crYGjYuMpMADi8Nb9BisBcY",
+     "local": "/workspace/nut-mobile/poco/poco-m8-pro-5g",
+     "file_count": 4
+    },
+    {
+     "name": "POCO M8 5G",
+     "tag": "poco-m8-5g",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec b20: 6/6 in stock Black/Green/Silver. REAL store prices: 8+256 9,999, 8+512 8,999 (512 genuinely cheaper - both SKUs on sale, not a data error). Launch 9-Jan-2026: 7,999/9,999 (EB 7,499/8,999)",
+     "drive_folder_id": "1bT6u4fQM8SC9ECuDvlvtonoJ-t0d3qU0",
+     "drive_folder": "https://drive.google.com/drive/folders/1bT6u4fQM8SC9ECuDvlvtonoJ-t0d3qU0",
+     "local": "/workspace/nut-mobile/poco/poco-m8-5g",
+     "file_count": 6
+    },
+    {
+     "name": "POCO C85",
+     "tag": "poco-c85",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec b20: 6/6 in stock 5,999/6,499. Launch 2-Sep-2025 reg 3,299/3,899 (promo 3,099/3,699)",
+     "drive_folder_id": "1byPVy6TcO8UCfSNAb5xIcQeHqIjxpBsr",
+     "drive_folder": "https://drive.google.com/drive/folders/1byPVy6TcO8UCfSNAb5xIcQeHqIjxpBsr",
+     "local": "/workspace/nut-mobile/poco/poco-c85",
+     "file_count": 6
+    },
+    {
+     "name": "POCO C81 Pro",
+     "tag": "poco-c81-pro",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec b20: 4+128 4,899 / 4+256 5,399 in stock all 3 colors; 4+64 (4,199) OOS. Launch Jun-2026 EB 3,299/3,699/4,299 (reg 3,999/4,499/5,199); some PR says 6GB RAM for 128/256, mi.com says 4GB - used mi.com",
+     "drive_folder_id": "1f2YNa2HJYxEe5EDZH3PYhF04agrm--UK",
+     "drive_folder": "https://drive.google.com/drive/folders/1f2YNa2HJYxEe5EDZH3PYhF04agrm--UK",
+     "local": "/workspace/nut-mobile/poco/poco-c81-pro",
+     "file_count": 6
+    },
+    {
+     "name": "POCO M7",
+     "tag": "poco-m7",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec b20: 6+128 6,999 all colors; 8+256 7,499 Blue only (Black/Silver 256 OOS). Launch 19-Aug-2025 reg 3,999/4,599 (promo 3,899/4,499)",
+     "drive_folder_id": "1cdZNRJoStPl2dq45MpoGtUXhC6YMklwb",
+     "drive_folder": "https://drive.google.com/drive/folders/1cdZNRJoStPl2dq45MpoGtUXhC6YMklwb",
+     "local": "/workspace/nut-mobile/poco/poco-m7",
+     "file_count": 6
+    },
+    {
+     "name": "POCO C71",
+     "tag": "poco-c71",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec b20: 4+64 4,299 / 4+128 4,799 all colors; 3+64 not for sale. Launch 24-Apr-2025 3+64 2,099 / 4+128 2,599 (promo 1,999/2,499)",
+     "drive_folder_id": "1uLdD14Z_clJI_xRaq_QL8l-0f5p0wBfH",
+     "drive_folder": "https://drive.google.com/drive/folders/1uLdD14Z_clJI_xRaq_QL8l-0f5p0wBfH",
+     "local": "/workspace/nut-mobile/poco/poco-c71",
+     "file_count": 6
+    },
+    {
+     "name": "POCO X8s",
+     "tag": "poco-x8s",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec: 6/6 in stock Black/Blue/White 8+256 13,999 / 12+512 15,999",
+     "note": "Found in batch 20 via mi.com/th/product-list/phone/poco/ - missing from original lineup",
+     "drive_folder_id": "1KcehQ_IuFPsIXoEQmCqVjkdE8nMIbKZL",
+     "drive_folder": "https://drive.google.com/drive/folders/1KcehQ_IuFPsIXoEQmCqVjkdE8nMIbKZL",
+     "local": "/workspace/nut-mobile/poco/poco-x8s",
+     "file_count": 6,
+     "price_note": "launch Nov-2026 13,999/15,999 = current"
+    },
+    {
+     "name": "POCO F9 Pro",
+     "tag": "poco-f9-pro",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec: 6/6 in stock White/Green/Black 12+256 24,990 / 12+512 26,990",
+     "note": "Found in batch 20 via mi.com/th/product-list/phone/poco/ - missing from original lineup",
+     "drive_folder_id": "1qBuF8li-AHXchuJyFbf3B5fUwqj2H_le",
+     "drive_folder": "https://drive.google.com/drive/folders/1qBuF8li-AHXchuJyFbf3B5fUwqj2H_le",
+     "local": "/workspace/nut-mobile/poco/poco-f9-pro",
+     "file_count": 6,
+     "price_note": "launch 1-Sep-2026 reg 27,990/29,990 (EB 25,990/27,990); now 24,990/26,990"
+    },
+    {
+     "name": "POCO F9 Ultra",
+     "tag": "poco-f9-ultra",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec: 5/6 in stock Red/Black 12+256 28,990, 16+512 31,990 (Red 512 OOS), 16+1TB 36,990",
+     "note": "Found in batch 20 via mi.com/th/product-list/phone/poco/ - missing from original lineup",
+     "drive_folder_id": "1xV-hCl9fed7gzjjvc01Bw5Wu6W5yDyXj",
+     "drive_folder": "https://drive.google.com/drive/folders/1xV-hCl9fed7gzjjvc01Bw5Wu6W5yDyXj",
+     "local": "/workspace/nut-mobile/poco/poco-f9-ultra",
+     "file_count": 5,
+     "price_note": "launch reg 31,990/34,990/39,990 (EB 29,990/32,990/37,990); now 28,990/31,990/36,990 (Dark Cherry 512 OOS); mi.com says 16+512 (DroidSans said 12+512)"
+    },
+    {
+     "name": "POCO C95 Pro",
+     "tag": "poco-c95-pro",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec: 5/6 in stock Black/Green/Blue 6+128 6,799, 8+256 7,799 (Green 256 OOS)",
+     "note": "Found in batch 20 via mi.com/th/product-list/phone/poco/ - missing from original lineup",
+     "drive_folder_id": "1uLRrKc0mWbSPJXdC3f4vWumNpt9k3ggp",
+     "drive_folder": "https://drive.google.com/drive/folders/1uLRrKc0mWbSPJXdC3f4vWumNpt9k3ggp",
+     "local": "/workspace/nut-mobile/poco/poco-c95-pro",
+     "file_count": 6,
+     "price_note": "launch Oct-2026 7,499/8,499; now 6,799/7,799 (Green 256 OOS)"
+    },
+    {
+     "name": "POCO M8s 5G",
+     "tag": "poco-m8s-5g",
+     "batch": 20,
+     "status": "done",
+     "on_sale_check": "mi.com 14-Dec: 2/2 in stock Black/White 6+128 7,999 (launch Jun-2026 6,299 per DroidSans)",
+     "note": "Found in batch 20 via mi.com/th/product-list/phone/poco/ - missing from original lineup",
+     "drive_folder_id": "1gDC9bf6S0WPum-h42hc6VWGNvWOFrxay",
+     "drive_folder": "https://drive.google.com/drive/folders/1gDC9bf6S0WPum-h42hc6VWGNvWOFrxay",
+     "local": "/workspace/nut-mobile/poco/poco-m8s-5g",
+     "file_count": 5,
+     "price_note": "launch Jun-2026 6,299; now 7,999"
+    },
+    {
+     "name": "POCO F8 Ultra",
+     "tag": "poco-f8-ultra",
+     "status": "skipped_not_on_sale",
+     "verify_stock": false,
+     "skip_reason": "mi.com all 4 SKUs OOS + is_sale=false (re-checked 14-Dec-2026 batch 20). Still skipped."
+    },
+    {
+     "name": "POCO F7 / F7 Pro / F7 Ultra / X7 / X7 Pro / M7 Pro 5G / C75",
+     "status": "skipped_not_on_sale",
+     "skip_reason": "mi.com store API all SKUs OOS 14-Dec-2026; superseded by F8/X8/M8/C8x"
+    }
+   ],
+   "done_count": 15
+  },
+  "Apple": {
+   "folder_id": "1UwCTtgrlPbudGOcWG15IsREsxrDXYrsp",
+   "status": "done",
+   "scope_note": "iPhones launched 2025-2026 and sold new in TH Dec-2026. Official: apple.com/th/shop/buy-iphone lists 18 Pro/18 Pro Max, Duo, Air, 17, 17e, 16 (16 excluded: 2024). 17 Pro/17 Pro Max discontinued at Apple but residual new stock at iStudio by UFicon (verify again at build).",
+   "batch_plan": {
+    "21": [
+     "iPhone 18 Pro Max",
+     "iPhone 18 Pro",
+     "iPhone Duo",
+     "iPhone Air",
+     "iPhone 17"
+    ],
+    "22": [
+     "iPhone 17e",
+     "iPhone 17 Pro Max",
+     "iPhone 17 Pro"
+    ]
+   },
+   "models": [
+    {
+     "name": "iPhone 18 Pro Max",
+     "apple_slug": "iphone-18-pro",
+     "launch_year": 2026,
+     "batch": 21,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 52900,
+      "512GB": 60900,
+      "1TB": 76900,
+      "2TB": 100900
+     },
+     "colors": [
+      "Burgundy (เบอร์กันดี)",
+      "Glacier (ธารน้ำแข็ง)",
+      "Silver (เงิน)",
+      "Black (ดำ)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (Apple Store TH official price, all SKUs orderable); TH on sale 18-Sep-2026",
+     "drive_folder_id": "1fA4H_vkzIyF23Qd1sAp3oI67sjHvpHqp",
+     "drive_folder": "https://drive.google.com/drive/folders/1fA4H_vkzIyF23Qd1sAp3oI67sjHvpHqp",
+     "local": "/workspace/nut-mobile/apple/iphone-18-pro-max",
+     "file_count": 7,
+     "data_notes": "RAM 12GB (MacRumors/Xcode 27); 5,391 mAh (EU label via MacRumors). Launch price = current."
+    },
+    {
+     "name": "iPhone 18 Pro",
+     "apple_slug": "iphone-18-pro",
+     "launch_year": 2026,
+     "batch": 21,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 48900,
+      "512GB": 56900,
+      "1TB": 72900,
+      "2TB": 96900
+     },
+     "colors": [
+      "Burgundy (เบอร์กันดี)",
+      "Glacier (ธารน้ำแข็ง)",
+      "Silver (เงิน)",
+      "Black (ดำ)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (Apple Store TH official price, all SKUs orderable); TH on sale 18-Sep-2026",
+     "drive_folder_id": "1yKvPEaHF_Zzkzji6wcft2HrmyXlnkhMM",
+     "drive_folder": "https://drive.google.com/drive/folders/1yKvPEaHF_Zzkzji6wcft2HrmyXlnkhMM",
+     "local": "/workspace/nut-mobile/apple/iphone-18-pro",
+     "file_count": 7,
+     "data_notes": "RAM 12GB (MacRumors/Xcode 27); 4,056 mAh (EU label via MacRumors). Launch price = current."
+    },
+    {
+     "name": "iPhone Duo",
+     "apple_slug": "iphone-duo",
+     "launch_year": 2026,
+     "batch": 21,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 79900,
+      "512GB": 87900,
+      "1TB": 103900,
+      "2TB": 127900
+     },
+     "colors": [
+      "Star White (สตาร์ไวท์)",
+      "Night Sky (ไนท์สกาย)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (Apple Store TH official price, all SKUs orderable); foldable, TH on sale 23-Oct-2026",
+     "drive_folder_id": "1C19ClbtO29OtlwJyTI2t7Z29Sq8cTiDK",
+     "drive_folder": "https://drive.google.com/drive/folders/1C19ClbtO29OtlwJyTI2t7Z29Sq8cTiDK",
+     "local": "/workspace/nut-mobile/apple/iphone-duo",
+     "file_count": 5,
+     "data_notes": "RAM 12GB (GSMArena; not confirmed by Apple/Xcode); 4,883 mAh dual (official label via GSMArena). Launch price = current."
+    },
+    {
+     "name": "iPhone Air",
+     "apple_slug": "iphone-air",
+     "launch_year": 2025,
+     "batch": 21,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 43900,
+      "512GB": 51900,
+      "1TB": 67900
+     },
+     "colors": [
+      "Sky Blue (สกายบลู)",
+      "Cloud White (ขาวปุยเมฆ)",
+      "Space Black (ดำสเปซแบล็ค)",
+      "Light Gold (ทองอ่อน)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (Apple Store TH official price, all SKUs orderable)",
+     "drive_folder_id": "1GbAqXFR4-V_D9p1b0mE4nrshxfehaKzX",
+     "drive_folder": "https://drive.google.com/drive/folders/1GbAqXFR4-V_D9p1b0mE4nrshxfehaKzX",
+     "local": "/workspace/nut-mobile/apple/iphone-air",
+     "file_count": 7,
+     "data_notes": "RAM 12GB, 3,149 mAh (MacRumors/GSMArena). Launch from 39,900 -> now 43,900."
+    },
+    {
+     "name": "iPhone 17",
+     "apple_slug": "iphone-17",
+     "launch_year": 2025,
+     "batch": 21,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 34900,
+      "512GB": 42900
+     },
+     "colors": [
+      "Black (ดำ)",
+      "Lavender (ลาเวนเดอร์)",
+      "Mist Blue (ฟ้าหมอก)",
+      "Sage (เขียวเสจ)",
+      "White (ขาว)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (Apple Store TH official price, all SKUs orderable)",
+     "drive_folder_id": "1iClkUobX0Q_CkFQ9BvODdPbz2eWW3nxX",
+     "drive_folder": "https://drive.google.com/drive/folders/1iClkUobX0Q_CkFQ9BvODdPbz2eWW3nxX",
+     "local": "/workspace/nut-mobile/apple/iphone-17",
+     "file_count": 8,
+     "data_notes": "RAM 8GB, 3,692 mAh (MacRumors/GSMArena). Launch from 29,900 -> now 34,900."
+    },
+    {
+     "name": "iPhone 17e",
+     "apple_slug": "iphone-17e",
+     "launch_year": 2026,
+     "batch": 22,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 26900,
+      "512GB": 34900
+     },
+     "colors": [
+      "Black (ดำ)",
+      "Soft Pink (ชมพูอ่อน)",
+      "White (ขาว)"
+     ],
+     "on_sale_check": "apple.com/th shop buy-iphone 14-Dec-2026 (all SKUs orderable)",
+     "local": "/workspace/nut-mobile/apple/iphone-17e",
+     "data_notes": "RAM 8GB, 4,005 mAh (GSMArena/Wikipedia). Launch from 22,900 -> now 26,900.",
+     "drive_folder_id": "16fvDp1O-ottTCOigGayD1N6VAWVZ8uTw",
+     "drive_folder": "https://drive.google.com/drive/folders/16fvDp1O-ottTCOigGayD1N6VAWVZ8uTw",
+     "doc_id": "11QYuyETCz0oXE8A-VUG3OjzONQAW1DlXdcZ5ehpQOu0",
+     "file_count": 6
+    },
+    {
+     "name": "iPhone 17 Pro Max",
+     "apple_slug": null,
+     "launch_year": 2025,
+     "batch": 22,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 48900
+     },
+     "colors": [
+      "Cosmic Orange (ส้มคอสมิก)",
+      "Deep Blue (น้ำเงินเข้ม)",
+      "Silver (เงิน)"
+     ],
+     "on_sale_check": "Re-verified iStudio by UFicon 14-Dec-2026 02:32: 256GB InStock all 3 colors @44,980 (SRP 48,900); 512GB/1TB/2TB OOS. Built 256GB only.",
+     "verify_stock": true,
+     "retailer_price_thb": {
+      "256GB": 44980
+     },
+     "local": "/workspace/nut-mobile/apple/iphone-17-pro-max",
+     "data_notes": "RAM 12GB (MacRumors/Xcode 26); 5,088 mAh EU label via MacRumors (likely eSIM model). Launch SRP 48,900/56,900/64,900/80,900.",
+     "drive_folder_id": "1xIT4oqgE_IBTf_0U83cuU68e2hFz6JOE",
+     "drive_folder": "https://drive.google.com/drive/folders/1xIT4oqgE_IBTf_0U83cuU68e2hFz6JOE",
+     "doc_id": "17hqIsXm2ElHCVJyJbz1hhK8hxklXf8MxCXwDRP3n5sQ",
+     "file_count": 6
+    },
+    {
+     "name": "iPhone 17 Pro",
+     "apple_slug": null,
+     "launch_year": 2025,
+     "batch": 22,
+     "status": "done",
+     "prices_thb": {
+      "256GB": 43900
+     },
+     "colors": [
+      "Deep Blue (น้ำเงินเข้ม)"
+     ],
+     "on_sale_check": "Re-verified iStudio by UFicon 14-Dec-2026 02:32: only Deep Blue 256GB InStock @39,980 (SRP 43,900); others OOS. Built Deep Blue 256GB only.",
+     "verify_stock": true,
+     "retailer_price_thb": {
+      "256GB": 39980
+     },
+     "local": "/workspace/nut-mobile/apple/iphone-17-pro",
+     "data_notes": "RAM 12GB (MacRumors); 4,252 mAh EU label via MacRumors. Launch SRP 43,900/51,900/59,900.",
+     "drive_folder_id": "1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
+     "drive_folder": "https://drive.google.com/drive/folders/1OOersYOXfHmt0tNs8tkx0u2z258YMgk_",
+     "doc_id": "1JSW7-HaAOWXPbh1nfFbkpJt8-XKJIm5fklMTXp-_vk0",
+     "file_count": 4
+    }
+   ],
+   "excluded": [
+    "iPhone 16 / 16 Plus (2024; still sold on apple.com/th but outside 2025-2026 scope)",
+    "iPhone 16e (2025) - not listed on apple.com/th shop (discontinued, replaced by 17e)",
+    "iPhone 16 Pro/Pro Max and older - 2024 or earlier"
+   ],
+   "drive_folder": "https://drive.google.com/drive/folders/1UwCTtgrlPbudGOcWG15IsREsxrDXYrsp",
+   "image_note": "Apple store as-images finish-select-<color> (png-alpha, 2400px) combos used per color; 18 Pro/Pro Max overview = official finish-select lineup; Air/17/Duo overview = hero combo; 02 = grid of combos (build_set.py overview_img/allcolors_mode/grid_cols options added B21)."
+  },
+  "Realme": {
+   "folder_id": "1vgWIBRBa41a25gC4ct9kzKZYVGTU1hD8",
+   "status": "done",
+   "scope_note": "Realme phones launched 2025-2026 and on sale in TH. Source: realme.com/th/smartphones product list + Jaymart store search (jaymartstore.com/search?q=realme) 14-Dec-2026. Jaymart stock flags not decoded and realme TH has no own web store (buy links go to Shopee/Lazada official) -> re-verify each model at build (BaNANA/Lazada/Shopee realme official). Launch years from series timing; confirm per model.",
+   "batch_plan": {
+    "22": [
+     "realme 16 Pro+ 5G",
+     "realme 16 Pro 5G"
+    ],
+    "23": [
+     "realme 16 5G",
+     "realme GT 7T",
+     "realme 15T 5G"
+    ],
+    "24": [
+     "realme Note 80",
+     "realme C100 5G",
+     "realme C100i",
+     "realme C85 5G",
+     "realme C01"
+    ],
+    "25": [
+     "realme C85 (4G)",
+     "realme C100x",
+     "realme P4x",
+     "realme P4 Lite",
+     "realme 14 5G",
+     "realme P4 Power 5G (conditional)"
+    ]
+   },
+   "models": [
+    {
+     "name": "realme 16 Pro+ 5G",
+     "realme_slug": "realme-16-pro-plus-5g",
+     "page": "https://www.realme.com/th/realme-16-pro-plus-5g",
+     "launch_year": 2026,
+     "batch": 22,
+     "status": "done",
+     "on_sale_check": "Jaymart NUXT data 14-Dec-2026: 12/512 Grey stock 7, Gold 5 @23,999; 12/256 Gold 4, Grey 0 @17,499. BaNANA online 12/256 both colors OOS. realme.com/th lists From 17,499.",
+     "verify_stock": false,
+     "local": "/workspace/nut-mobile/realme/realme-16-pro-plus-5g",
+     "colors": [
+      "Master Gold (มาสเตอร์โกลด์)",
+      "Master Grey (มาสเตอร์เกรย์)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 17499,
+      "12/512": 19999
+     },
+     "prices_thb": {
+      "12/256": 17499,
+      "12/512": 23999
+     },
+     "drive_folder_id": "1F6byvYUOQb4VVoK9td18WeaVqww1EUxC",
+     "drive_folder": "https://drive.google.com/drive/folders/1F6byvYUOQb4VVoK9td18WeaVqww1EUxC",
+     "doc_id": "1YMjXacMJSYeeLBoag2Jgrr-MgzCG7wCIlERJUdgR8pg",
+     "file_count": 5
+    },
+    {
+     "name": "realme 16 Pro 5G",
+     "realme_slug": "realme-16-pro-5g",
+     "page": "https://www.realme.com/th/realme-16-pro-5g",
+     "launch_year": 2026,
+     "batch": 22,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: Orchid Purple stock 4, Pebble Grey 3 @16,999 (= realme.com/th list price); BaNANA Orchid Purple 16,887 available.",
+     "verify_stock": false,
+     "local": "/workspace/nut-mobile/realme/realme-16-pro-5g",
+     "colors": [
+      "Orchid Purple (ม่วงออร์คิด)",
+      "Pebble Grey (เทาเพบเบิล)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 14999
+     },
+     "prices_thb": {
+      "12/256": 16999
+     },
+     "drive_folder_id": "1_qRPcJhq1VnskDrC4l_NQJewaJD-kKjp",
+     "drive_folder": "https://drive.google.com/drive/folders/1_qRPcJhq1VnskDrC4l_NQJewaJD-kKjp",
+     "doc_id": "1SNn4SZUvPOpLVB0jsiudzdpV1FMT11cAu6Ez-wJuSV4",
+     "file_count": 5
+    },
+    {
+     "name": "realme 16 5G",
+     "realme_slug": "realme-16-5g",
+     "page": "https://www.realme.com/th/realme-16-5g",
+     "launch_year": 2026,
+     "batch": 23,
+     "status": "done",
+     "on_sale_check": "Jaymart NUXT 14-Dec-2026: 8/256 Air White stock 18, Air Black 15 @13,999 (promo 13,499). Launch 31-Mar-2026 11,999 (TechOffside).",
+     "verify_stock": false,
+     "colors": [
+      "Air White (ขาว)",
+      "Air Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "8/256": 11999
+     },
+     "prices_thb": {
+      "8/256": 13999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-16-5g",
+     "drive_folder_id": "1X8OqzWOGIgt1GIXHeZBgMAwxKqYL2G_e",
+     "drive_folder": "https://drive.google.com/drive/folders/1X8OqzWOGIgt1GIXHeZBgMAwxKqYL2G_e",
+     "doc_id": "10dMFwRESlnU8rh9hqiDQJlKj6D3CjJHXO9a68p5-95g",
+     "file_count": 5
+    },
+    {
+     "name": "realme GT 7",
+     "realme_slug": "realme-gt-7-5g",
+     "page": "https://www.realme.com/th/realme-gt-7-5g",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: Jaymart lists only GT 7 Dream Edition 16/512 (stock 0), no regular 12/512 SKU; BaNANA 12/512 Blue & Black OutOfStock (22,999); Advice product pages empty/delisted. Launch 31-May-2025 22,999.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme GT 7T",
+     "realme_slug": "realme-gt-7t-5g",
+     "page": "https://www.realme.com/th/realme-gt-7t-5g",
+     "launch_year": 2025,
+     "batch": 23,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 12/256 Blue stock 1, Black stock 1 @17,999 (Black promo 15,999). Launch 31-May-2025 17,999 (DroidSans). Very low stock.",
+     "verify_stock": false,
+     "colors": [
+      "IceSense Black (ดำ)",
+      "IceSense Blue (ฟ้า)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 17999
+     },
+     "prices_thb": {
+      "12/256": 17999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-gt-7t-5g",
+     "drive_folder_id": "1EvK4T9l3TVqBSxgMry9KA_KNsX6xIpeo",
+     "drive_folder": "https://drive.google.com/drive/folders/1EvK4T9l3TVqBSxgMry9KA_KNsX6xIpeo",
+     "doc_id": "1xdVfTBCL6ZGAY8fg2oljhalEvk2GhPElKHaDfXgYZbc",
+     "file_count": 5
+    },
+    {
+     "name": "realme 15 Pro 5G",
+     "realme_slug": "realme-15-pro-5g",
+     "page": "https://www.realme.com/th/realme-15-pro-5g",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: Jaymart 12/256 & 12/512 both colors stock 0; BaNANA 12/256 Silver & Green OutOfStock (13,999); Advice Green 256/512 OutOfStock, Silver pages delisted. Launch 14,999/16,999 (2025).",
+     "verify_stock": false
+    },
+    {
+     "name": "realme 15T 5G",
+     "realme_slug": "realme-15t-5g",
+     "page": "https://www.realme.com/th/realme-15t-5g",
+     "launch_year": 2025,
+     "batch": 23,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 12/512 Silver 1, Titanium 2 @11,999; 8/256 both 0 (listed 11,999). Launch 10-Oct-2025 9,999/11,999 (realmeTH X).",
+     "verify_stock": false,
+     "colors": [
+      "Flowing Silver (เงิน)",
+      "Suit Titanium (ไทเทเนียม)"
+     ],
+     "launch_prices_thb": {
+      "8/256": 9999,
+      "12/512": 11999
+     },
+     "prices_thb": {
+      "12/512": 11999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-15t-5g",
+     "drive_folder_id": "1vfEJx734onjIGeZYQd3g0SRxNTm41UBq",
+     "drive_folder": "https://drive.google.com/drive/folders/1vfEJx734onjIGeZYQd3g0SRxNTm41UBq",
+     "doc_id": "1QVYCjvT-539rrnT-UJT7S36alHDKrgrmbdMC-nlBzGs",
+     "file_count": 5
+    },
+    {
+     "name": "realme Note 80",
+     "realme_slug": "realme-note80",
+     "page": "https://www.realme.com/th/realme-note80",
+     "launch_year": 2026,
+     "batch": 24,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 4/64 Glacier Blue 7, Storm Black 3 @4,999; BaNANA Glacier Blue InStock 4,887; realme.com/th menu list 4,599. Launch 13-Mar-2026 3,599 (TechMX/DroidSans). NOTE: realme.com/th /specs page for Note 80 shows WRONG data (copy of 16 Pro: 12GB/200MP) -> specs taken from product page + Gizmochina/DroidSans/TechMX (6.74in HD+ 90Hz, 8MP/5MP, 6300mAh, Android 15, IP54, chip Octa-core 12nm = Unisoc T7250 per Gizmochina).",
+     "verify_stock": false,
+     "colors": [
+      "Glacier Blue (ฟ้า)",
+      "Storm Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "4/64": 3599
+     },
+     "prices_thb": {
+      "4/64": 4999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-note80",
+     "drive_folder_id": "1meN2FLJHSRNTlZJvCjliCScFgwPLpsrT",
+     "drive_folder": "https://drive.google.com/drive/folders/1meN2FLJHSRNTlZJvCjliCScFgwPLpsrT",
+     "doc_id": "1ZnkYOURrvu9AsGa_rSYciQ-1PJtAckI-mzCIgK1-o0w",
+     "file_count": 5
+    },
+    {
+     "name": "realme Note 70",
+     "realme_slug": "realme-note-70",
+     "page": "https://www.realme.com/th/realme-note-70",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: Jaymart 4/64 both colors 0; BaNANA OutOfStock.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme C71",
+     "realme_slug": "realme-c71",
+     "page": "https://www.realme.com/th/realme-c71",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: Jaymart 4/128 & 8/128 all 0; BaNANA OutOfStock.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme C100 5G",
+     "realme_slug": "realme-c100-5g",
+     "page": "https://www.realme.com/th/realme-c100-5g",
+     "launch_year": 2026,
+     "batch": 24,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 4/128 Purple 20, Green 15 @7,999; 6/128 Green 1, Purple 0 @9,499; BaNANA Sprouting Green 4/128 InStock 7,587; realmeTH X 4/128 7,999 / 6/128 8,499; realme.com/th list From 6,999. Launch early Apr-2026 from 6,999 (Thaimobilecenter).",
+     "verify_stock": false,
+     "colors": [
+      "Blooming Purple (ม่วง)",
+      "Sprouting Green (เขียว)"
+     ],
+     "launch_prices_thb": {
+      "4/128": 6999
+     },
+     "prices_thb": {
+      "4/128": 7999,
+      "6/128": 9499
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c100-5g",
+     "drive_folder_id": "1lQ04F1SKMFKG4DWsHCR2sAlILYk45Me6",
+     "drive_folder": "https://drive.google.com/drive/folders/1lQ04F1SKMFKG4DWsHCR2sAlILYk45Me6",
+     "doc_id": "1fpWNwhaT6woOliUOdKz89Wm1hMxs6hFR7plaqIDM5Io",
+     "file_count": 5
+    },
+    {
+     "name": "realme C100i",
+     "realme_slug": "realme-c100i",
+     "page": "https://www.realme.com/th/realme-c100i",
+     "launch_year": 2026,
+     "batch": 24,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 4/128 Dawn Purple 18, Dusk Grey 19 @6,499 (promo 6,299); BaNANA Dusk Grey InStock 6,387. Launch 20-Apr-2026 4,999 (Thaimobilecenter/iPhone-Droid). Specs: realme.com/th specs (6.8in 120Hz, T7250, 8MP/5MP, 7000mAh 15W, Android 16).",
+     "verify_stock": false,
+     "colors": [
+      "Dawn Purple (ม่วง)",
+      "Dusk Grey (เทา)"
+     ],
+     "launch_prices_thb": {
+      "4/128": 4999
+     },
+     "prices_thb": {
+      "4/128": 6499
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c100i",
+     "drive_folder_id": "1y9u20EUmCa2Xy74wKLAGqHrYEvDYMCkl",
+     "drive_folder": "https://drive.google.com/drive/folders/1y9u20EUmCa2Xy74wKLAGqHrYEvDYMCkl",
+     "doc_id": "1qi8ytfOppY1FcRFP7v2FIpXXism_0Gtpwt77vSW5abI",
+     "file_count": 5
+    },
+    {
+     "name": "realme C85 5G",
+     "realme_slug": "realme-c85-5g",
+     "page": "https://www.realme.com/th/realme-c85-5g",
+     "launch_year": 2025,
+     "batch": 24,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 8/128 Green 5, Purple 5 @8,999; 8/256 Purple 5, Green 1 @9,999; BaNANA 8/256 Peacock Green InStock 9,887; realme.com/th list From 7,999. Launch 29-Nov-2025 6,999/7,999 (DroidSans). realme.com/th C85 5G /specs page renders empty -> specs from realme.com/global/realme-c85-5g/specs + DroidSans/Siamphone.",
+     "verify_stock": false,
+     "colors": [
+      "Parrot Purple (ม่วง)",
+      "Peacock Green (เขียว)"
+     ],
+     "launch_prices_thb": {
+      "8/128": 6999,
+      "8/256": 7999
+     },
+     "prices_thb": {
+      "8/128": 8999,
+      "8/256": 9999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c85-5g",
+     "drive_folder_id": "10qKco4IkIc8rOXirSY0sropp0-TWlrQ5",
+     "drive_folder": "https://drive.google.com/drive/folders/10qKco4IkIc8rOXirSY0sropp0-TWlrQ5",
+     "doc_id": "1AA87derWqRCb-zz0QhzKktYIfhMzzj4vOKJDhpTZTh0",
+     "file_count": 5
+    },
+    {
+     "name": "realme C85 (4G)",
+     "realme_slug": "realme-c85",
+     "page": "https://www.realme.com/th/realme-c85",
+     "launch_year": 2025,
+     "batch": 25,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart 8/128 both colors stock 0 (listed 5,999); BaNANA Swan Black InStock 6,887 (only in-stock color); realme.com/th list 5,999. Launch 26-Nov-2025 5,999 (realmeTH X / Siamphone). Specs from realme.com/th/realme-c85/specs (Snapdragon 685, 7000mAh, realme UI 6.0/Android 15). Built Swan Black only.",
+     "verify_stock": false,
+     "colors": [
+      "Swan Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "8/128": 5999
+     },
+     "prices_thb": {
+      "8/128": 6887
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c85",
+     "drive_folder_id": "18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
+     "drive_folder": "https://drive.google.com/drive/folders/18INM7YAQhNg4VU9GzDrm4_jWkB8m8z8v",
+     "doc_id": "1mPN2bw2-qDm6Vuce4eBXIDb_SQVVxeASv8ATFC93LWI",
+     "file_count": 4
+    },
+    {
+     "name": "realme C01",
+     "realme_slug": "realme-c01",
+     "page": "https://www.realme.com/th/realme-c01",
+     "launch_year": 2026,
+     "batch": 24,
+     "status": "done",
+     "on_sale_check": "Jaymart 14-Dec-2026: 4/64 Midnight Black 62, Sunset Orange 56 @5,999 (promo 5,899); BaNANA Sunset Orange InStock 5,787. Launch online 5-Nov-2026 5,999 (TechOffside; operator deals from 3,499). 4/128 not yet on sale. Siamphone lists a 3rd color Skyline Silver - not on realme.com/th nor Jaymart, ignored.",
+     "verify_stock": false,
+     "colors": [
+      "Sunset Orange (ส้ม)",
+      "Midnight Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "4/64": 5999
+     },
+     "prices_thb": {
+      "4/64": 5999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c01",
+     "drive_folder_id": "1McMGgb2QyOrRjlMSpoBscnaYodQ4baPY",
+     "drive_folder": "https://drive.google.com/drive/folders/1McMGgb2QyOrRjlMSpoBscnaYodQ4baPY",
+     "doc_id": "1uU9yYATEs7cMcZ6GPU7Gz8zjZSMH4ZwG2vnWEYEiinU",
+     "file_count": 5
+    },
+    {
+     "name": "realme C100x",
+     "realme_slug": "realme-c100x",
+     "page": "https://www.realme.com/th/realme-c100x",
+     "launch_year": 2026,
+     "batch": 25,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Advice both colors InStock (SKU A0182314/A0182315, regular 7,999, online 7,840); BaNANA Deepblue Tides InStock 7,687; not in Jaymart. Launch 25/26-May-2026 6,999 (Thaiger/TechOffside). Specs: realme.com/th (T7250, 8000mAh, 50MP/5MP, Android 16); Advice lists chip as Unisoc T615 = wrong, ignored; Thaiger says LPDDR5X/UFS4.1 vs realme.com LPDDR4X, not stated in doc.",
+     "verify_stock": false,
+     "colors": [
+      "Golden Coast (ทอง)",
+      "Deepblue Tides (น้ำเงินเข้ม)"
+     ],
+     "launch_prices_thb": {
+      "4/256": 6999
+     },
+     "prices_thb": {
+      "4/256": 7999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-c100x",
+     "drive_folder_id": "170NOc8hWPm2Dy1oZrwGc06gBmCG0AGkV",
+     "drive_folder": "https://drive.google.com/drive/folders/170NOc8hWPm2Dy1oZrwGc06gBmCG0AGkV",
+     "doc_id": "13B8n73o3606frVZ8dVNWW8519OE9LZmpHUbESRkMiqo",
+     "file_count": 5
+    },
+    {
+     "name": "realme P4x",
+     "realme_slug": "realme-p4x",
+     "page": "https://www.realme.com/th/realme-p4x",
+     "launch_year": 2026,
+     "batch": 25,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: realme official Lazada (i16150136571, seller 1000548874) JSON-LD InStock, colors Rally White + Phantom Navy listed; not in Jaymart/BaNANA/Advice. Lazada price field unreadable (shows placeholder 11,499) -> not used. realme.com/th list 7,999; launch 3-Jun-2026 7,999; realmeTH promo 6,299 until 30-Sep-2026. Color stock per-SKU unverified (DroidSans/Lazada call blue 'Phantom Navy'). Specs: realme.com/th + DroidSans (T7250, 8000mAh 45W, 50MP/5MP, Android 16).",
+     "verify_stock": false,
+     "colors": [
+      "Rally White (ขาว)",
+      "Phantom Blue (น้ำเงิน)"
+     ],
+     "launch_prices_thb": {
+      "4/256": 7999
+     },
+     "prices_thb": {
+      "4/256": 7999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-p4x",
+     "drive_folder_id": "1VQAfC74SywqOG8v7iSSRHbwuTSNgYvZV",
+     "drive_folder": "https://drive.google.com/drive/folders/1VQAfC74SywqOG8v7iSSRHbwuTSNgYvZV",
+     "doc_id": "1D9ZnjH6nggItSrx_9fwFxaI62pXTwC0FeEKhURQ2SYA",
+     "file_count": 5
+    },
+    {
+     "name": "realme P4 Lite",
+     "realme_slug": "realme-p4-lite",
+     "page": "https://www.realme.com/th/realme-p4-lite",
+     "launch_year": 2026,
+     "batch": 25,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: realme official Lazada (i16150148466, 4+128GB) JSON-LD InStock, both colors listed; 3rd-party Lazada seller lists 4/64; not in Jaymart/BaNANA. Lazada price field unreadable (placeholder) -> not used. realmeTH X 14-Oct-2026: 4+128 5,999 -> promo 5,099. Launch 3-Jun-2026 4,499/5,499 (DroidSans). Specs: realme.com/th + DroidSans (T7250, 7000mAh 15W, 8MP/5MP, Android 16).",
+     "verify_stock": false,
+     "colors": [
+      "Pulse Purple (ม่วง)",
+      "Titan Grey (เทา)"
+     ],
+     "launch_prices_thb": {
+      "4/64": 4499,
+      "4/128": 5499
+     },
+     "prices_thb": {
+      "4/128": 5999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-p4-lite",
+     "drive_folder_id": "1x1ItU-bMFx8i9WZyRMTggMUeLJKiao7b",
+     "drive_folder": "https://drive.google.com/drive/folders/1x1ItU-bMFx8i9WZyRMTggMUeLJKiao7b",
+     "doc_id": "1q7AEGLZ4AZRK8uRQdrNlbXRqLbRZ9TcclssxnfKBBMg",
+     "file_count": 5
+    },
+    {
+     "name": "realme 14 5G",
+     "realme_slug": "realme-14-5g",
+     "page": "https://www.realme.com/th/realme-14-5g",
+     "launch_year": 2025,
+     "batch": 25,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart 12/512 Storm Titanium stock 1 @12,999 (promo 9,699); Mecha Silver 0; 12/256 both 0; BaNANA OutOfStock. Launch 27-Mar-2025, sale 4-Apr-2025 11,999/13,999 (iPhone-Droid). VERY LOW STOCK (1 unit). Built Storm Titanium only.",
+     "verify_stock": false,
+     "colors": [
+      "Storm Titanium (ไทเทเนียม)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 11999,
+      "12/512": 13999
+     },
+     "prices_thb": {
+      "12/512": 12999
+     },
+     "local": "/workspace/nut-mobile/realme/realme-14-5g",
+     "drive_folder_id": "1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
+     "drive_folder": "https://drive.google.com/drive/folders/1IPPFdyNoZaJR4s6yS0HZ7uY7rYABoSVY",
+     "doc_id": "15UOv-N0tn-SwqXTqy_J7X3Q73ZCa6YuTz_N3wTpjKgY",
+     "file_count": 4
+    },
+    {
+     "name": "realme P4 Power 5G",
+     "realme_slug": "realme-p4-power-5g",
+     "page": "https://www.realme.com/th/realme-p4-power-5g",
+     "launch_year": 2026,
+     "batch": 25,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: stock NOT confirmed. realme.com/th buy link = official Shopee only (Shopee API 403); official Lazada share link (s.lazada.co.th/s.ZSIhzF -> item i16150138563) now 404 \"item not found\"; not at Jaymart/BaNANA/Advice. Launch 3-Jun-2026 12/256 16,999 (Power Silver only). Skipped per conditional rule.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme 15 5G",
+     "realme_slug": "realme-15-5g",
+     "page": "https://www.realme.com/th/realme-15-5g",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: BaNANA 12/256 OutOfStock; realme Lazada listing delisted; not in Jaymart.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme 14T 5G",
+     "realme_slug": "realme-14t-5g",
+     "page": "https://www.realme.com/th/realme-14t-5g",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: not in Jaymart/BaNANA; no verifiable listing.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme 14 Pro 5G",
+     "realme_slug": "realme-14-pro-5g",
+     "page": "https://www.realme.com/th/realme-14-pro-5g",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: BaNANA 12/512 OutOfStock; not in Jaymart; realme.com/th no buy links.",
+     "verify_stock": false
+    },
+    {
+     "name": "realme P3 Ultra",
+     "realme_slug": "realme-p3-ultra",
+     "page": "https://www.realme.com/th/realme-p3-ultra",
+     "launch_year": null,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "2025; realme.com/th page has no buy links; no TH retailer listing found 14-Dec-2026.",
+     "verify_stock": false
+    }
+   ],
+   "borderline_verify": [
+    "realme P4 Power 5G (Shopee-only, unverifiable)",
+    "realme 14 5G (1 unit at Jaymart)",
+    "realme C85 (4G) (BaNANA Swan Black only)"
+   ],
+   "excluded": [
+    "realme 13 / 13+ 5G, GT 6 / GT 6T, GT 7 Pro, 12 series, Note 60 and older (2024 or earlier)",
+    "realme GT 7 Pro (TH launch late 2024 -> out of scope)",
+    "realme C75x (Jaymart 0; no buy links) and realme 16 Pro 5G Harry Potter Edition (no buy links, not stocked) - not built"
+   ],
+   "drive_folder": "https://drive.google.com/drive/folders/1vgWIBRBa41a25gC4ct9kzKZYVGTU1hD8",
+   "batch_notes": {
+    "batch24": "Note 80/C100 5G/C100i/C85 5G/C01 done (none skipped). Specs via headless chrome --dump-dom of realme.com/th/<slug>/specs (txt_*.txt in raw/realme/b24); Note 80 /specs page is wrong data (16 Pro copy) and C85 5G /specs renders empty (use realme.com/global/realme-c85-5g/specs). Images: __NUXT_DATA__ colors[].pc banner (5120x1600; Note 80 7680x2400) -> bbox crop of left half (front+back combo) with white bg, same script as b23. BaNANA search https://www.bnn.in.th/th/p?q=<q> lists product URLs; JSON-LD availability on product page.",
+    "batch25": "C85 (4G) Swan Black only, C100x, P4x, P4 Lite, 14 5G Storm Titanium only built; P4 Power 5G skipped_not_on_sale (unconfirmed). Stock: Lazada official PDPs reachable by curl (https://www.lazada.co.th/products/i<id>.html, JSON-LD availability only; price field is placeholder), Advice product JSON-LD (bogus URLs return 200 w/o sku), BaNANA JSON-LD, Jaymart NUXT. Images: realme.com/th __NUXT_DATA__ colors[].pc banner left-half crop with bg unmix to white (raw/realme/b25/img/*_crop.png). Specs: headless chrome dump of /specs (txt_*.txt), cross-checked DroidSans/Thaiger/Siamphone."
+   }
+  },
+  "Honor": {
+   "folder_id": "1cgAZtRt8xnNb-cuWY9pJRn3JPLAyXhnq",
+   "drive_folder": "https://drive.google.com/drive/folders/1cgAZtRt8xnNb-cuWY9pJRn3JPLAyXhnq",
+   "status": "done",
+   "scope_note": "HONOR phones launched 2025-2026 in Thailand and currently on sale. Sources 14-Dec-2026: honor.com/th/phones (lineup + colors), Jaymart search jaymartstore.com/search?q=honor (stock decoded via raw/honor/lineup/jnuxt.js + jstock.py), BaNANA search https://www.bnn.in.th/th/p?q=<q> (JSON-LD availability, raw/honor/lineup/bnn.py), launch dates/prices from TechMX/DroidSans/TechOffside. Official Honor Lazada/Shopee NOT yet checked (needed for verify_stock models). Excluded: 2024 and older (200 series, X9b/X7b/X8b/X8c, Magic6/V3), tablets/watches/earbuds.",
+   "batch_plan": {
+    "1": [
+     "HONOR 600 Pro 5G",
+     "HONOR 600 5G",
+     "HONOR 600 Lite 5G",
+     "HONOR Magic8 Pro",
+     "HONOR Magic V6 (verify)",
+     "HONOR Magic V5 (verify)"
+    ],
+    "2": [
+     "HONOR X7e",
+     "HONOR X7d (4G)",
+     "HONOR Play20A",
+     "HONOR 400 5G (cond. Desert Gold 12/512)",
+     "HONOR 400 Lite 5G (cond.)",
+     "HONOR X9d 5G (cond.)"
+    ],
+    "3": [
+     "HONOR X5c Plus (cond.)",
+     "HONOR X6e (cond.)",
+     "HONOR 600 Pro MOLLY LE (optional)",
+     "HONOR 600S 5G (cond.)"
+    ]
+   },
+   "models": [
+    {
+     "name": "HONOR 600 Pro 5G",
+     "honor_slug": "honor-600-pro",
+     "page": "https://www.honor.com/th/phones/honor-600-pro/",
+     "launch_year": 2026,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart 12/512 Midnight Black 4, Orange 3 @29,999 (promo 26,499), Golden White 0; BaNANA Golden White InStock 29,887. Launch May-2026 29,999 (Thaimobilecenter 22-May-2026).",
+     "verify_stock": false,
+     "colors": [
+      "Golden White (ขาวทอง)",
+      "Orange (ส้ม)",
+      "Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "12/512": 29999
+     },
+     "prices_thb": {
+      "12/512": 29999
+     },
+     "local": "/workspace/nut-mobile/honor/honor-600-pro",
+     "drive_folder_id": "124jWIwuTS-0DGZLMFNz3sZenaDQ7nQOU",
+     "drive_folder": "https://drive.google.com/drive/folders/124jWIwuTS-0DGZLMFNz3sZenaDQ7nQOU",
+     "doc_id": "1zmN3Bi14U1CbYrPekL4VLJzcoUgmP8hstYixVxSfmVk",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR 600 5G",
+     "honor_slug": "honor-600",
+     "page": "https://www.honor.com/th/phones/honor-600/",
+     "launch_year": 2026,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart 12/256 Orange 22, Black 1, Golden White 2 @19,999 (promo 16,499); BaNANA Orange InStock 19,887. Launch May-2026 19,999 (intro special 17,999).",
+     "verify_stock": false,
+     "colors": [
+      "Orange (ส้ม)",
+      "Black (ดำ)",
+      "Golden White (ขาวทอง)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 19999
+     },
+     "prices_thb": {
+      "12/256": 19999
+     },
+     "local": "/workspace/nut-mobile/honor/honor-600",
+     "drive_folder_id": "1PDnWz1z2nbhjz41DAcV-CNO7SsfY-onG",
+     "drive_folder": "https://drive.google.com/drive/folders/1PDnWz1z2nbhjz41DAcV-CNO7SsfY-onG",
+     "doc_id": "1-xQP0_6bfpqKJEG8IpeW0c9pjES3pT4IMqS1yupfN4M",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR 600 Lite 5G",
+     "honor_slug": "honor-600-lite",
+     "page": "https://www.honor.com/th/phones/honor-600-lite/",
+     "launch_year": 2026,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart 8/256 Desert Gold 19, Sprout Green 18, Velvet Black 20 @13,999 (promo 12,999); BaNANA Velvet Black 11,887. TH colors per Thaimobilecenter = Green/Gold/Black; Velvet Grey (honor.com spec) not sold in TH -> excluded.",
+     "verify_stock": false,
+     "colors": [
+      "Sprout Green (เขียว)",
+      "Desert Gold (ทอง)",
+      "Velvet Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "8/256": 13999
+     },
+     "prices_thb": {
+      "8/256": 13999
+     },
+     "local": "/workspace/nut-mobile/honor/honor-600-lite",
+     "drive_folder_id": "1cxXlpvXuQ1LxziK7kohPPPPK9yjQghAL",
+     "drive_folder": "https://drive.google.com/drive/folders/1cxXlpvXuQ1LxziK7kohPPPPK9yjQghAL",
+     "doc_id": "1K6eMF6kLHdC5wDyvkN-KJIZaXA0ruNfoTd-0mpiIaeQ",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR Magic8 Pro",
+     "honor_slug": "honor-magic8-pro",
+     "page": "https://www.honor.com/th/phones/honor-magic8-pro/",
+     "launch_year": 2026,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: Jaymart Gold 1, Sky Cyan 6 (promo 34,990), Black 0 @39,990; BaNANA Black InStock 31,478. Launch 11-Feb-2026 39,990. Sky Cyan render = product-list 'green' file.",
+     "verify_stock": false,
+     "colors": [
+      "Sunrise Gold (ทอง)",
+      "Sky Cyan (ฟ้า)",
+      "Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "12/512": 39990
+     },
+     "prices_thb": {
+      "12/512": 39990
+     },
+     "local": "/workspace/nut-mobile/honor/honor-magic8-pro",
+     "drive_folder_id": "1eJ_aYCRv4gH_8_tw4KQprmILy-OyjsaR",
+     "drive_folder": "https://drive.google.com/drive/folders/1eJ_aYCRv4gH_8_tw4KQprmILy-OyjsaR",
+     "doc_id": "1lpw3AnMt1TnUQfgck6AHeUPUxDFpMcHyMcAPg4EKk0s",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR Magic V6",
+     "honor_slug": "honor-magic-v6",
+     "page": "https://www.honor.com/th/phones/honor-magic-v6/",
+     "launch_year": 2026,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: BaNANA Red + White InStock 67,187; Jaymart 16/512 all colors 0; Gold no stock found -> excluded. Honor Lazada/Shopee not checked (anti-bot). Launch preorder 21-Aug-2026 67,999. No Lazada V6 listing found via search.",
+     "verify_stock": false,
+     "colors": [
+      "Red (แดง)",
+      "White (ขาว)"
+     ],
+     "launch_prices_thb": {
+      "16/512": 67999
+     },
+     "prices_thb": {
+      "16/512": 67187
+     },
+     "local": "/workspace/nut-mobile/honor/honor-magic-v6",
+     "drive_folder_id": "1vF7Oy1kvkArBYTfcgl5WIK0ZAk5TffUU",
+     "drive_folder": "https://drive.google.com/drive/folders/1vF7Oy1kvkArBYTfcgl5WIK0ZAk5TffUU",
+     "doc_id": "1Vb7fvK9PiHwjk8qR4fasd9sh7keGhbUfHBVh7Ui9hXE",
+     "file_count": 5
+    },
+    {
+     "name": "HONOR Magic V5",
+     "honor_slug": "honor-magic-v5",
+     "page": "https://www.honor.com/th/phones/honor-magic-v5/",
+     "launch_year": 2025,
+     "batch": 26,
+     "status": "done",
+     "on_sale_check": "14-Dec-2026: BaNANA Reddish Brown InStock 41,178; Jaymart all 0; AIS store out of stock. Launch 19-Aug-2025 57,990. Reddish Brown render = product-list 'orange' file. Lazada listing i5240357884 (seller 100310528032, likely HONOR official) JSON-LD InStock with Brown/Gold/White options; per-color stock not readable -> kept Reddish Brown only.",
+     "verify_stock": false,
+     "colors": [
+      "Reddish Brown (น้ำตาลแดง)"
+     ],
+     "launch_prices_thb": {
+      "16/512": 57990
+     },
+     "prices_thb": {
+      "16/512": 41178
+     },
+     "local": "/workspace/nut-mobile/honor/honor-magic-v5",
+     "drive_folder_id": "1NfPHtI4zgV_KKNcaQcbuJS4V0Y8Hj-X5",
+     "drive_folder": "https://drive.google.com/drive/folders/1NfPHtI4zgV_KKNcaQcbuJS4V0Y8Hj-X5",
+     "doc_id": "1dunwyoGrOWHkxSvD0iGw1JUw9nUzNjJSUpJj51eo4ZQ",
+     "file_count": 4
+    },
+    {
+     "name": "HONOR X7e",
+     "honor_slug": "honor-x7e",
+     "page": "https://www.honor.com/th/phones/honor-x7e/",
+     "launch_year": 2026,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch Sep-2026 from 7,999 (TechOffside/Telecomlover). 14-Dec-2026: Jaymart 6/256 Orange 12, Black 19 @8,999 (promo 8,399); 6/128 0; BaNANA 6/128 Orange InStock 7,887.",
+     "verify_stock": false,
+     "colors": [
+      "Sunrise Orange (ส้ม)",
+      "Midnight Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "from": 7999
+     },
+     "prices_thb": {
+      "6/256": 8999,
+      "6/256_promo_jaymart": 8399,
+      "6/128_banana_orange": 7887
+     },
+     "local": "/workspace/nut-mobile/honor/honor-x7e",
+     "drive_folder_id": "1MSGBHu2ACYlQHOmFGLr2z9n0nQ_SGXeT",
+     "drive_folder": "https://drive.google.com/drive/folders/1MSGBHu2ACYlQHOmFGLr2z9n0nQ_SGXeT",
+     "doc_id": "17UZpwRsvVxCZQF9dFm3Zgmyc5SiFHoyqPgE2D2vY2-U",
+     "file_count": 5
+    },
+    {
+     "name": "HONOR X7d (4G)",
+     "honor_slug": "honor-x7d",
+     "page": "https://www.honor.com/th/phones/honor-x7d/",
+     "launch_year": 2025,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch 22-Oct-2025 from 4,299 (TechMX). 14-Dec-2026: Jaymart 8/128 Ocean Cyan 13, Desert Gold 13, Velvet Black 7 @7,299; BaNANA Desert Gold InStock 6,987. 5G variant X7d 5G OOS at BaNANA -> skipped.",
+     "verify_stock": false,
+     "colors": [
+      "Desert Gold (ทอง)",
+      "Ocean Cyan (ฟ้า)",
+      "Velvet Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "8/256": 7999
+     },
+     "prices_thb": {
+      "jaymart": 7299,
+      "banana_gold": 6987
+     },
+     "local": "/workspace/nut-mobile/honor/honor-x7d",
+     "drive_folder_id": "18bwS6E_VHZZHT8kkonTTJ60b3zFSSm1q",
+     "drive_folder": "https://drive.google.com/drive/folders/18bwS6E_VHZZHT8kkonTTJ60b3zFSSm1q",
+     "doc_id": "18xSZ_T4V5qjrpTKNhEl8UIsEmq5p3F8_Rn6_C_NaTNY",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR Play20A",
+     "honor_slug": "honor-play20a",
+     "page": "https://www.honor.com/th/phones/honor-play20a/",
+     "launch_year": 2026,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch Dec-2026 4/64 4,599, 4/128 5,299 (TechOffside/WhatPhone/Siamphone). 14-Dec-2026: Jaymart 4/64 + 4/128 all colors stock 45-116; BaNANA Starry Purple InStock 4,599. NOTE: honor.com/th phones list shows Play20A without buy links yet.",
+     "verify_stock": false,
+     "colors": [
+      "Light Blue (ฟ้า)",
+      "Starry Purple (ม่วง)",
+      "Midnight Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "4/64": 4599,
+      "4/128": 5299
+     },
+     "prices_thb": {
+      "4/64": 4599,
+      "4/128": 5299
+     },
+     "local": "/workspace/nut-mobile/honor/honor-play20a",
+     "drive_folder_id": "1AvuGRz2a3TAVDXRYkzx7gVxc3Mkhi8tQ",
+     "drive_folder": "https://drive.google.com/drive/folders/1AvuGRz2a3TAVDXRYkzx7gVxc3Mkhi8tQ",
+     "doc_id": "1SHhc6WNbofub8jRUL3Of3hostss8SVGHg0SKknDOWoM",
+     "file_count": 6
+    },
+    {
+     "name": "HONOR 400 5G",
+     "honor_slug": "honor-400",
+     "page": "https://www.honor.com/th/phones/honor-400/",
+     "launch_year": 2025,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch Jun-2025 (TechOffside 28-Jun-2025). 14-Dec-2026: Jaymart 12/512 Desert Gold stock 4 @14,990 (promo 12,990), Midnight Black 0; 12/256 all 0; BaNANA 12/512 Desert Gold OOS. CONDITIONAL: build only Desert Gold 12/512 if stock re-confirmed.",
+     "verify_stock": false,
+     "colors": [
+      "Desert Gold (ทอง)"
+     ],
+     "launch_prices_thb": {
+      "from_12/256": 12990
+     },
+     "prices_thb": {
+      "12/512": 14990,
+      "12/512_promo_jaymart": 12990
+     },
+     "local": "/workspace/nut-mobile/honor/honor-400",
+     "drive_folder_id": "15QsnMEbziW3-YvWsAM7vgpiQtK_c-Tq-",
+     "drive_folder": "https://drive.google.com/drive/folders/15QsnMEbziW3-YvWsAM7vgpiQtK_c-Tq-",
+     "doc_id": "1tNV4tz9cBvc-dT7pOHZavOFVUEkTcLHslhcGvHiAmf4",
+     "file_count": 4
+    },
+    {
+     "name": "HONOR 400 Lite 5G",
+     "honor_slug": "honor-400-lite",
+     "page": "https://www.honor.com/th/phones/honor-400-lite/",
+     "launch_year": 2025,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch mid-2025 (Siamphone TH price 8,999 - confirm launch price/date). 14-Dec-2026: BaNANA 12/256 Velvet Grey InStock 9,887; Jaymart 12/256 Marrs Green & Velvet Grey stock 0. CONDITIONAL: verify before building.",
+     "verify_stock": false,
+     "colors": [
+      "Velvet Grey (เทา)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 8999
+     },
+     "prices_thb": {
+      "12/256_banana": 9887
+     },
+     "local": "/workspace/nut-mobile/honor/honor-400-lite",
+     "drive_folder_id": "1zuqKYqbgyORF_Bkw2rGPlslIMK-C-l_9",
+     "drive_folder": "https://drive.google.com/drive/folders/1zuqKYqbgyORF_Bkw2rGPlslIMK-C-l_9",
+     "doc_id": "1UrT_Jz4Z-hAbCKosQr2BDp0zk2aMR1MFts0Oy78Cr5M",
+     "file_count": 4
+    },
+    {
+     "name": "HONOR X9d 5G",
+     "honor_slug": "honor-x9d",
+     "page": "https://www.honor.com/th/phones/honor-x9d/",
+     "launch_year": 2025,
+     "batch": 27,
+     "status": "done",
+     "on_sale_check": "TH launch 2-Dec-2025 12/256 11,990 (TechMX). 14-Dec-2026: Jaymart 12/128 Reddish Brown 2, Midnight Black 3 @13,999 (promo 13,399), Gold 0; BaNANA Midnight Black 12/256 OOS. CONDITIONAL: low stock; verify.",
+     "verify_stock": false,
+     "colors": [
+      "Reddish Brown (น้ำตาลแดง)",
+      "Midnight Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 11990
+     },
+     "prices_thb": {
+      "jaymart": 13999,
+      "jaymart_promo": 13399
+     },
+     "local": "/workspace/nut-mobile/honor/honor-x9d",
+     "drive_folder_id": "10Eud5xCpqxqKD2aCTailUJ-1wJ8Xaz65",
+     "drive_folder": "https://drive.google.com/drive/folders/10Eud5xCpqxqKD2aCTailUJ-1wJ8Xaz65",
+     "doc_id": "12kZtPhRcE8hfOBa2RcAoC2_4P0n4VOC2zucGoFKnqAs",
+     "file_count": 5
+    },
+    {
+     "name": "HONOR X5c Plus",
+     "honor_slug": "honor-x5c-plus",
+     "page": "https://www.honor.com/th/phones/honor-x5c-plus/",
+     "launch_year": 2026,
+     "batch": 28,
+     "status": "done",
+     "on_sale_check": "TH launch 23-Jan-2026 4/128 2,999 (TechMX; some sources 2025 - confirm). 14-Dec-2026: Jaymart 4/128 Ocean Cyan 6 @4,499 (promo 4,099), Meteor Silver 0; BaNANA Meteor Silver OOS; Advice lists Ocean Cyan. CONDITIONAL: Ocean Cyan only.",
+     "verify_stock": false,
+     "colors": [
+      "Ocean Cyan (ฟ้า)"
+     ],
+     "launch_prices_thb": {
+      "4/128": 2999
+     },
+     "prices_thb": {
+      "4/128_jaymart": 4499,
+      "jaymart_promo": 4099
+     },
+     "local": "/workspace/nut-mobile/honor/honor-x5c-plus",
+     "drive_folder_id": "1meFHFdJ5P-lbZPZvjwVTBkhQ0CuBikja",
+     "drive_folder": "https://drive.google.com/drive/folders/1meFHFdJ5P-lbZPZvjwVTBkhQ0CuBikja",
+     "doc_id": "1pIDK-oDYerz21iXu2C5HmTTTyt4ce7czLaesDarm__w",
+     "file_count": 4
+    },
+    {
+     "name": "HONOR X6e",
+     "honor_slug": "honor-x6e",
+     "page": "https://www.honor.com/th/phones/honor-x6e/",
+     "launch_year": 2026,
+     "batch": 28,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "TH launch ~Aug-2026 (DroidSans 2-Aug-2026 compare X6e/X7e, confirmed TH) ; on honor.com/th. Not in Jaymart/BaNANA search 14-Dec-2026. CONDITIONAL: verify stock on Honor official Lazada/Shopee/Advice. | 14-Dec-2026 B28: no Thai retailer listing/price found (Jaymart/BaNANA/Advice search empty; web search only MY pricing) -> skipped.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR 600 Pro MOLLY Limited Edition",
+     "honor_slug": "honor-600-pro-molly",
+     "page": "https://www.honor.com/th/phones/honor-600-pro-molly-limited-edition/",
+     "launch_year": 2026,
+     "batch": 28,
+     "status": "done",
+     "on_sale_check": "Limited edition of 600 Pro 12/512; BaNANA Golden White InStock 32,187; not in Jaymart. CONDITIONAL/optional: treat as variant of 600 Pro unless user wants separate set.",
+     "verify_stock": false,
+     "colors": [
+      "Golden White (ขาวทอง)"
+     ],
+     "launch_prices_thb": {
+      "12/512": 32999
+     },
+     "prices_thb": {
+      "12/512_banana": 32187
+     },
+     "local": "/workspace/nut-mobile/honor/honor-600-pro-molly",
+     "drive_folder_id": "1uWuZnIN-ci3nP_08vH0GFOBE1lITRH_b",
+     "drive_folder": "https://drive.google.com/drive/folders/1uWuZnIN-ci3nP_08vH0GFOBE1lITRH_b",
+     "doc_id": "1bNvaq4-X1pbORtf7iRFXGyBCpGejhOsFXOb3C6F6Gko",
+     "file_count": 4
+    },
+    {
+     "name": "HONOR 600S 5G",
+     "honor_slug": "honor-600s-5g",
+     "page": "https://www.honor.com/th/phones/honor-600s-5g/",
+     "launch_year": 2026,
+     "batch": 28,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "TH launch 9-Oct-2026 as Jaymart exclusive 13,999 (TechMX). 14-Dec-2026: Jaymart 8/256 Misty Purple/Desert Gold/Velvet Black stock 0 (promo 11,999); not in BaNANA. CONDITIONAL: skip unless restocked. | B28: Jaymart-exclusive, all colors stock 0 on 14-Dec-2026 -> skipped.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR Magic7 Pro",
+     "honor_slug": "honor-magic7-pro",
+     "page": "https://www.honor.com/th/phones/honor-magic7-pro/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "TH launch Feb-2025 35,990. 14-Dec-2026: Jaymart 12/512 Black & Breeze Blue stock 0; not in BaNANA search; still on honor.com/th with Buy. Skipped unless official channel shows stock.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR 400 Pro 5G",
+     "honor_slug": "honor-400-pro",
+     "page": "https://www.honor.com/th/phones/honor-400-pro/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "Launch Jun-2025 19,990. 14-Dec-2026: Jaymart 12/512 stock 0; BaNANA OOS.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR X6c",
+     "honor_slug": "honor-x6c",
+     "page": "https://www.honor.com/th/phones/honor-x6c/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "Launch Aug-2025 from 3,999. 14-Dec-2026: Jaymart 6/128,6/256 all 0; BaNANA OOS.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR X9c 5G",
+     "honor_slug": "honor-x9c",
+     "page": "https://www.honor.com/th/phones/honor-x9c/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "Launch Jan-2025 10,990. 14-Dec-2026: Jaymart 12/256 all 0; honor.com/th lists but not stocked at Jaymart/BaNANA.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR X7d 5G",
+     "honor_slug": "honor-x7d-5g",
+     "page": "https://www.honor.com/th/phones/honor-x7d-5g/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: BaNANA 8/256 Velvet Black OOS 8,499; not in Jaymart.",
+     "verify_stock": false
+    },
+    {
+     "name": "HONOR Play10",
+     "honor_slug": "honor-play10",
+     "page": "https://www.honor.com/th/phones/honor-play10/",
+     "launch_year": 2025,
+     "batch": null,
+     "status": "skipped_not_on_sale",
+     "on_sale_check": "14-Dec-2026: Jaymart 3/64 stock 0; BaNANA OOS.",
+     "verify_stock": false
+    }
+   ],
+   "excluded": [
+    "HONOR 200 / 200 Pro / 200 Smart, X9b, X7b, X8b, X8c, X7c, X6b, X5b Plus, Magic6 Pro, Magic V2/V3 (2024 or earlier)",
+    "Pads/Watches/Earbuds (phones only)"
+   ],
+   "batch_notes": {
+    "batch26": "600 Pro/600/600 Lite/Magic8 Pro (3 colors each), Magic V6 (Red+White), Magic V5 (Reddish Brown) built; none skipped. Images: honor.com product-list renders https://www-file.honor.com/content/dam/honor/common/product-list/product-series/<slug>/<slug>-id-<color>-<back|front>.png (257x532, upscaled/soft); Magic8 Pro uses magic8-pro-id-*; foldables single combo png <slug>/honor-magic-v5-id-<color>.png (V6 folder reuses v5 filename; V5 reddish brown=orange). Specs: headless chrome dump of honor.com/th/phones/<slug>/spec/ (raw/honor/b26/spd_*.txt). Stock: Jaymart NUXT + BaNANA JSON-LD.",
+    "batch27": "X7e (Orange/Black), X7d 4G (3 colors), Play20A (3 colors; spec URL slug honor-play20-a), 400 5G (Desert Gold 12/512 only), 400 Lite 5G (Velvet Grey only), X9d 5G (Reddish Brown/Black; Gold OOS) built; none skipped. Stock = same-day 14-Dec-2026 Jaymart/BaNANA checks in on_sale_check. Images: honor.com product-list renders (~250x532, soft). Hi-res option found: honor.com/uk/phones/<slug>/buy/ (headless dump, ?skucode=) gallery img02.honorfile.com/eu/uk/honor/pms/product/<EAN>/[group/]800_800_90Percent_*.webp front/rear views (800x800) - only for UK-sold colors; scripts raw/honor/hires/grab.sh. Do NOT run chrome with custom --user-data-dir (empty dumps).",
+    "hires_b26": "14-Dec-2026: UK shop 800px gallery covers 600 5G (Orange/Golden/Black front+rear), 600 Pro (Golden front+rear, Black front only), 600 Lite (Velvet Black only; Velvet Grey not TH). Magic8 Pro/V6/V5 not fetched yet. Batch 26 PNGs NOT replaced (see report).",
+    "batch28": "X5c Plus (Ocean Cyan; renders product-series/honor-x5c/honor-x5c-cyan-*), 600 Pro MOLLY LE (Golden White; slug honor-600-pro-molly) built; X6e + 600S 5G skipped_not_on_sale. HONOR COMPLETE."
+   }
+  },
+  "Infinix": {
+   "folder_id": "1UZh16EYTy_qEjvts1oR2KnKLt9Ohlz3W",
+   "drive_folder": "https://drive.google.com/drive/folders/1UZh16EYTy_qEjvts1oR2KnKLt9Ohlz3W",
+   "status": "done",
+   "scope_note": "Infinix TH lineup from th.infinixmobility.com menu (14-Dec-2026). Excluded (2024 launches): GT 20 Pro, SMART 9, ZERO 40 5G, ZERO FLIP; tablets/laptops excluded.",
+   "batch_plan": {
+    "29": [
+     "Infinix GT 50 Pro",
+     "Infinix NOTE 60 Pro",
+     "Infinix NOTE Edge",
+     "Infinix HOT 70 Pro 5G+",
+     "Infinix HOT 70",
+     "Infinix SMART 20"
+    ],
+    "30": [
+     "Infinix HOT 60i 5G",
+     "Infinix NOTE 50S 5G",
+     "Infinix GT 30 Pro 5G",
+     "Infinix GT 30 5G",
+     "Infinix NOTE 50 Pro+ 5G",
+     "Infinix HOT 60 Pro+",
+     "Infinix HOT 60 Pro",
+     "Infinix SMART 10 Plus",
+     "Infinix SMART 10",
+     "Infinix Smart 60i"
+    ]
+   },
+   "models": [
+    {
+     "name": "Infinix GT 50 Pro",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Silver Glacier (เงิน)",
+      "Red Blaze (แดง)",
+      "Black Abyss (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "12/256": 15999,
+      "12/512": 19999
+     },
+     "prices_thb": {
+      "12/256_jaymart": 16999,
+      "jaymart_promo": 15999,
+      "banana_black": 16887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart 12/256 Silver Glacier 53, Red Blaze 4, Black Abyss 24; BaNANA Black Abyss InStock",
+     "local": "/workspace/nut-mobile/infinix/infinix-gt-50-pro",
+     "drive_folder_id": "1UJ9EChxVHU_pw5m9vHhRidiTii2iSbW3",
+     "drive_folder": "https://drive.google.com/drive/folders/1UJ9EChxVHU_pw5m9vHhRidiTii2iSbW3",
+     "doc_id": "16fQ602Rp25X-vt9P__nexrehe2mH_Zxo6V55e5DcD88",
+     "file_count": 6
+    },
+    {
+     "name": "Infinix NOTE 60 Pro",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Solar Orange (ส้ม)",
+      "Mocha Brown (น้ำตาลมอคค่า)",
+      "Mist Titanium (ไทเทเนียม)"
+     ],
+     "launch_prices_thb": {
+      "launch": 11999
+     },
+     "prices_thb": {
+      "8/256": 11999,
+      "12/256": 12999,
+      "12/256_banana_mist": 12887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart 8/256 Solar Orange 8, Mocha 1, Mist 31; 12/256 Mocha 1, Mist 9",
+     "local": "/workspace/nut-mobile/infinix/infinix-note-60-pro",
+     "drive_folder_id": "1-Xix4Bp4HYOryNc2qoUgJwt59ckKcjGZ",
+     "drive_folder": "https://drive.google.com/drive/folders/1-Xix4Bp4HYOryNc2qoUgJwt59ckKcjGZ",
+     "doc_id": "1gfh7aHdNTzmUSUbwoUPZW4iyi7QWwyLGHQ0XjZsDemo",
+     "file_count": 6
+    },
+    {
+     "name": "Infinix NOTE Edge",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Shadow Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "from_8/128": 7499
+     },
+     "prices_thb": {
+      "8/256_jaymart": 8499
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart \"Note 60 Edge 5G\" 8/256 Shadow Black 5, Lunar Titanium 1 (Lunar Titanium not an official TH color -> not built); 8/128 all 0; BaNANA Stellar Blue OOS",
+     "local": "/workspace/nut-mobile/infinix/infinix-note-edge",
+     "drive_folder_id": "1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
+     "drive_folder": "https://drive.google.com/drive/folders/1pO3pyXurGQpYqSPhde0O2XL2aPwlI-wj",
+     "doc_id": "1FrEAdS62yDbc6h_i3smi5AlPvk1R5uwVVIJj0OotRlQ",
+     "file_count": 4
+    },
+    {
+     "name": "Infinix HOT 70 Pro 5G+",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Thermo Orange (ส้ม)",
+      "Night Pulse (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "from": 9999
+     },
+     "prices_thb": {
+      "6/128": 9999,
+      "8/256": 10999
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart 6/128 Thermo Orange 12, Night Pulse 10, Quiet Violet 3; 8/256 Thermo Orange 3, Green Texture 2, Quiet Violet 8. Jaymart color names Quiet Violet/Green Texture do not match official HOT 70 Pro colors (Silk Glow Purple/Mirage Green) -> only Orange/Black built",
+     "local": "/workspace/nut-mobile/infinix/infinix-hot-70-pro-5g-plus",
+     "drive_folder_id": "1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
+     "drive_folder": "https://drive.google.com/drive/folders/1IIUosBo8pK3eJuoKith4roHFk_pCZMh2",
+     "doc_id": "1zES-QHGFkaFpbetWH8df6LNroDB4fg3_PUI5mUwijQQ",
+     "file_count": 5
+    },
+    {
+     "name": "Infinix HOT 70",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Thermo Orange (ส้ม)",
+      "Dive Blue (น้ำเงิน)",
+      "Quiet Violet (ม่วง)",
+      "Night Pulse (ดำ)",
+      "Silver Dancer (เงิน)"
+     ],
+     "launch_prices_thb": {
+      "from": 4999
+     },
+     "prices_thb": {
+      "4/128": 5799,
+      "6/128": 6499,
+      "4/128_banana_orange": 5687
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart 4/128 all 5 colors stock 4-20; 6/128 4 colors",
+     "local": "/workspace/nut-mobile/infinix/infinix-hot-70",
+     "drive_folder_id": "1vlKUnfHZo5-awDTHL1LicfgFIquEY1rH",
+     "drive_folder": "https://drive.google.com/drive/folders/1vlKUnfHZo5-awDTHL1LicfgFIquEY1rH",
+     "doc_id": "1PaG2FBfWawnmJk_1_V1M6dq_nod8xL1vTqk_7H29_50",
+     "file_count": 8,
+     "overview_fix": "14-Dec-2026: 01_spec_overview rebuilt with a 3+2 grid overview_img; 02 re-uploaded; old files trashed. New IDs 01=1dXeJH-JbddaEz0PX7pnGLmwfg0b0PYoD 02=1SVa29Bzm-YMWbe6fHgm598mCGj_w1DMA; folder 8 files"
+    },
+    {
+     "name": "Infinix SMART 20",
+     "launch_year": 2026,
+     "batch": 29,
+     "status": "done",
+     "verify_stock": false,
+     "colors": [
+      "Sunlike Orange (ส้ม)",
+      "Cloudline Blue (ฟ้า)",
+      "Polaris Titanium (ไทเทเนียม)",
+      "Shadow Black (ดำ)"
+     ],
+     "launch_prices_thb": {
+      "from": 3599
+     },
+     "prices_thb": {
+      "4/64": 4299,
+      "4/128": 4999,
+      "4/64_banana_black": 4187
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT search (jaymartstore.com/search?q=infinix) + BaNANA JSON-LD: Jaymart 4/64 + 4/128 all 4 colors in stock",
+     "local": "/workspace/nut-mobile/infinix/infinix-smart-20",
+     "drive_folder_id": "1XYJkB-gyCxj92uqNa0ej4nWOTzG37jpR",
+     "drive_folder": "https://drive.google.com/drive/folders/1XYJkB-gyCxj92uqNa0ej4nWOTzG37jpR",
+     "doc_id": "1VoAu1Qbjqzhmwefh8Ytc04k5oQXhE9TuDzfLpOmChEo",
+     "file_count": 7
+    },
+    {
+     "name": "Infinix HOT 60i 5G",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; on th.infinixmobility.com; not found at Jaymart/BaNANA search 14-Dec-2026 -> verify official Lazada/Shopee/Advice",
+     "skip_reason": "Lazada item not found; not at Jaymart or BaNANA (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix NOTE 50S 5G",
+     "batch": 30,
+     "status": "done",
+     "verify_stock": true,
+     "on_sale_check": "14-Dec-2026 Lazada BaNANA IT store PDP JSON-LD InStock, SKUs Titanium Gray/Marine Drift Blue (= official Titanium Grey/Marine Drift Blue per th.infinixmobility.com/specs/note-50s-5g); not on Jaymart/BaNANA.com search",
+     "launch_year": 2025,
+     "colors": [
+      "Titanium Grey (เทา)",
+      "Marine Drift Blue (น้ำเงิน)"
+     ],
+     "colors_not_on_sale": [
+      "Ruby Red"
+     ],
+     "launch_prices_thb": {
+      "8/256": 7999
+     },
+     "prices_thb": {
+      "8/256_lazada_range": "7989-8290"
+     },
+     "images": "Lazada BaNANA IT SKU images 1000px (official combo renders), BaNANA logo painted out",
+     "local": "/workspace/nut-mobile/infinix/infinix-note-50s-5g",
+     "drive_folder_id": "1YTkbP3VekXwNC7qtW48Vx0nmiHzZJgVH",
+     "drive_folder": "https://drive.google.com/drive/folders/1YTkbP3VekXwNC7qtW48Vx0nmiHzZJgVH",
+     "doc_id": "1feMD8vODihbSYutiizY3flWHxzCVOU1eCL1msOwiKMg",
+     "file_count": 5
+    },
+    {
+     "name": "Infinix GT 30 Pro 5G",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart 8/256 + 12/512 all stock 0 -> verify other retailers, likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix GT 30 5G",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart 0, BaNANA Blade White OOS -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix NOTE 50 Pro+ 5G",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart all 0 -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix HOT 60 Pro+",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart all 0 -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix HOT 60 Pro",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart all 0 -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix SMART 10 Plus",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart all 0 -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix SMART 10",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "2025; Jaymart all 0 -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    },
+    {
+     "name": "Infinix Smart 60i",
+     "batch": 30,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "on_sale_check": "Jaymart 8/256 all 0; not on TH site menu -> likely skip",
+     "skip_reason": "Jaymart stock 0 / BaNANA OOS / no official-store listing found (14-Dec-2026)"
+    }
+   ],
+   "batch_notes": {
+    "batch29": "Built GT 50 Pro, NOTE 60 Pro, NOTE Edge (Shadow Black), HOT 70 Pro 5G+ (Orange/Black), HOT 70, SMART 20. Images: Jaymart option_images (pam-jaymart-prd S3, 1667px official back+front combo renders on white; HOT 70 Pro 800px) used as combo (build_set combo + allcolors_mode grid). Official site th.infinixmobility.com is Nuxt SPA: specs at /specs/<slug> (headless dump, raw/infinix/b1/sp_*.txt); per-color official renders on site are only in USP sections. Brand folder Infinix already existed under รูปลงเว็บ (reused).",
+    "batch30": "NOTE 50S 5G built (2 colors). HOT 60i 5G, GT 30 Pro 5G, GT 30 5G, NOTE 50 Pro+ 5G, HOT 60 Pro+, HOT 60 Pro, SMART 10 Plus, SMART 10, Smart 60i skipped_not_on_sale. HOT 70 overview fixed. INFINIX COMPLETE (7 built)."
+   }
+  },
+  "Tecno": {
+   "folder_id": "19Z-l0ggZSU_u9h713f9sg3TrK-O9TS_P",
+   "drive_folder": "https://drive.google.com/drive/folders/19Z-l0ggZSU_u9h713f9sg3TrK-O9TS_P",
+   "status": "done",
+   "scope_note": "Tecno TH 2025-2026 phones; official TH site list (tecno.com/th) + Jaymart/BaNANA stock 14-Dec-2026. Megapad tablet excluded. Retailer colour names not matching tecno.com/th spec pages excluded (e.g. Camon Slim \"Matisse Black Pink\"). Brand folder existed (reused).",
+   "batch_plan": {
+    "31": [
+     "TECNO POVA 8 Pro 5G",
+     "TECNO POVA 8 5G",
+     "TECNO CAMON Slim 5G",
+     "TECNO POVA 7 Ultra 5G",
+     "TECNO SPARK 50 5G",
+     "TECNO POVA Slim 5G"
+    ],
+    "32": [
+     "TECNO SPARK Go 3",
+     "TECNO POVA 7 5G",
+     "TECNO SPARK 40 Pro / 40 Pro+",
+     "TECNO SPARK 50C",
+     "TECNO POP 20C",
+     "TECNO SPARK 40",
+     "TECNO POVA 8 Pro 5G Tonino Lamborghini Limited Edition",
+     "TECNO CAMON 40 Pro",
+     "TECNO SPARK 40C",
+     "TECNO SPARK Go 2"
+    ]
+   },
+   "models": [
+    {
+     "name": "TECNO POVA 8 Pro 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Graphite Black (ดำ)",
+      "Arc White (ขาว)"
+     ],
+     "colors_not_on_sale": [
+      "Tundra Green"
+     ],
+     "launch_prices_thb": {
+      "8/256": 14999
+     },
+     "prices_thb": {
+      "8/256": 14999,
+      "12/256": 16999,
+      "12/512": 18999,
+      "banana_12/256_black": 15887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart 8/256 Black 14 White 7; 12/512 Black 5 White 3",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-8-pro-5g",
+     "drive_folder_id": "157eFmtXTWO_iTSOJIo0v8cRbfhrUQ5j6",
+     "drive_folder": "https://drive.google.com/drive/folders/157eFmtXTWO_iTSOJIo0v8cRbfhrUQ5j6",
+     "doc_id": "1itsdKhfRILwT_o9eSiAjTwkLlo9ulPx728iwu7rvwrk",
+     "file_count": 5
+    },
+    {
+     "name": "TECNO POVA 8 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Helios Orange (ส้ม)",
+      "Graphite Black (ดำ)",
+      "Arc White (ขาว)"
+     ],
+     "colors_not_on_sale": [
+      "Eco Green"
+     ],
+     "launch_prices_thb": {
+      "from": 9999
+     },
+     "prices_thb": {
+      "6/128": 9999,
+      "8/128": 11999,
+      "8/256": 12999,
+      "banana_orange": 9387
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart 6/128 Orange 6 Black 1 White 3",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-8-5g",
+     "drive_folder_id": "15mE7j6Qy_NkLA9mHiNDaAxVGF1LWULwn",
+     "drive_folder": "https://drive.google.com/drive/folders/15mE7j6Qy_NkLA9mHiNDaAxVGF1LWULwn",
+     "doc_id": "1hufHUghHrFfCXCoalFRIPzt7DmlErdrkfZXZVjT0PjU",
+     "file_count": 6
+    },
+    {
+     "name": "TECNO CAMON Slim 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Matisse Black (ดำ)",
+      "Burgundy Red (แดง)"
+     ],
+     "colors_not_on_sale": [
+      "Neo Mondrian",
+      "Gossamer White",
+      "Rebel Pink",
+      "Van Gogh Blue"
+     ],
+     "launch_prices_thb": {
+      "8/128": 14999
+     },
+     "prices_thb": {
+      "8/128": 14999,
+      "8/256": 15999,
+      "banana_red": 13887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart 8/128 Black 11 Red 2",
+     "local": "/workspace/nut-mobile/tecno/tecno-camon-slim-5g",
+     "drive_folder_id": "1KAwu1yBL-rAbcyzr1pjJG9NKG9qV-UW6",
+     "drive_folder": "https://drive.google.com/drive/folders/1KAwu1yBL-rAbcyzr1pjJG9NKG9qV-UW6",
+     "doc_id": "1xwUbEqQPRFOUpC2pr4IIAAOEKJO0EvFX9eLgEqaC6VE",
+     "file_count": 5
+    },
+    {
+     "name": "TECNO POVA 7 Ultra 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Geek Black (ดำ)",
+      "Geek White (ขาว)"
+     ],
+     "colors_not_on_sale": [],
+     "launch_prices_thb": {
+      "12/256": 13999
+     },
+     "prices_thb": {
+      "12/256": 13999,
+      "banana_white": 11887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart Black 18 White 9",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-7-ultra-5g",
+     "drive_folder_id": "19xrBsIU1GuoWqr6hOeUvrgZ1lwM1o2E7",
+     "drive_folder": "https://drive.google.com/drive/folders/19xrBsIU1GuoWqr6hOeUvrgZ1lwM1o2E7",
+     "doc_id": "1IaRq0fpBd6MvUlv-5Vx1wluxUQiDF-fWQDdjQ5E4mCA",
+     "file_count": 5
+    },
+    {
+     "name": "TECNO SPARK 50 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Ink Black (ดำ)",
+      "Titanium Grey (เทา)",
+      "Mint Green (เขียว)"
+     ],
+     "colors_not_on_sale": [
+      "Fantasy Purple",
+      "Champagne Gold"
+     ],
+     "launch_prices_thb": {
+      "from": 5799
+     },
+     "prices_thb": {
+      "4/128": 6999,
+      "6/128": 7499,
+      "banana_mint": 6887
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart 4/128 Black 7 Grey 4 Green 1",
+     "local": "/workspace/nut-mobile/tecno/tecno-spark-50-5g",
+     "drive_folder_id": "1ycgaVIyDQTAXUURsZV2yPFyKi3pApOVQ",
+     "drive_folder": "https://drive.google.com/drive/folders/1ycgaVIyDQTAXUURsZV2yPFyKi3pApOVQ",
+     "doc_id": "1OJl0SOs2e3JI0S1rq8F2aPKHl-ZMmFLexvF9U6nV3QA",
+     "file_count": 6
+    },
+    {
+     "name": "TECNO POVA Slim 5G",
+     "batch": 31,
+     "status": "done",
+     "colors": [
+      "Sky Blue (ฟ้า)",
+      "Slim White (ขาว)"
+     ],
+     "colors_not_on_sale": [
+      "Cool Black"
+     ],
+     "launch_prices_thb": {
+      "8/256": 8999
+     },
+     "prices_thb": {
+      "8/256": 8999
+     },
+     "on_sale_check": "14-Dec-2026 Jaymart NUXT + BaNANA JSON-LD: Jaymart Sky Blue 1, Slim White 3 (low stock)",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-slim-5g",
+     "drive_folder_id": "1gckZxXAoogCNQj69wQOveEE2cwFd7B4I",
+     "drive_folder": "https://drive.google.com/drive/folders/1gckZxXAoogCNQj69wQOveEE2cwFd7B4I",
+     "doc_id": "1Jtvux_cNX-trV574VzU9bE9noS6xJN_J6JMFPEzjjZY",
+     "file_count": 5
+    },
+    {
+     "name": "TECNO SPARK Go 3",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "Jaymart 4/128 4,299 Purple/Galaxy Blue/Titanium Grey/Ink Black in stock",
+     "colors": [
+      "Aurora Purple",
+      "Galaxy Blue",
+      "Titanium Grey",
+      "Ink Black"
+     ],
+     "prices_thb": {
+      "4/128": 4299,
+      "banana_galaxy_blue": 4187
+     },
+     "launch_price": "Siamphone 3,499 (no official TH launch price found)",
+     "on_sale_check": "14-Dec-2026 Jaymart 4/128 Purple 6, Galaxy Blue 1, Grey 4, Black 4 (4/64 all 0)",
+     "local": "/workspace/nut-mobile/tecno/tecno-spark-go-3",
+     "drive_folder_id": "12Qi9q_9gm9LuZhBbLXjQxAncaN0AnxFs",
+     "drive_folder": "https://drive.google.com/drive/folders/12Qi9q_9gm9LuZhBbLXjQxAncaN0AnxFs",
+     "doc_id": "1ujnwYxOCt5nsvtlZdif20fXfG3WSUshDUV8oKU94IwI",
+     "file_count": 7
+    },
+    {
+     "name": "TECNO POVA 7 5G",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "Jaymart Magic Silver 1 @7,999; BaNANA Oasis Green 7,999",
+     "colors": [
+      "Magic Silver",
+      "Oasis Green"
+     ],
+     "prices_thb": {
+      "8/256": 7999
+     },
+     "launch_price": "7,999 (18 May 2025)",
+     "on_sale_check": "14-Dec-2026 Jaymart Magic Silver 1; BaNANA Oasis Green InStock; Geek Black OOS",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-7-5g",
+     "drive_folder_id": "1TA7OGAjTdRoT73pWohXvH3F6CX5fwZmx",
+     "drive_folder": "https://drive.google.com/drive/folders/1TA7OGAjTdRoT73pWohXvH3F6CX5fwZmx",
+     "doc_id": "1uWwfzPy9ucQFVRrAIQlCkZRaMOh9TC2RcG71aZN_xMU",
+     "file_count": 5
+    },
+    {
+     "name": "TECNO SPARK 40 Pro",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "BaNANA Lake Blue 6,387; Pro+ on official TH site",
+     "colors": [
+      "Lake Blue"
+     ],
+     "prices_thb": {
+      "8/256_banana": 6387
+     },
+     "launch_price": "6,699 (14 Nov 2025)",
+     "on_sale_check": "14-Dec-2026 BaNANA Lake Blue InStock",
+     "local": "/workspace/nut-mobile/tecno/tecno-spark-40-pro",
+     "drive_folder_id": "1v-_4rYlMnLRuCbqqYAE2wJN7mbnad0Fa",
+     "drive_folder": "https://drive.google.com/drive/folders/1v-_4rYlMnLRuCbqqYAE2wJN7mbnad0Fa",
+     "doc_id": "1BQv3O12bvaVKp00MRgz3Ulq-VvoW_FpLEdkenZ_ClIc",
+     "file_count": 4
+    },
+    {
+     "name": "TECNO SPARK 50C",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "BaNANA Burgundy Red 5,887",
+     "colors": [
+      "Burgundy Red"
+     ],
+     "prices_thb": {
+      "4/128_banana": 5887
+     },
+     "launch_price": "no official TH launch price found",
+     "on_sale_check": "14-Dec-2026 BaNANA Burgundy Red InStock",
+     "local": "/workspace/nut-mobile/tecno/tecno-spark-50c",
+     "drive_folder_id": "1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
+     "drive_folder": "https://drive.google.com/drive/folders/1jm5PtHqAIbY4VBUg2haDhcryBliRzvG2",
+     "doc_id": "1-DWwGwyB9VnTXRwe6E1_M7660wRHT9QqQ8kZluzu5qY",
+     "file_count": 4
+    },
+    {
+     "name": "TECNO POP 20C",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "BaNANA Sunset Orange 4,187",
+     "colors": [
+      "Sunset Orange"
+     ],
+     "prices_thb": {
+      "4/64_banana": 4187
+     },
+     "launch_price": "no official TH launch price found (True/dtac from 15 Nov 2026)",
+     "on_sale_check": "14-Dec-2026 BaNANA Sunset Orange InStock; colour per spec aggregators (global spec page 403)",
+     "local": "/workspace/nut-mobile/tecno/tecno-pop-20c",
+     "drive_folder_id": "1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
+     "drive_folder": "https://drive.google.com/drive/folders/1s31u0O_5EZWT8f_8xU6Ao6a5VeVK_sd8",
+     "doc_id": "1KjmnQAwBwfb8NJccR5ZpkaNeA4Jpx-Hah4osJTb5bMU",
+     "file_count": 4
+    },
+    {
+     "name": "TECNO SPARK 40",
+     "batch": 32,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA Bikaner Red 4,299 (Jaymart 5G variant OOS) - verify 4G/5G",
+     "skip_reason": "Only Bikaner Red listed (BaNANA InStock 4,299) but Bikaner Red is not an official colour of SPARK 40 (4G: Ink Black/Titanium Grey/Veil White/Mirage Blue/Sunlight Orange) nor SPARK 40 5G TH (Blue/Ink Black/Turquoise Green); Jaymart Spark 40 5G all 0"
+    },
+    {
+     "name": "TECNO POVA 8 Pro 5G Tonino Lamborghini Limited Edition",
+     "batch": 32,
+     "status": "done",
+     "verify_stock": true,
+     "note": "BaNANA 12/512 18,887; official TH page exists",
+     "colors": [
+      "Classic Black"
+     ],
+     "prices_thb": {
+      "12/512_banana": 18887
+     },
+     "launch_price": "from 15,999 (21 Aug 2026)",
+     "on_sale_check": "14-Dec-2026 BaNANA 12/512 InStock (retailer calls it Lamborghini Black; official TH name Classic Black)",
+     "local": "/workspace/nut-mobile/tecno/tecno-pova-8-pro-5g-tonino-lamborghini",
+     "drive_folder_id": "1XzNAWYppFp51AMyBnG26UJeb5qBpZ81v",
+     "drive_folder": "https://drive.google.com/drive/folders/1XzNAWYppFp51AMyBnG26UJeb5qBpZ81v",
+     "doc_id": "1D2vzrH-jS6P_w1XwMGqvnfV0sYMZyVH-vWNgp9BQHMs",
+     "file_count": 4
+    },
+    {
+     "name": "TECNO CAMON 40 Pro",
+     "batch": 32,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "on official TH site; stock to verify",
+     "skip_reason": "On official TH site but no retailer stock found (Jaymart/BaNANA)"
+    },
+    {
+     "name": "TECNO SPARK 40C",
+     "batch": 32,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "Jaymart 0 - likely skip",
+     "skip_reason": "Jaymart all 0"
+    },
+    {
+     "name": "TECNO SPARK Go 2",
+     "batch": 32,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "Jaymart 0 - likely skip",
+     "skip_reason": "Jaymart all 0"
+    },
+    {
+     "name": "TECNO SPARK 40 Pro+",
+     "batch": 32,
+     "status": "skipped_not_on_sale",
+     "skip_reason": "No TH spec page and no retailer listing found"
+    }
+   ],
+   "batch_notes": {
+    "batch31": "Built 6 models from Jaymart option_images (1667px official combo renders). Specs from tecno.com/th/phones/tech-specs/techspecs/<slug>/.",
+    "batch32": "Built SPARK Go 3 (4 colours, grid overview), POVA 7 5G, SPARK 40 Pro, SPARK 50C, POP 20C, POVA 8 Pro Tonino Lamborghini LE. Skipped SPARK 40, SPARK 40 Pro+, CAMON 40 Pro, SPARK 40C, SPARK Go 2. Images: Jaymart option_images (1667px) + BaNANA first gallery image (1000px official combo render, no retailer logo). TECNO COMPLETE (12 built)."
+   }
+  },
+  "Huawei": {
+   "folder_id": "1w-7QRRIiDK_HYQBD45fPX5TDHP5Z6U-c",
+   "drive_folder": "https://drive.google.com/drive/folders/1w-7QRRIiDK_HYQBD45fPX5TDHP5Z6U-c",
+   "status": "done",
+   "scope_note": "Huawei TH 2025-2026 phones from consumer.huawei.com/th (phones + offer/mobile-phone store) + BaNANA JSON-LD + Jaymart NUXT (all Huawei phones 0 at Jaymart) 14-Dec-2026. Lazada catalog search blocked by captcha; HUAWEI Store per-SKU stock is JS-only. Excluded 2024 launches (Mate X6, nova 13 series, Pura 70 series, Mate XT), tablets/wearables. Brand folder existed (reused, was empty).",
+   "batch_plan": {
+    "33": [
+     "HUAWEI Pura 90s Pro Max",
+     "HUAWEI Pura 90s Pro"
+    ],
+    "34": [
+     "HUAWEI nova Y74",
+     "HUAWEI Pura X Max",
+     "HUAWEI Mate X7",
+     "HUAWEI Mate 80 Pro",
+     "HUAWEI Pura 80 Ultra",
+     "HUAWEI Pura 80 Pro",
+     "HUAWEI Pura 80",
+     "HUAWEI nova 14 Pro",
+     "HUAWEI nova 14"
+    ]
+   },
+   "models": [
+    {
+     "name": "HUAWEI Pura 90s Pro Max",
+     "batch": 33,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Orange Ocean",
+      "Graphite Black"
+     ],
+     "prices_thb": {
+      "12/512_banana": 49178
+     },
+     "launch_prices_thb": {
+      "12/512": 49990
+     },
+     "on_sale_check": "14-Dec-2026 BaNANA Orange Ocean + Graphite Black InStock; listed in official HUAWEI Store TH mobile-phone category",
+     "local": "/workspace/nut-mobile/huawei/huawei-pura-90s-pro-max",
+     "drive_folder_id": "1z1PHLt_sS7B6AsR1Ded7yEc9q75IQkTp",
+     "drive_folder": "https://drive.google.com/drive/folders/1z1PHLt_sS7B6AsR1Ded7yEc9q75IQkTp",
+     "doc_id": "1K8ph9F80qwDM2AOfES04dgz0Gs9gZi29skAZPVDNgSA",
+     "file_count": 5
+    },
+    {
+     "name": "HUAWEI Pura 90s Pro",
+     "batch": 33,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Guava Soda"
+     ],
+     "prices_thb": {
+      "12/512_banana": 38178,
+      "huawei_store_promo_12/512": 30990
+     },
+     "launch_prices_thb": {
+      "12/256": 34990,
+      "12/512": 38990
+     },
+     "on_sale_check": "14-Dec-2026 BaNANA Guava Soda InStock; Huawei Thailand store offers (Google Shopping) for Guava Soda/Mulberry Black but per-SKU store stock not verifiable (JS-only)",
+     "local": "/workspace/nut-mobile/huawei/huawei-pura-90s-pro",
+     "drive_folder_id": "1TNlZBdjpv1fO_MCyAFe_BBHgb_HOEclQ",
+     "drive_folder": "https://drive.google.com/drive/folders/1TNlZBdjpv1fO_MCyAFe_BBHgb_HOEclQ",
+     "doc_id": "1TQ0QpW9emf3C7FCBo0a3j9vbkm5Rcje4CmPU8vpRv6M",
+     "file_count": 4
+    },
+    {
+     "name": "HUAWEI nova Y74",
+     "batch": 34,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Black"
+     ],
+     "prices_thb": {
+      "8/256_banana": 6378,
+      "8/256_advice": 6490,
+      "huawei_store": 6490
+     },
+     "launch_price": "no Thai launch-price announcement found; HUAWEI Store 6,490 (global launch May 2026)",
+     "on_sale_check": "14-Dec-2026 BaNANA Black InStock 6,378, Advice Black InStock 6,490; Blue OOS at BaNANA. Colours Black/Blue per consumer.huawei.com/th specs. Chipset not disclosed by Huawei.",
+     "local": "/workspace/nut-mobile/huawei/huawei-nova-y74",
+     "drive_folder_id": "1Exh-j5hpN30VO84Cyb09_4ZyZkWdFVl-",
+     "drive_folder": "https://drive.google.com/drive/folders/1Exh-j5hpN30VO84Cyb09_4ZyZkWdFVl-",
+     "doc_id": "1yZVXtUnD17ge0QB4IaW1v6DOW3Snk0YU3fRUsc6xjDM",
+     "file_count": 4
+    },
+    {
+     "name": "HUAWEI Pura X Max",
+     "batch": 34,
+     "status": "revisit_after_17_dec",
+     "verify_stock": true,
+     "note": "Official HUAWEI Store: sale opens 17 Dec 2026 - not on sale yet; revisit after 17 Dec"
+    },
+    {
+     "name": "HUAWEI Mate X7",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA Nebula Red + Black OOS, Jaymart 0; official store buy page exists - recheck",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI Mate 80 Pro",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA Gold/Black OOS, Jaymart 0 - recheck",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI Pura 80 Ultra",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA OOS - recheck official store",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI Pura 80 Pro",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA OOS",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI Pura 80",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA OOS",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI nova 14 Pro",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA/Jaymart OOS",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    },
+    {
+     "name": "HUAWEI nova 14",
+     "batch": 34,
+     "status": "skipped_not_on_sale",
+     "verify_stock": true,
+     "note": "BaNANA/Jaymart OOS; official store nova14-buy page exists",
+     "skip_reason": "OOS at BaNANA and Jaymart (14-Dec-2026); official store stock not verifiable without browser"
+    }
+   ],
+   "batch_notes": {
+    "batch33": "Only 2 models confirmed in stock -> built Pura 90s Pro Max (Orange Ocean, Graphite Black) and Pura 90s Pro (Guava Soda). Images: BaNANA gallery image 1 (1000px official combo render, no logo). Colour names verified against consumer.huawei.com/th text (Guava Soda, Orange Ocean, Graphite Black).",
+    "batch34": "nova Y74 built (Black only). Pura X Max = revisit after 17 Dec. Mate X7, Mate 80 Pro, Pura 80 Ultra/Pro/80, nova 14/14 Pro skipped. HUAWEI COMPLETE (3 built)."
+   }
+  },
+  "OnePlus": {
+   "folder_id": "1g78yT3XneIVV_0KdL58hnNW-XuTAAtKs",
+   "drive_folder": "https://drive.google.com/drive/folders/1g78yT3XneIVV_0KdL58hnNW-XuTAAtKs",
+   "status": "skipped_no_thai_retail",
+   "scope_note": "14-Dec-2026: no OnePlus 2025-2026 phones at Jaymart (only old Nord CE 2, stock 0), BaNANA (0 results), Advice (none); only grey-import/marketplace listings on Lazada/Shopee (e.g. OnePlus 15T China units, used Nord). No official Thai distributor channel found. Folder existed (empty, left untouched). Revisit if an official TH channel appears.",
+   "models": []
+  },
+  "iQOO": {
+   "folder_id": "1Hjo5xG0vfhSAGEZ7ax9AodmuHoqmFZ1O",
+   "drive_folder": "https://drive.google.com/drive/folders/1Hjo5xG0vfhSAGEZ7ax9AodmuHoqmFZ1O",
+   "status": "done",
+   "scope_note": "iQOO TH official site (iqoo.com/th) lists iQOO 15R, Z11, Z11x; Jaymart NUXT + BaNANA JSON-LD 14-Dec-2026. Specs/colours from iqoo.com/th/products/param/<slug> (Jaymart descriptions had wrong chipsets - official used). Folder existed (empty, reused).",
+   "batch_plan": {
+    "35": [
+     "iQOO 15R",
+     "iQOO Z11",
+     "iQOO Z11x",
+     "iQOO 15",
+     "iQOO Neo 10",
+     "iQOO Z10"
+    ]
+   },
+   "models": [
+    {
+     "name": "iQOO 15R",
+     "batch": 35,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Pixel Silver",
+      "Dark Knight"
+     ],
+     "prices_thb": {
+      "12/256_jaymart": 25900,
+      "12/512_jaymart": 29900,
+      "12/512_banana": 29788
+     },
+     "launch_price": "from 19,900 (TH launch Mar 2026)",
+     "on_sale_check": "14-Dec-2026 Jaymart 12/256 Silver 1, Dark Knight 2; 12/512 Silver 2; BaNANA Pixel Silver InStock",
+     "local": "/workspace/nut-mobile/iqoo/iqoo-15r",
+     "drive_folder_id": "1qHqE5im14gCSjzXy9D3r1TOYMCAlVf0d",
+     "drive_folder": "https://drive.google.com/drive/folders/1qHqE5im14gCSjzXy9D3r1TOYMCAlVf0d",
+     "doc_id": "116-InjOcgzqz97ao9Tf0YKcSapDOGblyll8FCNM48k0",
+     "file_count": 5
+    },
+    {
+     "name": "iQOO Z11",
+     "batch": 35,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Glacier Blue"
+     ],
+     "prices_thb": {
+      "12/256_banana": 17788
+     },
+     "launch_price": "8/256 15,900 (TH launch Jun 2026)",
+     "on_sale_check": "14-Dec-2026 BaNANA Glacier Blue InStock; Jaymart all 0; Cosmic Black not confirmed",
+     "local": "/workspace/nut-mobile/iqoo/iqoo-z11",
+     "drive_folder_id": "1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
+     "drive_folder": "https://drive.google.com/drive/folders/1P5WVGmUn5rNO7XaX7fdhKmLHIyVWK6O2",
+     "doc_id": "1BSfQuX7LKRXzrDokBP3_SQdIpNTO30CXyHik8ra07_U",
+     "file_count": 4
+    },
+    {
+     "name": "iQOO Z11x",
+     "batch": 35,
+     "status": "done",
+     "launch_year": 2026,
+     "colors": [
+      "Star Silver",
+      "Titan Black"
+     ],
+     "prices_thb": {
+      "8/128_jaymart": 12490,
+      "8/256_jaymart": 14490,
+      "8/256_banana": 14378
+     },
+     "launch_price": "from 9,900 (TH launch Jun 2026)",
+     "on_sale_check": "14-Dec-2026 Jaymart 8/128 Silver 2, Black 2; 8/256 Silver 2, Black 1; BaNANA Star Silver InStock (Jaymart label \"Silver\" = official Star Silver)",
+     "local": "/workspace/nut-mobile/iqoo/iqoo-z11x",
+     "drive_folder_id": "1xXYwPRGJdPR_BK-JcSnKBlrCPq7NwuWQ",
+     "drive_folder": "https://drive.google.com/drive/folders/1xXYwPRGJdPR_BK-JcSnKBlrCPq7NwuWQ",
+     "doc_id": "1OcHsXTRzBe4vHDFy-4zfRtQqwUAGwkIM1pBzrYVg8D0",
+     "file_count": 5
+    },
+    {
+     "name": "iQOO 15",
+     "batch": 35,
+     "status": "skipped_not_on_sale",
+     "skip_reason": "Jaymart 12/256 & 16/512 Zen/Legend all 0; BaNANA Zen OOS"
+    },
+    {
+     "name": "iQOO Neo 10",
+     "batch": 35,
+     "status": "skipped_not_on_sale",
+     "skip_reason": "Jaymart 0; BaNANA OOS"
+    },
+    {
+     "name": "iQOO Z10",
+     "batch": 35,
+     "status": "skipped_not_on_sale",
+     "skip_reason": "Jaymart 0; BaNANA OOS"
+    }
+   ],
+   "batch_notes": {
+    "batch35": "Built iQOO 15R, Z11 (Glacier Blue), Z11x from Jaymart option_images (1667px official renders). iQOO 15, Neo 10, Z10 skipped (OOS). IQOO COMPLETE."
+   }
+  },
+  "Google": {
+   "status": "skipped_no_thai_retail",
+   "reason": "No official Thai channel for Pixel; not at Jaymart/BaNANA",
+   "checked": "2026-12-14"
+  },
+  "Sony": {
+   "status": "skipped_recheck",
+   "reason": "Xperia 1 VIII/10 VIII launched TH 2026 but Sony TH store lists only Xperia 10 VIII Hello Kitty bundle (availability none); no authorized retail stock or clean renders",
+   "checked": "2026-12-14"
+  },
+  "Nokia": {
+   "status": "skipped_no_thai_retail",
+   "reason": "HMD TH lists only old Nokia models (pre-2025); new phones are HMD-branded",
+   "checked": "2026-12-14"
+  },
+  "ASUS": {
+   "status": "skipped_no_thai_retail",
+   "reason": "No authorized TH retail stock for 2025-26 phones (only grey/eBay ROG Phone 9)",
+   "checked": "2026-12-14"
+  },
+  "Motorola": {
+   "status": "skipped_no_thai_retail",
+   "reason": "motorola.com/th exists but no authorized retail stock found; only grey/used Shopee",
+   "checked": "2026-12-14"
+  },
+  "Nothing": {
+   "status": "done",
+   "batch": 36,
+   "folder_id": "1Ew6oWcVRZHQwawjSYzHa_oKQDALaBokj",
+   "models": [
+    {
+     "name": "Nothing Phone (3)",
+     "year": "2025",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
+     "drive_folder_id": "12yPF3tHdKjPmlCop3oIE52W-BJw4R3nB",
+     "doc_id": "1wvsqqLNLip5PrblAQNE5dKNq7bxImKtXVDembp21VHo",
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3"
+    },
+    {
+     "name": "Nothing Phone (3a)",
+     "year": "2025",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
+     "drive_folder_id": "1MH1vlYVUAXA_jvFZsjoPCFBNKGN1AcL9",
+     "doc_id": "1p7qsvyLiJmMYC3Wx_i_zHtipOxazy81DTGjISOLML8Y",
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a"
+    },
+    {
+     "name": "Nothing Phone (3a) Pro",
+     "year": "2025",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
+     "drive_folder_id": "15t_K4VkhkfJyC4Q_CjFxucDyiL6gaKYo",
+     "doc_id": "127z3YIl-qtWHoLhiASw6CO_w5W1CGscNaeW_IfJOyms",
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-3a-pro"
+    },
+    {
+     "name": "Nothing Phone (4a)",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1JCV2_PQwuY2ali8P-csswO4nZI0Obi1G",
+     "drive_folder_id": "1JCV2_PQwuY2ali8P-csswO4nZI0Obi1G",
+     "doc_id": "1KLb0yXKdrwnTJSiA1lOdA3ipwFpY0zxYEN1xiZaCb4c",
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-4a"
+    },
+    {
+     "name": "Nothing Phone (4b)",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1XY51j0E1jlylnhnlBsHFh_EoPDU4KYYO",
+     "drive_folder_id": "1XY51j0E1jlylnhnlBsHFh_EoPDU4KYYO",
+     "doc_id": "1ikV3WtgzJ9L_roXBzNy3JKkCeiGpA_PtHgQkVVZbEYw",
+     "local": "/workspace/nut-mobile/nothing/nothing-phone-4b"
+    },
+    {
+     "name": "Nothing Phone (4a) Pro",
+     "year": "2026",
+     "status": "skipped_not_on_sale",
+     "reason": "out of stock BaNANA/Jaymart"
+    },
+    {
+     "name": "Nothing Phone (3a) Lite",
+     "year": "2025",
+     "status": "skipped_not_on_sale",
+     "reason": "Jaymart 0, not confirmed elsewhere"
+    }
+   ]
+  },
+  "Nubia": {
+   "status": "done",
+   "batch": 37,
+   "folder_id": "1yAoAp4HU6ugNBeJO_ZdzEMtp_9aYSd7f",
+   "models": [
+    {
+     "name": "nubia Neo 5 GT",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1aHGomf8ogAG3xFFhOSCCvXzb3rydF31-",
+     "drive_folder_id": "1aHGomf8ogAG3xFFhOSCCvXzb3rydF31-",
+     "doc_id": "1SnpMG3zLUCn6HLfbxJMRj0Z8BoXEeY0_ecZNVf2Bmeo",
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-5-gt"
+    },
+    {
+     "name": "nubia Neo 5 5G",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1j6RuFAoTqAECFXW6-EOogdq1LflleBzF",
+     "drive_folder_id": "1j6RuFAoTqAECFXW6-EOogdq1LflleBzF",
+     "doc_id": "1Elj3MscHnuhgpFJ0gOtbxXQTjumT5JHGb_P4ZpDEVrg",
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-5"
+    },
+    {
+     "name": "nubia Neo 5 Pro",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1SBmCscwqjKtJlHoW7C0B_vYlgT35I2ip",
+     "drive_folder_id": "1SBmCscwqjKtJlHoW7C0B_vYlgT35I2ip",
+     "doc_id": "1Vft6LhIM3hAyzIx30R6OB01fY7w-_fmDaXJEVHeGkeU",
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-5-pro"
+    },
+    {
+     "name": "nubia V80 Design",
+     "year": "2025",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/1nhe1uWzXBbLPPx-iN7poml2ehvwDFNLh",
+     "drive_folder_id": "1nhe1uWzXBbLPPx-iN7poml2ehvwDFNLh",
+     "doc_id": "1mV4-fqvr9nTfG-y2buCDf-CppSJcsKDJc_C8dBE9zHw",
+     "local": "/workspace/nut-mobile/nubia/nubia-v80-design"
+    },
+    {
+     "name": "nubia V80 Max",
+     "year": "2026",
+     "status": "done",
+     "batch": 36,
+     "drive_folder": "https://drive.google.com/drive/folders/13JcjeGtp0E7x2bnQMlo00yH0yNn6qReC",
+     "drive_folder_id": "13JcjeGtp0E7x2bnQMlo00yH0yNn6qReC",
+     "doc_id": "1tTnrFuDJje5TyO5YWDgZ-ZADcd9UCOnZyuMwnBNC67E",
+     "local": "/workspace/nut-mobile/nubia/nubia-v80-max"
+    },
+    {
+     "name": "nubia Neo 3 GT",
+     "year": "2025",
+     "status": "done",
+     "batch": 37,
+     "drive_folder": "https://drive.google.com/drive/folders/1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
+     "drive_folder_id": "1gzEGVS2PNfRu8T0E2e1-GzOn0gZsbNT1",
+     "doc_id": "1ZHVqCFKYSFzFRiJZIaojNDjL2fXd4UAL111vkygxots",
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-gt"
+    },
+    {
+     "name": "nubia Neo 3 5G",
+     "year": "2025",
+     "status": "done",
+     "batch": 37,
+     "drive_folder": "https://drive.google.com/drive/folders/15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
+     "drive_folder_id": "15e--S8KqDLNpkrnaz0miUvUrTYAJIG46",
+     "doc_id": "1Y-lo7pU6BKr0BGrp68Ld4IBqCzRrqCGjfTtJz1791Gk",
+     "local": "/workspace/nut-mobile/nubia/nubia-neo-3-5g"
+    },
+    {
+     "name": "nubia Focus 2",
+     "year": "2025",
+     "status": "done",
+     "batch": 37,
+     "drive_folder": "https://drive.google.com/drive/folders/1MhA3U5URzKOCAC63PYOUQYpppXNDdTR2",
+     "drive_folder_id": "1MhA3U5URzKOCAC63PYOUQYpppXNDdTR2",
+     "doc_id": "1_Tqco4WEOt70gaTvzE2U_qGn0vW0PN-P0NUuCATZRIc",
+     "local": "/workspace/nut-mobile/nubia/nubia-focus-2"
+    },
+    {
+     "name": "nubia A37e",
+     "year": "2026",
+     "status": "done",
+     "batch": 37,
+     "drive_folder": "https://drive.google.com/drive/folders/19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
+     "drive_folder_id": "19BPFrSPkLk8yGdLnd_cV4pEnMyRhIwae",
+     "doc_id": "1dxwBJQusWBmH_vrfAX-Ut2oS2ZaqPUeNkP-EIC29i8I",
+     "local": "/workspace/nut-mobile/nubia/nubia-a37e"
+    },
+    {
+     "name": "nubia V70",
+     "year": "2024",
+     "status": "skipped_out_of_scope",
+     "reason": "announced 24 Oct 2024 (Siamphone) - outside 2025-2026 scope; BaNANA 6/256 Green 4,387 in stock"
+    },
+    {
+     "name": "nubia Air",
+     "status": "skipped_color_mismatch",
+     "reason": "BaNANA 'gold' doesn't match official Titanium Desert/Black"
+    },
+    {
+     "name": "nubia Neo 3 8/128",
+     "status": "skipped_not_on_sale",
+     "reason": "BaNANA OutOfStock"
+    },
+    {
+     "name": "nubia V70 Design / V70 Max",
+     "status": "skipped_not_on_sale",
+     "reason": "2024 launch + out of stock"
+    },
+    {
+     "name": "nubia V80 Pro",
+     "status": "skipped_not_on_sale",
+     "reason": "Jaymart 0, BaNANA out of stock"
+    }
+   ],
+   "batch_notes": "B36: Neo 5 GT/5/5 Pro, V80 Design/Max. B37: Neo 3 GT (Interstellar Gray only, Jaymart 1 unit + BaNANA), Neo 3 5G (Titanium Gold only, BaNANA 6,387; retailer renders look yellow-gold), Focus 2 (Aurora White, BaNANA), A37e (Cosmic Orange, BaNANA only; no Thai launch announcement/price found; mobilemall lists as not sold in TH). All checked 14-Dec-2026."
+  }
+ },
+ "pending_rechecks": [
+  {
+   "brand": "Sony",
+   "what": "Xperia 1 VIII / 10 VIII - launched TH 2026 but no authorized retail stock or clean renders; Sony TH store only lists Xperia 10 VIII Hello Kitty bundle (avail none)",
+   "when": "recheck later"
+  },
+  {
+   "brand": "Huawei",
+   "what": "Pura X Max",
+   "when": "after 2026-12-17"
+  }
+ ]
+}
